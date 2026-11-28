@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-09-30",
-    "ts": 1790768175890,
-    "fng": {
-      "value": 71,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 83734,
-        "change24h": -0.5838345242193353
-      },
-      {
-        "label": "Ethereum",
-        "price": 2691.8,
-        "change24h": -1.286122975966644
-      }
-    ],
-    "overview": "Այսօրվա կրիպտո նորությունները ցույց են տալիս շուկայի դինամիկ զարգացումներ՝ նորարարական արտադրանքների ներդրումներից մինչև կարգավորող մարմինների ուշադրության կենտրոնում գտնվող հարցեր։ Կարևոր իրադարձությունները ներառում են խոշոր հարթակների կողմից AI տեխնոլոգիաների ինտեգրումը, կարգավորող մարմինների կողմից կրիպտո ակտիվների նկատմամբ ուժեղացված վերահսկողությունը և անվտանգության հետ կապված լուրջ միջադեպերը։",
-    "items": [
-      {
-        "headline": "Robinhood-ը ներկայացնում է AI առևտրային գործակալներ",
-        "summary": "Robinhood-ը ներդրել է արհեստական բանականության (AI) վրա հիմնված ավտոմատացված առևտրային գործակալներ իր բջջային հավելվածում՝ թույլ տալով օգտատերերին ստեղծել և ավտոմատացնել առևտրային ռազմավարություններ։",
-        "link": "https://news.bitcoin.com/finance/robinhood-adds-ai-trading-agents-to-its-mobile-app/",
-        "source": "Bitcoin News",
-        "enTitle": "Robinhood Adds AI Trading Agents to Its Mobile App",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/robinhood-adds-ai-trading-agents-to-its-mobile-app-768x432.jpg"
-      },
-      {
-        "headline": "Coinbase-ն ավարտել է ԱՄՆ ածանցյալների ենթակառուցվածքը",
-        "summary": "Coinbase-ն ավարտել է իր ԱՄՆ ածանցյալների քլիրինգային ենթակառուցվածքը, ինչը կարևոր քայլ է ԱՄՆ շուկայում իր առաջարկները ընդլայնելու համար։",
-        "link": "https://cryptoslate.com/coinbase-just-completed-its-us-derivatives-stack-but-its-biggest-bet-still-sits-outside-it/",
-        "source": "CryptoSlate",
-        "enTitle": "Coinbase just completed its US derivatives stack but its biggest bet still sits outside it",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/09/coinbase-clearing-crane-approval.webp"
-      },
-      {
-        "headline": "Bitget-ի հաքերները 25 օր ներսում են եղել",
-        "summary": "Bitget բորսայից 388 միլիոն դոլարի գողությունն իրականացրած հաքերները մուտք են ունեցել համակարգ 25 օր շարունակ՝ օգտագործելով զրոյական օրվա խոցելիություն, իսկ գողացված միջոցների մի մասը տեղափոխվել է Zcash-ի մասնավոր պուլ։",
-        "link": "https://news.bitcoin.com/security/bitget-hack-slowmist-25-days-chainflip-cow-protocol/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitget Hackers Were Inside the Exchange for 25 Days Before $388M Heist",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/bitget-hackers-were-inside-he-exchange-for-25-days-before-388m-heist-768x432.jpg"
-      },
-      {
-        "headline": "ԱՄՆ սենատորը մեղադրում է Tether-ին պատժամիջոցներից խուսափելու մեջ",
-        "summary": "ԱՄՆ սենատոր Բլյումենթալը Tether-ի USDT-ն անվանել է «մայրուղի» իրանական պատժամիջոցներից խուսափելու համար՝ իր ենթահանձնաժողովի զեկույցում։",
-        "link": "https://decrypt.co/379624/us-senator-blumenthal-calls-tethers-usdt-a-superhighway-for-iranian-sanctions-evasion",
-        "source": "Decrypt",
-        "enTitle": "US Senator Blumenthal Calls Tether's USDT a 'Superhighway' for Iranian Sanctions Evasion",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/tether-usdt-decrypt-style-01-gID_7.png@png"
-      },
-      {
-        "headline": "SEC-ի նախագահը խոստանում է onchain կանոններ",
-        "summary": "SEC-ի նախագահ Փոլ Աթքինսը հայտարարել է, որ գործակալությունը կշարունակի պարզություն ապահովել onchain միջոցներ հավաքելու վերաբերյալ՝ չնայած CLARITY Act-ի ձախողմանը։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/clarity-act-failed-sec-atkins-onchain-fundraising-rules/",
-        "source": "Bitcoin News",
-        "enTitle": "SEC Chair Paul Atkins Vows Onchain Rules Despite Failed CLAIRTY Act",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/sec-chair-paul-atkins-vows-onchain-rules-despite-failed-clairty-act-768x432.jpg"
-      },
-      {
-        "headline": "XRP Ledger-ը կրում է բրազիլական ֆոնդերի գրառումներ",
-        "summary": "Բրազիլական կարգավորվող օպերատորը, որը վերահսկում է 4 տրիլիոն դոլար, սկսել է ընտրված ներդրումային ֆոնդերի սեփականության գրառումները արտացոլել XRP Ledger-ում։",
-        "link": "https://www.coindesk.com/tech/2026/09/30/xrp-ledger-starts-carrying-fund-records-from-brazil-operator-overseeing-usd4-trillion",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "XRP Ledger starts carrying fund records from Brazil operator overseeing $4 trillion",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/a010b6e8d5d9fab88360e6939414f5b12c6bf695-1920x1272.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      }
-    ]
-  },
-  {
     "date": "2026-10-01",
     "ts": 1790856338449,
     "fng": {
@@ -4320,6 +4247,79 @@
         "source": "Cointelegraph.com News",
         "enTitle": "China sets March 2027 rollout for blockchain identity regulations",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EVTBT6HP6DPAEHWFE95N9V/stronger-china-flag-overlay.jpeg"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "ts": 1795904300440,
+    "fng": {
+      "value": 10,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 59279,
+        "change24h": -0.5918467106384022
+      },
+      {
+        "label": "Ethereum",
+        "price": 1641.75,
+        "change24h": -0.8249155452096655
+      }
+    ],
+    "overview": "Կրիպտո շուկաներում նկատվում են խառը միտումներ, որոնք բնութագրվում են Bitcoin ETF-ներից զգալի արտահոսքերով և Tether-ի իրացվելիության հետ կապված մտահոգություններով։ Միևնույն ժամանակ, կենտրոնական բանկերը և տարածաշրջանային դաշինքները շարունակում են ուսումնասիրել կրիպտոարժույթների և թոքենացված ֆինանսների ներուժը։",
+    "items": [
+      {
+        "headline": "Tether-ի բաժնետեր է հայտնաբերվել ռուս ներդրող",
+        "summary": "Financial Times-ը բացահայտել է, որ ռուս վենչուրային կապիտալիստ Բեզրոդնիխը Tether-ի բազմամիլիարդանոց բաժնետեր է, ով ներդրում է կատարել մոտ 2017 թվականին։",
+        "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+        "source": "The Block",
+        "enTitle": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/drawkit-illustrations-5xlHjrzQO54-unsplash-1.jpg"
+      },
+      {
+        "headline": "Bitcoin ETF-ներից ռեկորդային արտահոսք",
+        "summary": "ԱՄՆ-ի spot Bitcoin ETF-ներից գրանցվել է ռեկորդային $5.78 միլիարդի արտահոսք, որը ղեկավարում է BlackRock-ը $4.83 միլիարդով։",
+        "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
+        "source": "Bitcoin News",
+        "enTitle": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit.jpg"
+      },
+      {
+        "headline": "Bitcoin-ի վերականգնման խնդիրը Tether-ի հետ",
+        "summary": "Bitcoin-ի վերականգնումը բախվում է $12.9 միլիարդի իրացվելիության խնդրի, քանի որ Tether-ի USDT-ի մատակարարումը շարունակում է կրճատվել։",
+        "link": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+        "source": "CryptoSlate",
+        "enTitle": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-usdt-liquidity-drain.webp"
+      },
+      {
+        "headline": "Liquid Network-ի հաքերները տեղափոխել են BTC",
+        "summary": "Liquid Network-ի հաքերները, ամիսներ շարունակ պասիվ լինելուց հետո, տեղափոխել են 598.5 BTC՝ մոտ $35.5 միլիոն արժողությամբ։",
+        "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+        "source": "Bitcoin News",
+        "enTitle": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy.png"
+      },
+      {
+        "headline": "Ճապոնիայի Կենտրոնական բանկը ուսումնասիրում է Stablecoins-ը",
+        "summary": "Ճապոնիայի Կենտրոնական բանկը ուսումնասիրում է, թե ինչպես կարող են stablecoins-ը և թոքենացված ֆինանսները ինտեգրվել ավանդական բանկային համակարգին։",
+        "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+        "source": "Decrypt",
+        "enTitle": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/digital-yen-decrypt-style-gID_7.jpg@png"
+      },
+      {
+        "headline": "Trump-ի հետ կապված WLFI նախագծի փլուզում",
+        "summary": "Դոնալդ Թրամփի կողմից աջակցվող WLFI նախագիծը կորցրել է գրեթե կես միլիարդ դոլար շուկայական արժեք, իսկ USD1 stablecoin-ը կորցրել է իր կապը դոլարի հետ։",
+        "link": "https://cryptoslate.com/donald-trump-backed-wlfi-loses-nearly-half-a-billion-dollars-in-market-value-as-usd1-breaks-peg/",
+        "source": "CryptoSlate",
+        "enTitle": "Donald Trump-backed WLFI loses nearly half a billion dollars in market value as USD1 breaks peg",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/wlfi-usd1-peg-gap.webp"
       }
     ]
   }
