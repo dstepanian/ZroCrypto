@@ -4252,9 +4252,9 @@
   },
   {
     "date": "2026-11-28",
-    "ts": 1795823415766,
+    "ts": 1795877174593,
     "fng": {
-      "value": 12,
+      "value": 10,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4262,64 +4262,64 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 59819,
-        "change24h": -1.0043793705679067
+        "price": 59305,
+        "change24h": -1.17523350462619
       },
       {
         "label": "Ethereum",
-        "price": 1659.1,
-        "change24h": -1.5196166854785067
+        "price": 1647.86,
+        "change24h": -2.157675840346404
       }
     ],
-    "overview": "Շուկան այսօր բնութագրվում է կարգավորող մարմինների զարգացումներով, շարունակվող անվտանգության մտահոգություններով և նորարարական նախաձեռնություններով։ Կարգավորիչ մարմինները խստացնում են վերահսկողությունը, մինչդեռ նոր ապրանքներն ու թարմացումները ձևավորում են կրիպտո ոլորտի ապագան։",
+    "overview": "Կրիպտո շուկան այսօր բնութագրվում է կարգավորող մարմինների ակտիվությամբ, հատկապես Ասիայում, ինչպես նաև խոշոր կրիպտո նախագծերի և բորսաների հետ կապված անվտանգության և թափանցիկության մարտահրավերներով։",
     "items": [
       {
-        "headline": "Ethereum-ի Glamsterdam թեստը դեկտեմբերին",
-        "summary": "Ethereum-ի մշակողները դեկտեմբերին կանցկացնեն Glamsterdam ցանցի արդիականացման հերթական փորձարկումը՝ չնայած խելացի պայմանագրերի հետ կապված մտահոգություններին։",
-        "link": "https://news.bitcoin.com/blockchain/ethereum-developers-december-glamsterdam-test-smart-contract-concerns/",
-        "source": "Bitcoin News",
-        "enTitle": "Ethereum Developers Set December Glamsterdam Test Despite Smart Contract Concerns",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/07/institutional-ethereum-stakers-weigh-speed-and-privacy-trade-off-under-eip-8222.jpg"
+        "headline": "Bybit-ի հաքերային հարձակման մանրամասները գաղտնի են մնում",
+        "summary": "Bybit-ի 1.4 միլիարդ դոլարի հաքերային հարձակման հետաքննության վերջնական արդյունքները հանրությանը չեն ներկայացվի՝ անվտանգության նկատառումներից ելնելով։",
+        "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/abc7d1dd01270fb8f15f16714372cfa1dcf787a9-2400x1600.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       },
       {
-        "headline": "Իսպանիան կկարողանա սառեցնել կրիպտո հաշիվները",
-        "summary": "Իսպանիան նոր օրենք է ընդունել, որը թույլ է տալիս իշխանություններին մինչև 10 օրով արգելափակել կրիպտո գործարքները՝ առանց դատարանի թույլտվության։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/spain-moves-freeze-crypto-accounts-without-court-approval/",
-        "source": "Bitcoin News",
-        "enTitle": "Spain Moves to Freeze Crypto Accounts Without Need for Court Approval",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/spains-decree.jpg"
+        "headline": "Trump-ի հետ կապված WLFI թոքենը կորցրել է արժեքի կեսը",
+        "summary": "Դոնալդ Թրամփի ընտանիքի հետ կապված WLFI կրիպտո նախագիծը կորցրել է իր շուկայական արժեքի գրեթե կեսը, իսկ USD1 ստեյբլքոինը կորցրել է իր դոլարային կապը։",
+        "link": "https://cryptoslate.com/donald-trump-backed-wlfi-loses-nearly-half-a-billion-dollars-in-market-value-as-usd1-breaks-peg/",
+        "source": "CryptoSlate",
+        "enTitle": "Donald Trump-backed WLFI loses nearly half a billion dollars in market value as USD1 breaks peg",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/wlfi-usd1-peg-gap.webp"
       },
       {
-        "headline": "Չինաստանը կսահմանի բլոկչեյն ID կանոնակարգեր",
-        "summary": "Չինաստանը հրապարակել է բլոկչեյնի վրա հիմնված թվային ինքնությունները կարգավորող նոր կանոնակարգեր՝ սահմանելով միջպլատֆորմային ստուգման և տվյալների գաղտնիության կանոններ, որոնք կգործեն 2027 թվականի մարտից։",
+        "headline": "Vitalik Buterin-ը զգուշացնում է Ethereum-ի փոփոխությունների մասին",
+        "summary": "Ethereum-ի համահիմնադիր Vitalik Buterin-ը զգուշացրել է Glamsterdam-ի արագացված թարմացման դեմ, քանի որ դրա նոր գազի կանոնները կարող են խախտել որոշ առկա խելացի պայմանագրեր։",
+        "link": "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
+        "source": "CryptoSlate",
+        "enTitle": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/glamsterdam-01-meter-bypass.jpg"
+      },
+      {
+        "headline": "Binance-ը Ասիայում նոր կենտրոն է բացում",
+        "summary": "Binance-ը նախնական հավանություն է ստացել Բութանում ասիական կենտրոն բացելու համար, ինչը կարևոր քայլ է տարածաշրջանում իր ներկայությունը ընդլայնելու համար։",
+        "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8GHPP2BJM5QSYM4XB8W5TP3/hi-gate-bhutan2.jpg"
+      },
+      {
+        "headline": "Արդյո՞ք AI-ը կարող է կոտրել Bitcoin-ը. K33-ի հետազոտություն",
+        "summary": "K33 հետազոտական ընկերությունը հայտարարում է, որ չնայած AI-ի միջոցով Riemann Hypothesis-ի ապացույցի մասին մտահոգություններին, Bitcoin-ի գաղտնագրային անվտանգության փոխզիջում չի ցուցադրվել։",
+        "link": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
+        "source": "Decrypt",
+        "enTitle": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-04-gID_7.png@png"
+      },
+      {
+        "headline": "Չինաստանը բլոկչեյն նույնականացման կանոնակարգեր է սահմանում",
+        "summary": "Չինաստանը նոր կանոնակարգեր է հրապարակել բլոկչեյնի վրա հիմնված թվային նույնականացման համար՝ սահմանելով կանոններ միջպլատֆորմային ստուգման և տվյալների գաղտնիության համար՝ ուժի մեջ մտնելով 2027 թվականի մարտին։",
         "link": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
         "enTitle": "China sets March 2027 rollout for blockchain identity regulations",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EVTBT6HP6DPAEHWFE95N9V/stronger-china-flag-overlay.jpeg"
-      },
-      {
-        "headline": "Binance-ի հաքերները $600M են փոխանցել Thorchain-ով",
-        "summary": "Հյուսիսային Կորեայի հետ կապված հաքերները, որոնք կանգնած են Binance-ի կողոպուտի հետևում, ավելի քան 600 միլիոն դոլարի գողացված միջոցներ են ուղղել Thorchain-ի միջոցով՝ չնայած FBI-ի նախազգուշացմանը։",
-        "link": "https://news.bitcoin.com/featured/binance-hackers-funnel-600m-thorchain-despite-fbi-warning/",
-        "source": "Bitcoin News",
-        "enTitle": "Binance Hackers Funnel Over $600M Through Thorchain Despite FBI Warning",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/binance-hackers-funnel-over-600-million-through-thorchain-despite-fbi-warning.png"
-      },
-      {
-        "headline": "Binance-ը կգործարկի tokenized IPO ծրագիր",
-        "summary": "Binance-ը նախատեսում է գործարկել tokenized IPO ծրագիր՝ կարգավորող մարմինների հաստատումից հետո՝ ընդլայնելով իր առաջարկները դեպի tokenized equity ապրանքներ։",
-        "link": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EJFC8H3G5TK8AK4NXK7WYY/he-yi.jpg"
-      },
-      {
-        "headline": "Մեծ Բրիտանիան խստացնում է DeFi կանոնները",
-        "summary": "Միացյալ Թագավորության ֆինանսական կարգավորիչը (FCA) պատրաստվում է խստացնել ապակենտրոնացված ֆինանսների (DeFi) կանոնները՝ վկայակոչելով սպառողների պաշտպանության թույլ մեխանիզմները, ինչին դեմ են Coinbase-ը և Aave-ը։",
-        "link": "https://news.bitcoin.com/defi/uk-fca-plans-strict-defi-rules-as-coinbase-and-aave-push-back/",
-        "source": "Bitcoin News",
-        "enTitle": "UK FCA Plans Strict DeFi Rules as Coinbase and Aave Push Back",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/uk-fca-plans-strict-defi-rules-as-coinbase-and-aave-push-back.jpg"
       }
     ]
   }
