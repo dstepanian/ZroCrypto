@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-01",
-    "ts": 1790856338449,
-    "fng": {
-      "value": 74,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 83955,
-        "change24h": 0.16023255803342074
-      },
-      {
-        "label": "Ethereum",
-        "price": 2706.76,
-        "change24h": 0.444438603865228
-      }
-    ],
-    "overview": "Կրիպտո շուկան շարունակում է աճել՝ պայմանավորված Bitcoin ETF-ների ներհոսքերով և ինստիտուցիոնալ հետաքրքրությամբ, սակայն սեպտեմբերին գրանցվել են զգալի հաքերային կորուստներ։ Կարգավորող մարմինները շարունակում են ակտիվ լինել։",
-    "items": [
-      {
-        "headline": "Bitcoin ETF-ները գրավել են $6.3 միլիարդ",
-        "summary": "Երրորդ եռամսյակում Bitcoin ETF-ները ներգրավել են $6.3 միլիարդ, մինչդեռ BTC-ի գինն աճել է գրեթե 43%-ով։",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-6-3-billion-inflows-q3-btc-rise-43?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin ETFs draw $6.3B in Q3 as BTC price rises nearly 43%",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3V3AAFNW5YNB2QD9324SBKH/bitcoin-price-market-2.jpg"
-      },
-      {
-        "headline": "Citigroup-ը բարձրացրել է Bitcoin-ի թիրախը",
-        "summary": "Citigroup-ը բարձրացրել է Bitcoin-ի 12-ամսյա թիրախը մինչև $113,000, քանի որ ETF-ների ներհոսքերը վերսկսվել են։",
-        "link": "https://www.coindesk.com/markets/2026/10/01/citigroup-raises-12-month-bitcoin-target-to-usd113-000-as-etf-inflows-resume",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Citigroup raises 12-month bitcoin target to $113,000 as ETF inflows resume",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/9a0bc0c257509cbf3765bdb9b9028b2b1bec9a96-5621x3848.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Lloyds-ը և Visa-ն օգտագործել են USDC",
-        "summary": "Lloyds-ը և Visa-ն հաջողությամբ իրականացրել են $750,000 արժողությամբ անդրսահմանային վճարումներ՝ օգտագործելով USDC։",
-        "link": "https://www.theblock.co/news/business/2026-10-01-lloyds-visa-settle-750000-using-usdc-in-live-cross-border-pilot-417378",
-        "source": "The Block",
-        "enTitle": "Lloyds, Visa settle $750,000 using USDC in live cross-border pilot",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/lloyds.png"
-      },
-      {
-        "headline": "MetaMask-ը դուրս է եկել Lido-ից",
-        "summary": "MetaMask-ը դուրս է եկել Lido-ի վալիդատորներից՝ ենթակառուցվածքային անվտանգության միջադեպի պատճառով, սակայն օգտատերերի միջոցներին անմիջական վտանգ չի սպառնում։",
-        "link": "https://decrypt.co/379800/metamask-exits-lido-validators-amid-infrastructure-security-incident",
-        "source": "Decrypt",
-        "enTitle": "MetaMask Exits Lido Validators Amid Infrastructure ‘Security Incident’",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-metamask-fox-gID_7.jpg@png"
-      },
-      {
-        "headline": "Սեպտեմբերին կրիպտո հաքերը հասել է $768M-ի",
-        "summary": "Սեպտեմբերին կրիպտո հաքերային հարձակումների հետևանքով կորուստները գերազանցել են $768 միլիոնը՝ դառնալով 2026 թվականի ամենավատ ամիսը։",
-        "link": "https://cointelegraph.com/news/crypto-hacks-total-766m-in-september-peckshield?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Crypto hacks top $768M in September, worst month of 2026",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3TW968PTRQR89Y2C0JV54QA/hacks.jpg"
-      },
-      {
-        "headline": "Illinois-ը հետաձգել է կրիպտո հարկը",
-        "summary": "Illinois նահանգը համաձայնել է վեց ամսով հետաձգել կրիպտո հարկի կիրառումը, մինչ արդյունաբերությունը շարունակում է դատական պայքարը։",
-        "link": "https://www.coindesk.com/policy/2026/09/30/illinois-agrees-to-six-month-delay-of-crypto-tax-as-industry-continues-court-battle",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Illinois agrees to six-month delay of crypto tax as industry continues court battle",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/edd10316fa7620a12d0bce0492520092d00802b5-4752x3168.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      }
-    ]
-  },
-  {
     "date": "2026-10-02",
     "ts": 1790940974274,
     "fng": {
@@ -4320,6 +4247,79 @@
         "source": "Decrypt",
         "enTitle": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
         "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/digital-yen-decrypt-style-gID_7.jpg@png"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "ts": 1795990939472,
+    "fng": {
+      "value": 11,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 59327,
+        "change24h": 0.05529203214316316
+      },
+      {
+        "label": "Ethereum",
+        "price": 1637.31,
+        "change24h": -0.35304389677550796
+      }
+    ],
+    "overview": "Այսօրվա կրիպտո շուկան բնութագրվում է զգալի արտահոսքերով Bitcoin ETF-ներից, մտահոգություններով AI-ի կողմից գաղտնագրման հնարավոր խախտումների վերաբերյալ և DeFi հատվածում շարունակվող անվտանգության խնդիրներով։ Միևնույն ժամանակ, դրական զարգացումներ են նկատվում կրիպտոյի ինտեգրման և կարգավորման ոլորտում։",
+    "items": [
+      {
+        "headline": "Bitcoin ETF-ներից ռեկորդային արտահոսք",
+        "summary": "Նոյեմբերին ԱՄՆ-ի spot Bitcoin ETF-ներից արտահոսել է մոտ 5.5 միլիարդ դոլար՝ գերազանցելով հունիսի ռեկորդային ցուցանիշը։",
+        "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+        "source": "Decrypt",
+        "enTitle": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png"
+      },
+      {
+        "headline": "Կրիպտոգրաֆները միավորվում են AI-ի սպառնալիքի դեմ",
+        "summary": "Առաջատար կրիպտոգրաֆները ստեղծել են նոր խումբ՝ քննարկելու AI-ի կողմից գաղտնագրման հնարավոր խախտումների շուրջ շրջանառվող լուրերը։",
+        "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/089bca49d9f5290ea633539b959092655e4d5dd0-1250x654.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      },
+      {
+        "headline": "Pots Money-ի շահագործումը հանգեցրել է IBS Token-ի անկման",
+        "summary": "Pots Money-ի $5.72 միլիոն դոլարի շահագործումից հետո IBS Token-ի արժեքը գրեթե 100%-ով անկում է ապրել՝ ընդգծելով DeFi անվտանգության ռիսկերը։",
+        "link": "https://news.bitcoin.com/security/ibs-token-crashes-to-zero-after-5-72m-pots-money-exploit/",
+        "source": "Bitcoin News",
+        "enTitle": "IBS Token Crashes to Zero After $5.72M Pots Money Exploit",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/ibs-token-crashes-to-zero-after-5-72m-pots-money-exploit.png"
+      },
+      {
+        "headline": "Մեծ Բրիտանիայի օրենքը կօգնի վերականգնել stablecoin-ները",
+        "summary": "Մեծ Բրիտանիայի նոր օրինագիծը կարող է թույլ տալ նախարարներին ընդլայնել stablecoin-ների վերականգնման կանոնները ինքնահոսթինգային դրամապանակներից։",
+        "link": "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/",
+        "source": "CryptoSlate",
+        "enTitle": "A UK bill could help recover stablecoins from self-hosted wallets",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/stablecoin-recovery-missing-span.webp"
+      },
+      {
+        "headline": "Binance-ը թույլ է տալիս Հոնկոնգի բաժնետոմսերի առևտուր USDC-ով",
+        "summary": "Binance-ը դեկտեմբերի 1-ից հնարավորություն կտա առևտուր անել ավելի քան 1,000 Հոնկոնգի բաժնետոմսերով և ETF-ներով՝ օգտագործելով USDC stablecoin-ը։",
+        "link": "https://news.bitcoin.com/exchanges/binance-unlocks-over-1000-hong-kong-stocks-for-global-usdc-trading/",
+        "source": "Bitcoin News",
+        "enTitle": "Binance Unlocks Over 1,000 Hong Kong Stocks for Global USDC Trading",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/binance-co-founder-yi-he.jpg"
+      },
+      {
+        "headline": "Քուվեյթում բռնագրավվել են Bitcoin մայնինգի սարքեր",
+        "summary": "Քուվեյթի իշխանությունները բռնագրավել են 362 Bitcoin մայնինգի սարք հինգ բնակելի տներից՝ թիրախավորելով սուբսիդավորվող էլեկտրաէներգիան շահագործող անօրինական գործունեությունը։",
+        "link": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
+        "source": "Bitcoin News",
+        "enTitle": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/kuwait-seizes-hundreds-of-crypto-miners-in-residential-mining-bust.png"
       }
     ]
   }
