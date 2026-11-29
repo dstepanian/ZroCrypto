@@ -4252,9 +4252,9 @@
   },
   {
     "date": "2026-11-29",
-    "ts": 1795904300440,
+    "ts": 1795963578231,
     "fng": {
-      "value": 10,
+      "value": 11,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4262,64 +4262,64 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 59279,
-        "change24h": -0.5918467106384022
+        "price": 60001,
+        "change24h": 1.3106634750064776
       },
       {
         "label": "Ethereum",
-        "price": 1641.75,
-        "change24h": -0.8249155452096655
+        "price": 1661.33,
+        "change24h": 1.0124113745515722
       }
     ],
-    "overview": "Կրիպտո շուկաներում նկատվում են խառը միտումներ, որոնք բնութագրվում են Bitcoin ETF-ներից զգալի արտահոսքերով և Tether-ի իրացվելիության հետ կապված մտահոգություններով։ Միևնույն ժամանակ, կենտրոնական բանկերը և տարածաշրջանային դաշինքները շարունակում են ուսումնասիրել կրիպտոարժույթների և թոքենացված ֆինանսների ներուժը։",
+    "overview": "Կրիպտո շուկաներում նկատվում է խառը տրամադրություն՝ կարգավորող մարմինների նորություններով և Bitcoin ETF-ներից զգալի արտահոսքերով: Այնուամենայնիվ, կենտրոնական բանկերը շարունակում են ուսումնասիրել stablecoin-ների և թոքենիզացված ֆինանսների ինտեգրումը ավանդական բանկային համակարգերում։",
     "items": [
       {
-        "headline": "Tether-ի բաժնետեր է հայտնաբերվել ռուս ներդրող",
-        "summary": "Financial Times-ը բացահայտել է, որ ռուս վենչուրային կապիտալիստ Բեզրոդնիխը Tether-ի բազմամիլիարդանոց բաժնետեր է, ով ներդրում է կատարել մոտ 2017 թվականին։",
+        "headline": "SEC-ի առաջարկը կարող է ազդել կրիպտո ակտիվների վրա",
+        "summary": "ԱՄՆ Արժեթղթերի և բորսաների հանձնաժողովի (SEC) նախագիծը կարող է հանգեցնել որոշ հաճախորդների կրիպտո ակտիվների չստեյքինգի, քանի որ որակավորված պահառուները չեն պահպանի դրանք։",
+        "link": "https://cryptoslate.com/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked/",
+        "source": "CryptoSlate",
+        "enTitle": "The SEC’s custody proposal could leave some client crypto unstaked",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/client-token-return-key.webp"
+      },
+      {
+        "headline": "Binance-ը թույլ է տալիս Հոնկոնգի բաժնետոմսերի առևտուր USDC-ով",
+        "summary": "Binance-ը դեկտեմբերի 1-ից հնարավորություն կտա առևտուր անել ավելի քան 1,000 Հոնկոնգի բաժնետոմսերով և ETF-ներով՝ օգտագործելով USDC stablecoin-ը։",
+        "link": "https://news.bitcoin.com/exchanges/binance-unlocks-over-1000-hong-kong-stocks-for-global-usdc-trading/",
+        "source": "Bitcoin News",
+        "enTitle": "Binance Unlocks Over 1,000 Hong Kong Stocks for Global USDC Trading",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/binance-co-founder-yi-he.jpg"
+      },
+      {
+        "headline": "Ռուս միլիարդատերը կապված է Tether-ի հետ",
+        "summary": "Financial Times-ը հայտնում է, որ ռուս վենչուրային կապիտալիստ Վիտալի Բեզրոդնիխը բազմամիլիարդանոց բաժնետեր է Tether-ում։",
         "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
         "source": "The Block",
         "enTitle": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
         "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/drawkit-illustrations-5xlHjrzQO54-unsplash-1.jpg"
       },
       {
-        "headline": "Bitcoin ETF-ներից ռեկորդային արտահոսք",
-        "summary": "ԱՄՆ-ի spot Bitcoin ETF-ներից գրանցվել է ռեկորդային $5.78 միլիարդի արտահոսք, որը ղեկավարում է BlackRock-ը $4.83 միլիարդով։",
-        "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
+        "headline": "Bitcoin ETF-ներից արտահոսքերը հասել են $5.39B-ի",
+        "summary": "ԱՄՆ-ի spot Bitcoin ETF-ներից նոյեմբերին արտահոսքերը ռեկորդային $5.39B են կազմել։",
+        "link": "https://news.bitcoin.com/featured/bitcoin-etf-outflows-hit-5-39b-an-eth-whales-31k-to-87m-bet-and-more-weekly-recap/",
         "source": "Bitcoin News",
-        "enTitle": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit.jpg"
+        "enTitle": "Bitcoin ETF Outflows Hit $5.39B, an ETH Whale’s $31K to $87M Bet, And More – Weekly Recap",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoin-etf-outflows-hit-5-39b-an-eth-whales-31k-to-87m-bet-and-more--weekly-recap.png"
       },
       {
-        "headline": "Bitcoin-ի վերականգնման խնդիրը Tether-ի հետ",
-        "summary": "Bitcoin-ի վերականգնումը բախվում է $12.9 միլիարդի իրացվելիության խնդրի, քանի որ Tether-ի USDT-ի մատակարարումը շարունակում է կրճատվել։",
-        "link": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
-        "source": "CryptoSlate",
-        "enTitle": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/bitcoin-usdt-liquidity-drain.webp"
-      },
-      {
-        "headline": "Liquid Network-ի հաքերները տեղափոխել են BTC",
-        "summary": "Liquid Network-ի հաքերները, ամիսներ շարունակ պասիվ լինելուց հետո, տեղափոխել են 598.5 BTC՝ մոտ $35.5 միլիոն արժողությամբ։",
-        "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+        "headline": "Binance-ը Bitcoin է տեղափոխում արտակարգ հիմնադրամից",
+        "summary": "Binance-ը 7,500 Bitcoin է տեղափոխում իր արտակարգ հիմնադրամից դեպի կորպորատիվ գանձարան՝ փոխարինելով դրանք 500 միլիոն USDC-ով։",
+        "link": "https://news.bitcoin.com/exchanges/binance-moves-7500-bitcoin-out-of-emergency-fund-in-500m-usdc-swap/",
         "source": "Bitcoin News",
-        "enTitle": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy.png"
+        "enTitle": "Binance Moves 7,500 Bitcoin Out of Emergency Fund in $500M USDC Swap",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/binance-suspending-crypto-services-in-eu-markets-mica.jpg"
       },
       {
-        "headline": "Ճապոնիայի Կենտրոնական բանկը ուսումնասիրում է Stablecoins-ը",
-        "summary": "Ճապոնիայի Կենտրոնական բանկը ուսումնասիրում է, թե ինչպես կարող են stablecoins-ը և թոքենացված ֆինանսները ինտեգրվել ավանդական բանկային համակարգին։",
+        "headline": "Ճապոնիայի Կենտրոնական բանկը ուսումնասիրում է stablecoin-ները",
+        "summary": "Ճապոնիայի Կենտրոնական բանկը ուսումնասիրում է, թե ինչպես կարող են բլոկչեյնի վրա հիմնված փողերը աշխատել ավանդական վճարային համակարգերի հետ։",
         "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
         "source": "Decrypt",
         "enTitle": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
         "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/digital-yen-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "Trump-ի հետ կապված WLFI նախագծի փլուզում",
-        "summary": "Դոնալդ Թրամփի կողմից աջակցվող WLFI նախագիծը կորցրել է գրեթե կես միլիարդ դոլար շուկայական արժեք, իսկ USD1 stablecoin-ը կորցրել է իր կապը դոլարի հետ։",
-        "link": "https://cryptoslate.com/donald-trump-backed-wlfi-loses-nearly-half-a-billion-dollars-in-market-value-as-usd1-breaks-peg/",
-        "source": "CryptoSlate",
-        "enTitle": "Donald Trump-backed WLFI loses nearly half a billion dollars in market value as USD1 breaks peg",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/wlfi-usd1-peg-gap.webp"
       }
     ]
   }
