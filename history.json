@@ -4252,9 +4252,9 @@
   },
   {
     "date": "2026-11-30",
-    "ts": 1795990939472,
+    "ts": 1796061006067,
     "fng": {
-      "value": 11,
+      "value": 19,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4262,64 +4262,64 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 59327,
-        "change24h": 0.05529203214316316
+        "price": 58936,
+        "change24h": -1.5910414371329464
       },
       {
         "label": "Ethereum",
-        "price": 1637.31,
-        "change24h": -0.35304389677550796
+        "price": 1641.5,
+        "change24h": -0.7068381562880394
       }
     ],
-    "overview": "Այսօրվա կրիպտո շուկան բնութագրվում է զգալի արտահոսքերով Bitcoin ETF-ներից, մտահոգություններով AI-ի կողմից գաղտնագրման հնարավոր խախտումների վերաբերյալ և DeFi հատվածում շարունակվող անվտանգության խնդիրներով։ Միևնույն ժամանակ, դրական զարգացումներ են նկատվում կրիպտոյի ինտեգրման և կարգավորման ոլորտում։",
+    "overview": "Bitcoin-ի շուկան բախվում է զգալի արտահոսքերի ETF-ներից և Strategy ընկերության MSCI ինդեքսից հեռացման հետ կապված մտահոգություններին, ինչը ճնշում է գների վրա։ Միևնույն ժամանակ, կան դրական զարգացումներ, ինչպիսիք են նոր ETF-ների առաջարկները և DeFi-ի իրացվելիության խնդիրների լուծումները, իսկ AI-ի կողմից կրիպտոարժույթների գաղտնագրումը կոտրելու վերաբերյալ մտավախությունները հերքվել են։",
     "items": [
       {
-        "headline": "Bitcoin ETF-ներից ռեկորդային արտահոսք",
-        "summary": "Նոյեմբերին ԱՄՆ-ի spot Bitcoin ETF-ներից արտահոսել է մոտ 5.5 միլիարդ դոլար՝ գերազանցելով հունիսի ռեկորդային ցուցանիշը։",
-        "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+        "headline": "Strategy-ն գնում է Bitcoin՝ MSCI ինդեքսից հեռացվելուց առաջ",
+        "summary": "Strategy ընկերությունը գնել է 71.5 միլիոն դոլարի Bitcoin, քանի որ այն հեռացվում է MSCI բաժնետոմսերի ինդեքսներից։",
+        "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
         "source": "Decrypt",
-        "enTitle": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png"
+        "enTitle": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png@png"
       },
       {
-        "headline": "Կրիպտոգրաֆները միավորվում են AI-ի սպառնալիքի դեմ",
-        "summary": "Առաջատար կրիպտոգրաֆները ստեղծել են նոր խումբ՝ քննարկելու AI-ի կողմից գաղտնագրման հնարավոր խախտումների շուրջ շրջանառվող լուրերը։",
-        "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+        "headline": "Bitcoin ETF-ներից 1.64 միլիարդ դոլարի արտահոսք",
+        "summary": "ԱՄՆ-ի spot Bitcoin ETF-ները հինգերորդ շաբաթն անընդմեջ գրանցել են 1.64 միլիարդ դոլարի արտահոսք, ընդ որում BlackRock-ը գլխավորում է հետգնումների նոր ալիքը։",
+        "link": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-shed-1-64b-outflows-jump-15-losing-streak-5-weeks/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin ETFs Shed $1.64B, Daily Outflows Jump 15% as Losing Streak Hits 5 Weeks",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/bitcoin-etfs-lose-1-64b-as-average-daily-outflows-jump-15.jpg"
+      },
+      {
+        "headline": "Anthropic-ի կրիպտո բացահայտումը չի սպառնում Bitcoin-ին",
+        "summary": "Կրիպտոգրաֆ Նադիմ Կոբեյսին հայտարարել է, որ Anthropic-ի առաջիկա կրիպտովերլուծական արդյունքը իրական է, բայց չի սպառնում Bitcoin-ին կամ Ethereum-ին։",
+        "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+        "source": "Decrypt",
+        "enTitle": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png"
+      },
+      {
+        "headline": "Galaxy Digital-ը լուծում է Sky-ի stUSDS վարկային ֆոնդի խնդիրը",
+        "summary": "Galaxy Digital-ը գլխավորել է 103 միլիոն դոլարի գործարք՝ օգնելու ապասառեցնել Sky-ի stUSDS վարկային ֆոնդը։",
+        "link": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/089bca49d9f5290ea633539b959092655e4d5dd0-1250x654.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        "enTitle": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/75ec71b975d23c7a44a70066a9200a0c7f22017c-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       },
       {
-        "headline": "Pots Money-ի շահագործումը հանգեցրել է IBS Token-ի անկման",
-        "summary": "Pots Money-ի $5.72 միլիոն դոլարի շահագործումից հետո IBS Token-ի արժեքը գրեթե 100%-ով անկում է ապրել՝ ընդգծելով DeFi անվտանգության ռիսկերը։",
-        "link": "https://news.bitcoin.com/security/ibs-token-crashes-to-zero-after-5-72m-pots-money-exploit/",
-        "source": "Bitcoin News",
-        "enTitle": "IBS Token Crashes to Zero After $5.72M Pots Money Exploit",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/ibs-token-crashes-to-zero-after-5-72m-pots-money-exploit.png"
+        "headline": "Binance-ի արտակարգ ֆոնդում այլևս Bitcoin չկա",
+        "summary": "Binance բորսան իր օգտատերերի պաշտպանության ֆոնդից դուրս է բերել վերջին 7,500 BTC-ն՝ վկայակոչելով կարգավորող մարմնի պահանջը։",
+        "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/d9828d5a1dcf4e1f9551968a3a6c2c75a4fc3166-3657x2057.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       },
       {
-        "headline": "Մեծ Բրիտանիայի օրենքը կօգնի վերականգնել stablecoin-ները",
-        "summary": "Մեծ Բրիտանիայի նոր օրինագիծը կարող է թույլ տալ նախարարներին ընդլայնել stablecoin-ների վերականգնման կանոնները ինքնահոսթինգային դրամապանակներից։",
-        "link": "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/",
-        "source": "CryptoSlate",
-        "enTitle": "A UK bill could help recover stablecoins from self-hosted wallets",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/stablecoin-recovery-missing-span.webp"
-      },
-      {
-        "headline": "Binance-ը թույլ է տալիս Հոնկոնգի բաժնետոմսերի առևտուր USDC-ով",
-        "summary": "Binance-ը դեկտեմբերի 1-ից հնարավորություն կտա առևտուր անել ավելի քան 1,000 Հոնկոնգի բաժնետոմսերով և ETF-ներով՝ օգտագործելով USDC stablecoin-ը։",
-        "link": "https://news.bitcoin.com/exchanges/binance-unlocks-over-1000-hong-kong-stocks-for-global-usdc-trading/",
-        "source": "Bitcoin News",
-        "enTitle": "Binance Unlocks Over 1,000 Hong Kong Stocks for Global USDC Trading",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/binance-co-founder-yi-he.jpg"
-      },
-      {
-        "headline": "Քուվեյթում բռնագրավվել են Bitcoin մայնինգի սարքեր",
-        "summary": "Քուվեյթի իշխանությունները բռնագրավել են 362 Bitcoin մայնինգի սարք հինգ բնակելի տներից՝ թիրախավորելով սուբսիդավորվող էլեկտրաէներգիան շահագործող անօրինական գործունեությունը։",
-        "link": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
-        "source": "Bitcoin News",
-        "enTitle": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/kuwait-seizes-hundreds-of-crypto-miners-in-residential-mining-bust.png"
+        "headline": "Մալայզիայում գործարկվել է առաջին Shariah-համապատասխան Bitcoin ETF-ը",
+        "summary": "Մալայզիայում գործարկվել է երկրի առաջին Shariah-համապատասխան spot Bitcoin ETF-ը, որը հասանելի է մանրածախ ներդրողներին։",
+        "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/b1b82813038fc71a78c078671ff2a6ae68401143-1920x1277.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
