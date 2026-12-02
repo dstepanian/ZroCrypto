@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-02",
-    "ts": 1790940974274,
-    "fng": {
-      "value": 72,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 86482,
-        "change24h": 3.1647849337611866
-      },
-      {
-        "label": "Ethereum",
-        "price": 2749.57,
-        "change24h": 1.9701624320895876
-      }
-    ],
-    "overview": "Շուկան դրական տրամադրություն է ցուցաբերում՝ պայմանավորված Bitcoin ETF-ների ներհոսքերով և ինստիտուցիոնալ ընդունմամբ, սակայն շարունակվում են նաև կարգավորող մարմինների գործողությունները և կենտրոնական բանկերի կողմից բլոկչեյն տեխնոլոգիաների ուսումնասիրությունները։",
-    "items": [
-      {
-        "headline": "ԱՄՆ-ը թիրախավորում է ռուսական կրիպտո ցանցը",
-        "summary": "ԱՄՆ-ը պատժամիջոցներ է կիրառել Ռուսաստանի հետ կապված 17 միլիարդ դոլար արժողությամբ կրիպտո վճարային ցանցի դեմ, որը USDT է օգտագործում որպես փախուստի ուղի։",
-        "link": "https://cryptoslate.com/us-targets-17-billion-russia-linked-crypto-payment-network-using-usdt-as-an-escape-route/",
-        "source": "CryptoSlate",
-        "enTitle": "US targets $17 billion Russia-linked crypto payment network using USDT as an escape route",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/a7-sanctions-container-route.webp"
-      },
-      {
-        "headline": "Արժույթի միջազգային հիմնադրամը ներում է Էլ Սալվադորին",
-        "summary": "Արժույթի միջազգային հիմնադրամը (IMF) ներել է Էլ Սալվադորի կողմից Bitcoin-ի հետ կապված պարտավորությունների խախտումը՝ բացելով 138 միլիոն դոլարի վճարումը։",
-        "link": "https://news.bitcoin.com/crypto-news/imf-waives-el-salvadors-bitcoin-breach-to-unlock-138m-payout/",
-        "source": "Bitcoin News",
-        "enTitle": "IMF Waives El Salvador’s Bitcoin Breach to Unlock $138M Payout",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/imf-logo-signboard-768x432.jpg"
-      },
-      {
-        "headline": "ԵԿԲ-ն ներկայացնում է կենտրոնական բանկի փողի մոդելներ",
-        "summary": "Եվրոպական Կենտրոնական Բանկը (ECB) ներկայացրել է երեք մոդել՝ կենտրոնական բանկի փողը բլոկչեյնի վրա տեղադրելու համար, քանի որ ֆինանսական հաստատություններն ուսումնասիրում են հաշվարկային ենթակառուցվածքները։",
-        "link": "https://www.theblock.co/news/regulation/2026-10-02-ecb-outlines-three-models-for-putting-central-bank-money-onchain-417552",
-        "source": "The Block",
-        "enTitle": "ECB outlines three models for putting central bank money onchain",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/ecb.png"
-      },
-      {
-        "headline": "ԱՄՆ կարգավորիչները նախաձեռնում են կրիպտո գործողություններ",
-        "summary": "ԱՄՆ կարգավորիչները, ներառյալ SEC-ը, առաջարկել են կրիպտո ակտիվների պահպանման նոր շրջանակ, ինչը ամրապնդում է Bitcoin-ի ապագա ներուժը։",
-        "link": "https://cryptoslate.com/bitcoins-113000-case-strengthens-as-us-regulators-push-9-crypto-actions/",
-        "source": "CryptoSlate",
-        "enTitle": "Bitcoin’s $113,000 case strengthens as US regulators push 9 crypto actions",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/bitcoin-sec-cftc-bridge.webp"
-      },
-      {
-        "headline": "Spot Bitcoin ETF-ները գրանցել են մեծ ներհոսքեր",
-        "summary": "Spot Bitcoin ETF-ները սեպտեմբերին գրանցել են 2.7 միլիարդ դոլարի զուտ ներհոսքեր՝ ցույց տալով ինստիտուցիոնալ պահանջարկի շարունակական աճ։",
-        "link": "https://www.theblock.co/news/markets/2026-10-02-spot-bitcoin-etfs-september-inflows-417547",
-        "source": "The Block",
-        "enTitle": "Spot bitcoin ETFs log $2.7 billion in September inflows as institutional demand holds",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/09/article-16x9-v2.png"
-      },
-      {
-        "headline": "Solana-ն մուտք է գործում ԱՄՆ բանկային ոլորտ",
-        "summary": "Solana բլոկչեյնը մուտք է գործել ԱՄՆ բանկային ոլորտ՝ Հյուսիսային Դակոտայի 90 բանկերի առաջնորդությամբ՝ ինստիտուցիոնալ հասանելիություն ապահովելով։",
-        "link": "https://cryptoslate.com/solana-enters-us-banking-with-90-north-dakota-banks-lead-it/",
-        "source": "CryptoSlate",
-        "enTitle": "Solana enters US banking with 90 North Dakota banks leading it",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/north-dakota-token-route-standard.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-03",
     "ts": 1791053657897,
     "fng": {
@@ -4320,6 +4247,79 @@
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
         "image": "https://cdn.sanity.io/images/s3y3vcno/production/b1b82813038fc71a78c078671ff2a6ae68401143-1920x1277.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "ts": 1796172265924,
+    "fng": {
+      "value": 12,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 59568,
+        "change24h": 0.23727536906651567
+      },
+      {
+        "label": "Ethereum",
+        "price": 1659.13,
+        "change24h": 0.03196783264113348
+      }
+    ],
+    "overview": "Այսօրվա կրիպտո շուկան բնութագրվում է կարգավորող մարմինների զարգացումներով, խոշոր բորսաների համար համապատասխանության մարտահրավերներով և տեխնոլոգիական նորարարություններով։ Արհեստական բանականության հետ կապված կրիպտո անվտանգության շուրջ մտահոգությունները նույնպես օրվա կարևոր իրադարձություններից էին։",
+    "items": [
+      {
+        "headline": "Binance-ը պահել է թմրանյութերի հետ կապված աշխատակցի",
+        "summary": "New York Times-ը հայտնել է, որ Binance-ը մեկ տարուց ավելի պահել է մի աշխատակցի, ով գումար է տեղափոխել թմրանյութերի ապօրինի շրջանառության հետ կապված օգտատերերի հետ։",
+        "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+        "source": "Decrypt",
+        "enTitle": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/binance-decrypt-syle-01-gID_7.png@png"
+      },
+      {
+        "headline": "Սենատը հաստատել է SEC-ի նոր թեկնածուներին",
+        "summary": "ԱՄՆ Սենատի բանկային հանձնաժողովը հաստատել է նախագահ Թրամփի կողմից առաջադրված SEC-ի հանձնակատարների թեկնածուներին՝ ուղղորդելով նրանց դեպի վերջնական հաստատում։",
+        "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/e6a479e8a6bf55e1ed95d1bcac3dfdd338fcd666-1159x805.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      },
+      {
+        "headline": "Fed-ը մտահոգված է stablecoin-ի կանոնների շուրջ",
+        "summary": "Fed-ի Բոումանը զգուշացրել է, որ stablecoin-ների կանոնները կարող են չհասցնել GENIUS Act-ի ուժի մեջ մտնելու ամսաթվին։",
+        "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg"
+      },
+      {
+        "headline": "Կրիպտո ընկերությունները արձագանքում են Anthropic-ի հետազոտությանը",
+        "summary": "Coinbase-ը և այլ ընկերություններ արձագանքել են Anthropic-ի քվանտային կրիպտոգրաֆիայի վերաբերյալ հետազոտությանը՝ կոչ անելով կրիպտո արդյունաբերությանը շարունակել փորձարկել կրիպտոգրաֆիկ պաշտպանությունները։",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+        "source": "The Block",
+        "enTitle": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2207685673-scaled.jpg"
+      },
+      {
+        "headline": "Fireblocks-ը ներկայացնում է քվանտային դիմացկուն Bitcoin գործարքներ",
+        "summary": "Fireblocks-ը ներկայացրել է Post-Quantum Bitcoin՝ հնարավորություն տալով կատարել քվանտային դիմացկուն գործարքներ առանց soft fork-ի անհրաժեշտության։",
+        "link": "https://news.bitcoin.com/technology/fireblocks-debuts-quantum-resistant-bitcoin-transactions-no-fork-required/",
+        "source": "Bitcoin News",
+        "enTitle": "Fireblocks Debuts Quantum-Resistant Bitcoin Transactions With No Fork Required",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/fireblocks-debuts-quantum-resistant-bitcoin-transactions-with-no-fork-required.png"
+      },
+      {
+        "headline": "Bitcoin L2-ներից կապիտալի արտահոսք",
+        "summary": "Bitcoin L2-ները և sidechain-ները բախվում են $626 միլիոն կապիտալի արտահոսքի՝ Lightning-ի, Liquid-ի, Stacks-ի և Rootstock-ի նկատմամբ հետաքրքրության նվազման պատճառով։",
+        "link": "https://news.bitcoin.com/featured/bitcoin-l2s-sidechains-face-brutal-626-million-capital-exodus/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin L2s and Sidechains Face Brutal $626 Million Capital Exodus",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-l2s-and-sidechains-face-brutal-626-million-capital-exodus.png"
       }
     ]
   }
