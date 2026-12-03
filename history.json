@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-03",
-    "ts": 1791053657897,
-    "fng": {
-      "value": 67,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 84926,
-        "change24h": 0.876219918829181
-      },
-      {
-        "label": "Ethereum",
-        "price": 2683.66,
-        "change24h": 0.8502231301685018
-      }
-    ],
-    "overview": "Կրիպտոարժույթների շուկան այսօր բնութագրվում է կարգավորող մարմինների ակտիվությամբ ինչպես Եվրոպայում, այնպես էլ ԱՄՆ-ում, ինչպես նաև նորարարական տեխնոլոգիաների, ինչպիսիք են AI-ն և թոքենիզացիան, աճող ազդեցությամբ:",
-    "items": [
-      {
-        "headline": "Bitcoin-ի հեռանկարը դեպի $97K",
-        "summary": "Աշխատատեղերի թույլ տվյալները և ներդրումային պահանջարկի աճը նպաստում են Bitcoin-ի վերականգնմանը՝ հնարավորություն տալով հասնել $97K-ի։",
-        "link": "https://news.bitcoin.com/market-updates/analyst-sees-bitcoin-path-to-97k-as-weak-jobs-data-shift-fed-odds/",
-        "source": "Bitcoin News",
-        "enTitle": "Analyst Sees Bitcoin Path to $97K as Weak Jobs Data Shift Fed Odds",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/bitcoin-price-oct-3-768x432.jpg"
-      },
-      {
-        "headline": "Chainalysis-ը AI-ով հետևել է Bitget հաքերին",
-        "summary": "Chainalysis ընկերությունը AI-ի միջոցով հետևել է Bitget-ից գողացված $387 միլիոնին մինչև Հյուսիսային Կորեա՝ չորս բլոկչեյնների վրա։",
-        "link": "https://decrypt.co/380005/chainalysis-ai-87m-bitget-hack-north-korea",
-        "source": "Decrypt",
-        "enTitle": "Chainalysis Used AI to Trace the $387M Bitget Hack Back to North Korea",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/north-korea-missiles-dprk-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "ԵՄ-ն առաջարկում է սահմանափակել stablecoin-ների ծառայությունները",
-        "summary": "ESMA-ն առաջարկում է դադարեցնել ԵՄ-ում ոչ համապատասխան stablecoin-ների պահպանման և փոխանցման ծառայությունները, եթե առաջարկը օրենք դառնա։",
-        "link": "https://cryptoslate.com/esma-proposes-ending-eu-custody-and-transfer-services-for-non-compliant-stablecoins/",
-        "source": "CryptoSlate",
-        "enTitle": "ESMA proposes ending EU custody and transfer services for non-compliant stablecoins",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/eu-stablecoin-compliance-split.webp"
-      },
-      {
-        "headline": "Կրիպտո կարգավորման մարտահրավերները ԱՄՆ-ում",
-        "summary": "ԱՄՆ-ում կրիպտոարժույթների կարգավորման առաջընթացը կարող է զրոյանալ նոր Կոնգրեսի երդմնակալությունից հետո, քանի որ հիմնական սենատորները չեն վերընտրվի։",
-        "link": "https://www.coindesk.com/opinion/2026/10/03/crypto-s-sisyphean-struggle",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Crypto's Sisyphean struggle",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/9c67f41829d4e98f8dbf16e4e85e83dc931e2d2b-4162x4724.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "BlackRock-ը ցուցադրում է թոքենիզացիայի ապագան",
-        "summary": "BlackRock-ը ներկայացնում է, թե ինչպես թոքենիզացիան կարող է փոխել ներդրումային պորտֆելները՝ թույլ տալով իրական ժամանակում առևտուր, վերահաշվեկշռում և կառավարում։",
-        "link": "https://www.coindesk.com/business/2026/10/03/blackrock-offers-a-glimpse-of-how-tokenization-may-change-your-investment-portfolio",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "BlackRock offers a glimpse of how tokenization may change your investment portfolio",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/ebc74e2355bdaf89e5b68901d1642e7e17f7a651-5637x3824.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Բանկերը դատի են տալիս OCC-ին կրիպտո լիցենզիաների համար",
-        "summary": "Համայնքային բանկերի խումբը դատի է տվել OCC-ին՝ մեղադրելով կարգավորող մարմնին իր լիազորությունները գերազանցելու մեջ՝ կրիպտո ընկերություններին վստահության բանկային լիցենզիաներ տրամադրելով։",
-        "link": "https://cointelegraph.com/news/community-banks-sue-occ-over-trust-bank-charters-of-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Community banks sue OCC over trust bank charters of crypto firms",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M40GZ6STY7R8TJPNFCZ17PJ8/courtroom-court-lawsuit-justice-jurisdiction-breaking-news-3.png"
-      }
-    ]
-  },
-  {
     "date": "2026-10-04",
     "ts": 1791140090979,
     "fng": {
@@ -4320,6 +4247,71 @@
         "source": "Bitcoin News",
         "enTitle": "Bitcoin L2s and Sidechains Face Brutal $626 Million Capital Exodus",
         "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-l2s-and-sidechains-face-brutal-626-million-capital-exodus.png"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "ts": 1796277304596,
+    "fng": {
+      "value": 13,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 57166,
+        "change24h": -4.406727334827024
+      },
+      {
+        "label": "Ethereum",
+        "price": 1592.8,
+        "change24h": -4.446957296242291
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ՝ պայմանավորված մակրոտնտեսական սպասումներով և բորսայական ֆոնդերից արտահոսքերով, մինչդեռ կարգավորող մարմինները խստացնում են վերահսկողությունը տարբեր ուղղություններով։",
+    "items": [
+      {
+        "headline": "Bitcoin-ի գինը նվազել է շուկայական ճնշման հետևանքով",
+        "summary": "Bitcoin-ը նվազել է մակրոտնտեսական մտահոգությունների և շուկայում առկա լայնածավալ իրացված վնասների ֆոնին։",
+        "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Bitcoin falls under $58,000 as 50-basis-point Fed hike talk resurfaces",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/26afa67860b8cc04128c29d4ea1f27275fb8403c-2190x1086.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      },
+      {
+        "headline": "ETF-ների արտահոսքի հիմնական պատճառները",
+        "summary": "Վերլուծաբանները նշում են, որ Bitcoin ETF-ներից գրանցված զգալի արտահոսքերի մեծ մասը հեջ-ֆոնդերի կողմից իրականացվող բազային առևտրի փակման հետևանք է։",
+        "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+        "source": "Decrypt",
+        "enTitle": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-B2-decrypt-style-gID_7.png@png"
+      },
+      {
+        "headline": "Հարավային Կորեան խստացնում է կանոնները",
+        "summary": "Հարավային Կորեան քրեական պատասխանատվություն է սահմանել չգրանցված անդրսահմանային կրիպտոփոխանցման ծառայությունների համար։",
+        "link": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
+        "source": "CryptoSlate",
+        "enTitle": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/korea-crypto-registration-gate.webp"
+      },
+      {
+        "headline": "Կալիֆոռնիան դատական հայց է ներկայացրել Kalshi-ի դեմ",
+        "summary": "Կալիֆոռնիայի գլխավոր դատախազը դատական հայց է հարուցել Kalshi-ի դեմ՝ կանխատեսումների շուկան որակելով որպես անօրինական մոլեխաղային գործունեություն։",
+        "link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+        "source": "The Block",
+        "enTitle": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg"
+      },
+      {
+        "headline": "NSA-ն հրատապ անցում է պահանջում քվանտային անվտանգության",
+        "summary": "ԱՄՆ Ազգային անվտանգության գործակալությունը հորդորում է արագացնել անցումը հետքվանտային կրիպտոգրաֆիային՝ արհեստական բանականության ոլորտի նոր բացահայտումներից հետո։",
+        "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+        "source": "Decrypt",
+        "enTitle": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png"
       }
     ]
   }
