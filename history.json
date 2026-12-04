@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-04",
-    "ts": 1791140090979,
-    "fng": {
-      "value": 65,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 85324,
-        "change24h": 0.4725326044620624
-      },
-      {
-        "label": "Ethereum",
-        "price": 2700.57,
-        "change24h": 0.6334417997050124
-      }
-    ],
-    "overview": "Այսօրվա կրիպտո նորությունները ցույց են տալիս կարգավորող մարմինների կողմից շարունակական ուշադրություն և շուկայի դինամիկա։ Մինչ SEC-ը հաստատում է նոր ֆյուչերսային ETF-ներ, բանկային հատվածը շարունակում է մարտահրավեր նետել կրիպտոյի ինտեգրմանը ավանդական ֆինանսներին։",
-    "items": [
-      {
-        "headline": "SEC-ը հաստատել է 3x Bitcoin և Ether ֆյուչերսային ֆոնդերը",
-        "summary": "ԱՄՆ Արժեթղթերի և բորսաների հանձնաժողովը (SEC) հաստատել է Bitcoin և Ether ֆյուչերսային ֆոնդերի ցուցակագրումը, որոնք նպատակ ունեն օրական եռակի շահույթ ապահովել։",
-        "link": "https://cryptoslate.com/3x-bitcoin-and-ether-futures-funds-clear-sec-listing-hurdle/",
-        "source": "CryptoSlate",
-        "enTitle": "3x Bitcoin and Ether futures funds clear SEC listing hurdle",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/3x-crypto-start-line.webp"
-      },
-      {
-        "headline": "Թրամփը նշանակել է Ջեյ Քլեյթոնին AI-ի ղեկավար",
-        "summary": "Նախագահ Թրամփը նշանակել է նախկին SEC նախագահ Ջեյ Քլեյթոնին՝ ով հայտնի է Ripple-ի դեմ հայցով, գլխավորելու դաշնային AI քաղաքականությունը համակարգող նոր «Super Intelligence Force»-ը։",
-        "link": "https://decrypt.co/380019/trump-jay-clayton-sec-ripple-ai-push-super-intelligence",
-        "source": "Decrypt",
-        "enTitle": "Trump Taps Jay Clayton, the SEC Chair Who Sued Ripple, to Lead AI Push",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2021/04/bitcoin-jay-clayton-sec-gID_4.jpg@png"
-      },
-      {
-        "headline": "Բանկային խումբը դատի է տվել կրիպտոյի դեմ",
-        "summary": "Անկախ Համայնքային Բանկիրների Ամերիկյան Ասոցիացիան դատի է տվել՝ փորձելով արգելափակել կրիպտո ընկերությունների մուտքը բանկային համակարգ՝ առանց ավանդական բանկերի պաշտպանության։",
-        "link": "https://decrypt.co/380017/banking-group-sues-block-crypto-side-door-banking",
-        "source": "Decrypt",
-        "enTitle": "Banking Group Sues to Block Crypto's 'Side Door' Into the Banking System",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/banks2-gID_7.jpg@png"
-      },
-      {
-        "headline": "Bitcoin ETF-ները ներգրավել են $134 միլիոն",
-        "summary": "Հոկտեմբերի առաջին երկու առևտրային օրերին Spot Bitcoin ETF-ները ներգրավել են $134.4 միլիոն, ինչը վկայում է շուկայի դրական տրամադրությունների մասին։",
-        "link": "https://decrypt.co/380007/uptober-starts-green-bitcoin-etfs-draw-134-million",
-        "source": "Decrypt",
-        "enTitle": "'Uptober' Starts Green as Bitcoin ETFs Draw $134 Million",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-05-gID_7.png@png"
-      },
-      {
-        "headline": "Near Intents-ը վերականգնել է $3.8 միլիոն",
-        "summary": "Near Intents-ը հայտարարել է, որ հաքերային հարձակման հետևանքով կորցրած մոտ $3.8 միլիոնը ամբողջությամբ վերադարձվել է՝ հարձակվողին 48-ժամյա վերջնագրից հետո։",
-        "link": "https://decrypt.co/380014/near-intents-recovers-3-8-million-after-48-hour-ultimatum",
-        "source": "Decrypt",
-        "enTitle": "'We Have Identified You, Sir': Near Intents Recovers $3.8 Million After 48-Hour Ultimatum",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Crime-crypto-decrypt-style-01-gID_7.png@png"
-      },
-      {
-        "headline": "Գանձապետարանի նոր կանոնները կփոխեն stablecoin-ները",
-        "summary": "ԱՄՆ Գանձապետարանի նոր կանոնները կարող են փոխել stablecoin թողարկողների կողմից դոլարների վերադարձման մեխանիզմները, ինչը կազդի կրիպտո շուկայի վրա։",
-        "link": "https://cryptoslate.com/new-treasury-rules-could-change-how-stablecoin-issuers-get-your-dollars-back/",
-        "source": "CryptoSlate",
-        "enTitle": "New Treasury rules could change how stablecoin issuers get your dollars back",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/treasury-clearing-stablecoins-1.webp"
-      }
-    ]
-  },
-  {
     "date": "2026-10-05",
     "ts": 1791205470541,
     "fng": {
@@ -4312,6 +4239,71 @@
         "source": "Decrypt",
         "enTitle": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
         "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "ts": 1796366117949,
+    "fng": {
+      "value": 6,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 51902,
+        "change24h": -9.403617325985426
+      },
+      {
+        "label": "Ethereum",
+        "price": 1555.34,
+        "change24h": -2.8534793171604744
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բախվել է լուրջ անկման և խուճապի՝ պայմանավորված կվանտային սպառնալիքների մասին վերջին զգուշացումներով, ինչը ստիպել է առաջատար բլոկչեյններին և ընկերություններին արագացնել անվտանգության նոր միջոցների մշակումը:",
+    "items": [
+      {
+        "headline": "Bitcoin-ի կուրսը կտրուկ անկում է ապրել",
+        "summary": "Կվանտային խուճապի ֆոնին Bitcoin-ի գինը կտրուկ նվազել է՝ հանգեցնելով շուկայում միլիարդավոր դոլարների լիկվիդացիաների:",
+        "link": "https://news.bitcoin.com/market-updates/bitcoin-nears-1-trillion-market-cap-as-quantum-panic-grips-investors/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Nears $1 Trillion Market Cap as Quantum Panic Grips Investors",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-nears-1-trillion-market-cap-as-quantum-panic-grips-investors-768x432.png"
+      },
+      {
+        "headline": "Կվանտային սպառնալիքներն ու Bitcoin-ի պաշտպանությունը",
+        "summary": "Bitcoin Core-ի մշակողները և առաջատար ծրագրավորողներն առաջնահերթություն են տվել հետկվանտային ստորագրությունների ներդրմանը մինչև 2027 թվականի հունվարը:",
+        "link": "https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/",
+        "source": "Bitcoin News",
+        "enTitle": "9 Bitcoin Developers Make Joint Statement Prioritizing Quantum Defense",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/9-bitcoin-developers-make-a-joint-statement-prioritizing-quantum-defense-768x432.png"
+      },
+      {
+        "headline": "Coinbase-ը հայտարարել է Code Red",
+        "summary": "ԱՄՆ հետախուզության զգուշացումներից հետո Coinbase-ի ղեկավարությունը հրամայել է արագացնել կվանտային անվտանգության միջոցների կիրառումը:",
+        "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+        "source": "Decrypt",
+        "enTitle": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/brian-armstrong-coinbase-decrypt-style-3-gID_7.jpg@png"
+      },
+      {
+        "headline": "Ethereum-ը և Solana-ն արագացնում են թարմացումները",
+        "summary": "Ethereum-ի և Solana-ի հիմնադրամներն ուժեղացնում են ցանցերի պաշտպանությունը՝ հնարավոր կվանտային վտանգները չեզոքացնելու համար:",
+        "link": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+        "source": "CryptoSlate",
+        "enTitle": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/quantum-upgrade-deadline-clock.webp"
+      },
+      {
+        "headline": "Metaplanet-ը վաճառում է Bitcoin",
+        "summary": "Ճապոնական Metaplanet ընկերությունը դիտարկում է մինչև 6,600 Bitcoin վաճառելու հնարավորությունը՝ կանխիկ միջոցներ ներգրավելու և այլ ներդրումներ կատարելու նպատակով:",
+        "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/ca2bce4dae5116a25566d49125e6287a980ee2e8-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
