@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-05",
-    "ts": 1791205470541,
-    "fng": {
-      "value": 70,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 85931,
-        "change24h": 0.9543701392736452
-      },
-      {
-        "label": "Ethereum",
-        "price": 2712.09,
-        "change24h": 0.634648645721449
-      }
-    ],
-    "overview": "Կրիպտոարժույթների շուկայում նկատվում է ինստիտուցիոնալ ընդունման և կարգավորող մարմինների ուշադրության խառը պատկեր։ Հանրային ընկերությունները շարունակում են կուտակել Bitcoin, մինչդեռ ֆինանսական խոշոր խաղացողները ուսումնասիրում են թոքենիզացված ակտիվները և շուրջօրյա հաշվարկները։ Միաժամանակ, կարգավորող մարմինները խստացնում են պայքարը կրիպտոարժույթների անօրինական օգտագործման դեմ։",
-    "items": [
-      {
-        "headline": "Strategy-ն շարունակում է Bitcoin կուտակել",
-        "summary": "Strategy ընկերությունը երրորդ եռամսյակում գրանցել է 21 միլիարդ դոլարի շահույթ, գնել է 29 միլիոն դոլարի Bitcoin և հետ է գնել 176 միլիոն դոլարի STRC բաժնետոմսեր՝ հասցնելով իր Bitcoin պահուստները ռեկորդային 848,000 BTC-ի։",
-        "link": "https://decrypt.co/380056/strategy-posts-21b-q3-gain-buys-29m-in-btc-repurchases-176m-in-strc",
-        "source": "Decrypt",
-        "enTitle": "Strategy Posts $21B Q3 Gain, Buys $29M in BTC, Repurchases $176M in STRC",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png@png"
-      },
-      {
-        "headline": "Metaplanet-ը ցուցադրում է Bitcoin-ի իրացվելիությունը",
-        "summary": "Metaplanet-ը երրորդ եռամսյակում վաճառել է 10,000 Bitcoin, այնուհետև գնել է 11,000 Bitcoin՝ ցույց տալու համար իր Bitcoin պահուստների իրացվելիությունը և ընդհանուր պահուստները հասցնելով 44,000 BTC-ի։",
-        "link": "https://www.theblock.co/news/business/2026-10-05-metaplanet-sold-10000-btc-in-q3-before-buying-back-11000-btc-to-demonstrate-liquidity-417640",
-        "source": "The Block",
-        "enTitle": "Metaplanet sold 10,000 BTC in Q3 before buying back 11,000 BTC to ‘demonstrate liquidity’",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/metaplanet.png"
-      },
-      {
-        "headline": "OKX-ը և ICE-ը կգործարկեն թոքենիզացված բաժնետոմսերի առևտուր",
-        "summary": "OKX-ը և NYSE-ի սեփականատեր ICE-ը նախատեսում են գործարկել շուրջօրյա թոքենիզացված բաժնետոմսերի առևտրային հարթակ՝ SEC-ի նոր Innovation Exemption-ի ներքո, որը կներառի ավելի քան 60 բաժնետոմս։",
-        "link": "https://decrypt.co/380032/okx-and-nyse-owner-ice-plan-24-7-tokenized-stock-trading-under-sec-exemption",
-        "source": "Decrypt",
-        "enTitle": "OKX and NYSE Owner ICE Plan 24/7 Tokenized Stock Trading Under SEC Exemption",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/nyse-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "Kraken-ը և Singapore Gulf Bank-ը՝ 24/7 հաշվարկների համար",
-        "summary": "Kraken-ի օպերատոր Payward-ը և Singapore Gulf Bank-ը համագործակցում են՝ առաջարկելու շուրջօրյա ինստիտուցիոնալ կրիպտո հաշվարկներ Ասիայի և Պարսից ծոցի տարածաշրջանի ընտրյալ հաճախորդներին։",
-        "link": "https://www.coindesk.com/business/2026/10/05/kraken-operator-payward-and-singapore-gulf-bank-platform-for-24-7-institutional-crypto-settlement",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Kraken operator Payward and Singapore Gulf Bank partner for 24/7 institutional crypto settlement",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/60eaa4392d735a85d254d5ac89ec08baf0b7a62e-2048x1152.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Գանձապետարանը բացահայտում է Hamas-ի կրիպտո ֆինանսավորումը",
-        "summary": "ԱՄՆ Գանձապետարանը բացահայտել է Hamas-ի ֆինանսավորման ցանց, որը հավաքել է ավելի քան 2 միլիոն դոլար՝ ներառյալ հարյուր հազարավոր դոլարներ կրիպտոարժույթներով, և ընդլայնել է պատժամիջոցները։",
-        "link": "https://www.coindesk.com/policy/2026/10/05/treasury-crackdown-exposes-crypto-s-role-in-usd2-million-hamas-fundraising-network",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Treasury crackdown exposes crypto's role in $2 million Hamas fundraising network",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/0c75e9986055449ee7dc2c8c2043324e72ca28ca-1500x996.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Bitcoin ETF-ների ներհոսք, Ether ETF-ների արտահոսք",
-        "summary": "Bitcoin ETF-ները գրանցել են ներհոսքերի երրորդ անընդմեջ շաբաթը, մինչդեռ Ether ETF-ները արտահոսք են ունեցել 138 միլիոն դոլարի չափով։",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-third-inflow-week-ether-funds-red?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin ETFs notch third inflow week as Ether ETFs shed $138M",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45D9ZNYHF2EN0M2AETZ4WY1/eth-btc-etf.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-06",
     "ts": 1791289782041,
     "fng": {
@@ -4304,6 +4231,63 @@
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
         "image": "https://cdn.sanity.io/images/s3y3vcno/production/ca2bce4dae5116a25566d49125e6287a980ee2e8-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "ts": 1796424839064,
+    "fng": {
+      "value": 6,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 45802,
+        "change24h": -14.534573550681303
+      },
+      {
+        "label": "Ethereum",
+        "price": 1410.74,
+        "change24h": -13.570645410972071
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկայում գրանցվել է կտրուկ անկում՝ Bitcoin-ի գինը նվազել է 50,000 դոլարից՝ պայմանավորված արհեստական բանականության և քվանտային տեխնոլոգիաների հետ կապված անվտանգության մտահոգություններով:",
+    "items": [
+      {
+        "headline": "Bitcoin-ը անկում է ապրել 50,000 դոլարից",
+        "summary": "Bitcoin-ի գինը կտրուկ նվազել է՝ հասնելով մինչև 48,000 դոլարի, ինչը ուղեկցվել է շուկայում պատմականորեն մեծ՝ միլիարդավոր դոլարների լիկվիդացիաներով:",
+        "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+        "source": "CryptoSlate",
+        "enTitle": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/02-bids-thin-out.webp"
+      },
+      {
+        "headline": "Քվանտային սպառնալիքների ազդեցությունը շուկայի վրա",
+        "summary": "Արհեստական բանականության և քվանտային հաշվարկների զարգացման հետ կապված վախերը լուրջ մտահոգություններ են առաջացրել կրիպտոարժույթների անվտանգության համակարգերի նկատմամբ:",
+        "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+        "source": "The Block",
+        "enTitle": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1767317006-e1796407123335.jpg"
+      },
+      {
+        "headline": "Zcash-ը զարգացնում է քվանտային պաշտպանությունը",
+        "summary": "Zcash-ի մշակողները հայտարարել են առաջիկա շաբաթներին քվանտային դիմացկուն ստորագրությունների գործարկման պլանների մասին:",
+        "link": "https://news.bitcoin.com/blockchain/zcash-pumps-devs-eye-quantum-resistant-signatures-launch-weeks/",
+        "source": "Bitcoin News",
+        "enTitle": "Zcash Pumps as Devs Eye Quantum-Resistant Signatures Launch ‘Within Weeks’",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/zcash-developers-target-quantum-resistant-signatures-within-weeks-768x432.jpg"
+      },
+      {
+        "headline": "Fidelity-ն հայտ է ներկայացրել ETF-ների համար",
+        "summary": "Ֆինանսական հսկա Fidelity-ն SEC-ին ներկայացրել է նոր փաստաթղթեր NEAR և Hyperliquid ակտիվներին հետևող ETF-ների գործարկման համար:",
+        "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+        "source": "The Block",
+        "enTitle": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1341548354-170667a.jpg"
       }
     ]
   }
