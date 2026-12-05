@@ -4236,9 +4236,9 @@
   },
   {
     "date": "2026-12-05",
-    "ts": 1796424839064,
+    "ts": 1796482532134,
     "fng": {
-      "value": 6,
+      "value": 9,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4246,48 +4246,56 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 45802,
-        "change24h": -14.534573550681303
+        "price": 43027,
+        "change24h": -16.190386518667875
       },
       {
         "label": "Ethereum",
-        "price": 1410.74,
-        "change24h": -13.570645410972071
+        "price": 1313.12,
+        "change24h": -16.122612097443735
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկայում գրանցվել է կտրուկ անկում՝ Bitcoin-ի գինը նվազել է 50,000 դոլարից՝ պայմանավորված արհեստական բանականության և քվանտային տեխնոլոգիաների հետ կապված անվտանգության մտահոգություններով:",
+    "overview": "Կրիպտոարժույթների շուկայում գրանցվել է կտրուկ անկում, որն ուղեկցվել է միլիարդավոր դոլարների լիկվիդացիաներով և խոշոր ընկերությունների մարժին-կոլերով: Միաժամանակ, ոլորտի առաջատարները սկսել են ակտիվորեն քննարկել բլոկչեյնների անվտանգության բարելավումը և կվանտային սպառնալիքներին դիմակայելու քայլերը:",
     "items": [
       {
-        "headline": "Bitcoin-ը անկում է ապրել 50,000 դոլարից",
-        "summary": "Bitcoin-ի գինը կտրուկ նվազել է՝ հասնելով մինչև 48,000 դոլարի, ինչը ուղեկցվել է շուկայում պատմականորեն մեծ՝ միլիարդավոր դոլարների լիկվիդացիաներով:",
-        "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+        "headline": "Bitcoin-ի գինը կտրուկ անկում է ապրել",
+        "summary": "Bitcoin-ի կուրսը նվազել է մինչև 42,000 դոլարից պակաս՝ հանգեցնելով շուկայում բազմամիլիարդանոց լիկվիդացիաների և վախի ցուցանիշի կտրուկ աճի:",
+        "link": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
         "source": "CryptoSlate",
-        "enTitle": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/02-bids-thin-out.webp"
+        "enTitle": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-liquidation-cascade.webp"
       },
       {
-        "headline": "Քվանտային սպառնալիքների ազդեցությունը շուկայի վրա",
-        "summary": "Արհեստական բանականության և քվանտային հաշվարկների զարգացման հետ կապված վախերը լուրջ մտահոգություններ են առաջացրել կրիպտոարժույթների անվտանգության համակարգերի նկատմամբ:",
-        "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+        "headline": "Trump Media-ն լրացուցիչ միջոցներ է փոխանցել",
+        "summary": "Bitcoin-ի գնանկման պատճառով Trump Media-ն ստիպված է եղել 25 միլիոն դոլար փոխանցել՝ բլոկչեյնային վարկի մարժին-կոլը փակելու համար:",
+        "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
         "source": "The Block",
-        "enTitle": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1767317006-e1796407123335.jpg"
+        "enTitle": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2252063606-scaled.jpg"
       },
       {
-        "headline": "Zcash-ը զարգացնում է քվանտային պաշտպանությունը",
-        "summary": "Zcash-ի մշակողները հայտարարել են առաջիկա շաբաթներին քվանտային դիմացկուն ստորագրությունների գործարկման պլանների մասին:",
-        "link": "https://news.bitcoin.com/blockchain/zcash-pumps-devs-eye-quantum-resistant-signatures-launch-weeks/",
+        "headline": "Binance-ը հայտարարել է անվտանգության նոր քայլերի մասին",
+        "summary": "Բորսան գործարկում է հետկվանտային արդիականացման ծրագիր՝ բլոկչեյնային անվտանգությունն ամրապնդելու և սառը դրամապանակները միգրացիայի ենթարկելու համար:",
+        "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Binance announces post-quantum upgrade for blockchain security",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg"
+      },
+      {
+        "headline": "Metaplanet-ը վերանայել է Bitcoin-ի իր ռազմավարությունը",
+        "summary": "Ընկերությունը սահմանել է Bitcoin-ի վաճառքի հնարավոր ուղեցույց և հրաժարվել տարեվերջյան կուտակման նպատակից:",
+        "link": "https://news.bitcoin.com/finance/metaplanet-sets-15-bitcoin-sale-guideline-drops-100k-btc-target/",
         "source": "Bitcoin News",
-        "enTitle": "Zcash Pumps as Devs Eye Quantum-Resistant Signatures Launch ‘Within Weeks’",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/zcash-developers-target-quantum-resistant-signatures-within-weeks-768x432.jpg"
+        "enTitle": "Metaplanet Sets 15% Bitcoin Sale Guideline, Drops 100K BTC Target",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/metaplanet-sets-15-bitcoin-sale-guideline-drops-100k-btc-target-768x432.jpg"
       },
       {
-        "headline": "Fidelity-ն հայտ է ներկայացրել ETF-ների համար",
-        "summary": "Ֆինանսական հսկա Fidelity-ն SEC-ին ներկայացրել է նոր փաստաթղթեր NEAR և Hyperliquid ակտիվներին հետևող ETF-ների գործարկման համար:",
-        "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-        "source": "The Block",
-        "enTitle": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1341548354-170667a.jpg"
+        "headline": "FinCEN-ը հետաձգել է MEXC-ի փոխանցումների արգելքը",
+        "summary": "ԱՄՆ Գանձապետարանը 30 օրով հետաձգել է MEXC բորսայի նկատմամբ կիրառվող սահմանափակումները՝ փոխկապակցված փողերի լվացման մեղադրանքների ֆոնին:",
+        "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
       }
     ]
   }
