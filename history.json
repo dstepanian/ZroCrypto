@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-06",
-    "ts": 1791289782041,
-    "fng": {
-      "value": 73,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 86250,
-        "change24h": 0.2556874681702544
-      },
-      {
-        "label": "Ethereum",
-        "price": 2711.44,
-        "change24h": -0.10961251907802048
-      }
-    ],
-    "overview": "Այսօրվա նորությունները ընդգծում են ինստիտուցիոնալ որդեգրման և կարգավորող հստակության զգալի առաջընթացները, ինչպես նաև անօրինական գործունեության դեմ պայքարի շարունակական ջանքերը։ Իրական ակտիվների թոքենիզացիան և ավելի արագ հաշվարկային լուծումները թափ են հավաքում, մինչդեռ որոշ կարգավորող բեռներ թեթևանում են։",
-    "items": [
-      {
-        "headline": "Solana-ն և JPMorgan-ը՝ ինստիտուցիոնալ առևտրի համար",
-        "summary": "Solana Foundation-ը գործարկել է բաց կոդով ծրագիր, որը թույլ է տալիս ինստիտուտներին վայրկյանների ընթացքում կատարել առևտրային հաշվարկներ, որին նպաստել է JPMorgan-ը։",
-        "link": "https://www.coindesk.com/markets/2026/10/06/solana-foundation-unveils-a-program-to-settle-institutional-trades-in-seconds-with-jpmorgan-s-inputs",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Solana Foundation unveils a program to settle institutional trades in seconds. JPMorgan gave input",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/4caf34246416f1020ad3fc1aaa25373b18a9161f-5760x3240.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "ԱՄՆ-ը հրաժարվում է $10,000 հաշվետվության կանոնից",
-        "summary": "ԱՄՆ-ը չեղարկել է առաջարկվող $10,000 հաշվետվության կանոնը մասնավոր դրամապանակներին ուղարկված կրիպտոյի համար՝ թեթևացնելով կարգավորող բեռը։",
-        "link": "https://www.coindesk.com/policy/2026/10/06/u-s-scraps-proposed-usd10-000-reporting-rule-for-for-crypto-sent-to-private-wallets",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "U.S. scraps proposed $10,000 reporting rule for for crypto sent to private wallets",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/36e62aa5a6df25b3cf06c337c082dfa82c1f0a05-1920x1252.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Հոնկոնգը հաստատում է կրիպտո լիցենզավորման ժամկետը",
-        "summary": "Հոնկոնգի պաշտոնյաները հաստատել են 2026 թվականի վերջի ժամկետը կրիպտոարժույթների լիցենզավորման օրինագծի համար՝ ընդգծելով տարածաշրջանի կարգավորող հավակնությունները։",
-        "link": "https://cointelegraph.com/news/hong-kong-govt-end-2026-deadline-crypto-licensing-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Hong Kong officials double down on end-2026 deadline for crypto licensing bill",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M489R6N7E1AB2YW1Y7Q9J3JB/hi-how-hong-kong-is-turning-tokenized-bonds-into-real-market-infrastructure-1.jpg"
-      },
-      {
-        "headline": "Ondo-ն բացում է մասնավոր շուկաները AI-ի միջոցով",
-        "summary": "Ondo-ն գործարկել է մասնավոր շուկաների հարթակ՝ թոքենիզացված նշումներով, որոնք սկզբում կապված են նախա-IPO արհեստական ինտելեկտի ընկերության հետ։",
-        "link": "https://cointelegraph.com/news/ondo-private-markets-tokenized-pre-ipo-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Ondo opens private markets with tokenized pre-IPO AI exposure",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M487HXC16SDNYAD6KJFE3J4V/paper-document-man-office-rwa-1.jpg"
-      },
-      {
-        "headline": "Spiko-ն $90 միլիոն է հավաքում թոքենիզացված ֆոնդերի համար",
-        "summary": "Spiko-ն $90 միլիոն է հավաքել Series B ֆինանսավորման շրջանակներում՝ ընդլայնելու իր $2.7 միլիարդ արժողությամբ թոքենիզացված կանխիկ ֆոնդերի բիզնեսը։",
-        "link": "https://www.theblock.co/news/business/2026-10-06-spiko-raises-90-million-to-expand-tokenized-cash-funds-across-markets-417774",
-        "source": "The Block",
-        "enTitle": "Spiko raises $90 million to expand tokenized cash funds across markets",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/spiko.png"
-      },
-      {
-        "headline": "ZachXBT-ն ներթափանցել է կրիպտո սինդիկատ",
-        "summary": "Բլոկչեյն հետախույզ ZachXBT-ն բացահայտել է, որ ինքը ներթափանցել է չինական կրիպտո փողերի լվացման խումբ՝ կապված $1.5 միլիարդ Bybit հաքի հետ։",
-        "link": "https://news.bitcoin.com/crypto-news/zachxbt-infiltrates-crypto-syndicate-tied-to-1-5b-bybit-hack/",
-        "source": "Bitcoin News",
-        "enTitle": "ZachXBT Infiltrates Crypto Syndicate Tied to $1.5B Bybit Hack",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/zachxbt-768x432.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-07",
     "ts": 1791375615728,
     "fng": {
@@ -4296,6 +4223,71 @@
         "source": "Cointelegraph.com News",
         "enTitle": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ts": 1796509905069,
+    "fng": {
+      "value": 9,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 43726,
+        "change24h": -9.016887161985451
+      },
+      {
+        "label": "Ethereum",
+        "price": 1342.77,
+        "change24h": -10.338700124646063
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկայում գրանցվել է կտրուկ անկում՝ պայմանավորված մակրոտնտեսական գործոններով, արհեստական բանականության կողմից հնարավոր կրիպտոգրաֆիկ խոցելիությունների բացահայտմամբ և դրանց հետևանքով առաջացած միլիարդավոր դոլարների լիկվիդացիաներով:",
+    "items": [
+      {
+        "headline": "Bitcoin-ի կտրուկ անկում և հսկայական լիկվիդացիաներ",
+        "summary": "Bitcoin-ի գինը նվազել է՝ հասնելով մոտ 40,000 դոլարի, ինչը հանգեցրել է ավելի քան 4 միլիարդ դոլարի լիկվիդացիաների շուկայում:",
+        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion-768x432.png"
+      },
+      {
+        "headline": "ԱԲ լաբորատորիաները հայտնաբերել են կրիպտոգրաֆիկ խոցելիություններ",
+        "summary": "OpenAI-ն և Anthropic-ը հայտարարել են, որ իրենց արհեստական բանականության մոդելները հայտնաբերել են ինտերնետային կրիպտոգրաֆիայի հիմքում ընկած թույլ կողմեր, թեև դրանք անհապաղ սպառնալիք չեն:",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+        "source": "The Block",
+        "enTitle": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sam-roy-jlNzAXIUvMo-unsplash.jpg"
+      },
+      {
+        "headline": "Հին Bitcoin հասցեներից մեծածավալ տեղաշարժեր",
+        "summary": "Ավելի քան 400 միլիոն դոլարի վաղ շրջանի Bitcoin-ներ, ներառյալ հին բլոկների պարգևներ, սկսել են տեղաշարժվել բլոկչեյնում՝ առաջացնելով շուկայական քննարկումներ:",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+        "source": "The Block",
+        "enTitle": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/valentin-Mg1ITBnXIag-unsplash.jpg"
+      },
+      {
+        "headline": "Trump Media-ն լրացրել է մարժինային պահանջը",
+        "summary": "Trump Media-ն փոխանցել է 25 միլիոն դոլար՝ Bitcoin-ով ապահովված վարկի մարժինային պահանջը ծածկելու համար:",
+        "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
+      },
+      {
+        "headline": "FinCEN-ը հետաձգել է MEXC բորսայի փոխանցումների արգելքը",
+        "summary": "ԱՄՆ Ֆինանսների նախարարությունը ժամանակավորապես հետաձգել է MEXC կրիպտոբորսայի նկատմամբ փոխանցումների արգելքը՝ փողերի լվացման կասկածների հետաքննության շրջանակներում:",
+        "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/6610272760e0e819f8da10134cb9e123b5d4b75a-1500x796.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
