@@ -4228,9 +4228,9 @@
   },
   {
     "date": "2026-12-06",
-    "ts": 1796509905069,
+    "ts": 1796568850543,
     "fng": {
-      "value": 9,
+      "value": 8,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4238,56 +4238,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 43726,
-        "change24h": -9.016887161985451
+        "price": 45947,
+        "change24h": 6.840440889366742
       },
       {
         "label": "Ethereum",
-        "price": 1342.77,
-        "change24h": -10.338700124646063
+        "price": 1428.03,
+        "change24h": 8.874972347656174
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկայում գրանցվել է կտրուկ անկում՝ պայմանավորված մակրոտնտեսական գործոններով, արհեստական բանականության կողմից հնարավոր կրիպտոգրաֆիկ խոցելիությունների բացահայտմամբ և դրանց հետևանքով առաջացած միլիարդավոր դոլարների լիկվիդացիաներով:",
+    "overview": "Կրիպտոարժույթների շուկան բախվել է զգալի տատանումների, քանի որ արհեստական բանականության կողմից կրիպտոգրաֆիկական խոցելիությունների բացահայտման մասին լուրերը և շուկայի վերջին անկումները առաջացրել են լայնածավալ քննարկումներ ու լիկվիդացիաներ:",
     "items": [
       {
-        "headline": "Bitcoin-ի կտրուկ անկում և հսկայական լիկվիդացիաներ",
-        "summary": "Bitcoin-ի գինը նվազել է՝ հասնելով մոտ 40,000 դոլարի, ինչը հանգեցրել է ավելի քան 4 միլիարդ դոլարի լիկվիդացիաների շուկայում:",
-        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion-768x432.png"
-      },
-      {
-        "headline": "ԱԲ լաբորատորիաները հայտնաբերել են կրիպտոգրաֆիկ խոցելիություններ",
-        "summary": "OpenAI-ն և Anthropic-ը հայտարարել են, որ իրենց արհեստական բանականության մոդելները հայտնաբերել են ինտերնետային կրիպտոգրաֆիայի հիմքում ընկած թույլ կողմեր, թեև դրանք անհապաղ սպառնալիք չեն:",
-        "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-        "source": "The Block",
-        "enTitle": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sam-roy-jlNzAXIUvMo-unsplash.jpg"
-      },
-      {
-        "headline": "Հին Bitcoin հասցեներից մեծածավալ տեղաշարժեր",
-        "summary": "Ավելի քան 400 միլիոն դոլարի վաղ շրջանի Bitcoin-ներ, ներառյալ հին բլոկների պարգևներ, սկսել են տեղաշարժվել բլոկչեյնում՝ առաջացնելով շուկայական քննարկումներ:",
-        "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-        "source": "The Block",
-        "enTitle": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/valentin-Mg1ITBnXIag-unsplash.jpg"
-      },
-      {
-        "headline": "Trump Media-ն լրացրել է մարժինային պահանջը",
-        "summary": "Trump Media-ն փոխանցել է 25 միլիոն դոլար՝ Bitcoin-ով ապահովված վարկի մարժինային պահանջը ծածկելու համար:",
-        "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "headline": "OpenAI-ի և Anthropic-ի հայտարարությունը",
+        "summary": "OpenAI-ն և Anthropic-ը հայտարարել են ինտերնետային կրիպտոգրաֆիայի հնարավոր թույլ կողմերի մասին՝ հավաստիացնելով, որ դրանք անմիջական սպառնալիք չեն ներկայացնում:",
+        "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
-        "enTitle": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
+        "enTitle": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
       },
       {
-        "headline": "FinCEN-ը հետաձգել է MEXC բորսայի փոխանցումների արգելքը",
-        "summary": "ԱՄՆ Ֆինանսների նախարարությունը ժամանակավորապես հետաձգել է MEXC կրիպտոբորսայի նկատմամբ փոխանցումների արգելքը՝ փողերի լվացման կասկածների հետաքննության շրջանակներում:",
-        "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/6610272760e0e819f8da10134cb9e123b5d4b75a-1500x796.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        "headline": "Bitcoin-ի գնի կտրուկ անկում և վերականգնում",
+        "summary": "Bitcoin-ի գինը կտրուկ անկումից հետո, որն ուղեկցվել էր միլիարդավոր դոլարների լիկվիդացիաներով, որոշակիորեն վերականգնվել է շուկայում:",
+        "link": "https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoins-liquidation-wave-coinbases-code-red-and-more--weekly-recap-768x432.png"
+      },
+      {
+        "headline": "Payward-ը ստացել է OCC-ի հավանությունը",
+        "summary": "Kraken-ի մայր ընկերությունը՝ Payward-ը, պայմանական հավանություն է ստացել OCC-ից ԱՄՆ ազգային տրաստային բանկ ստեղծելու համար:",
+        "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Payward wins conditional OCC approval for US national trust bank",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg"
+      },
+      {
+        "headline": "Ֆրանսիայի առաջարկը DeFi ոլորտի համար",
+        "summary": "Ֆրանսիայի առաջարկվող DeFi կանոնակարգերը կարող են լիցենզավորված կրիպտոհարթակներին պատասխանատվության ենթարկել արձանագրությունների խափանումների համար:",
+        "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "France’s DeFi liability proposal could leave platforms paying",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg"
       }
     ]
   }
