@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-07",
-    "ts": 1791375615728,
-    "fng": {
-      "value": 71,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 83542,
-        "change24h": -3.1239154027592084
-      },
-      {
-        "label": "Ethereum",
-        "price": 2578.76,
-        "change24h": -4.90436906191292
-      }
-    ],
-    "overview": "Շուկան այսօր զգալի անկայունություն է ցուցաբերել՝ Bitcoin-ի գնի անկմամբ և զգալի լիկվիդացիաներով, մինչդեռ Bitcoin ETF-ների նկատմամբ ինստիտուցիոնալ հետաքրքրությունը դրական է մնացել։ Stablecoin-ների նկատմամբ կարգավորող մարմինների ուշադրությունը սրվել է, և Ethereum-ի խոշոր Layer 2-ը հայտարարել է իր փակման մասին։",
-    "items": [
-      {
-        "headline": "OKX-ը 25 միլիարդ դոլար արժեքով ֆինանսավորում է ներգրավել",
-        "summary": "Կրիպտո փոխանակման OKX հարթակը 25 միլիարդ դոլար գնահատմամբ ֆինանսավորում է ներգրավել Circle-ից, Ripple-ից և Standard Chartered-ից։",
-        "link": "https://decrypt.co/380281/morning-minute-okx-raises-at-25b-from-circle-ripple-and-stanchart",
-        "source": "Decrypt",
-        "enTitle": "Morning Minute: OKX Raises at $25B From Circle, Ripple, and StanChart",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/okx-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "BlackRock-ի Bitcoin ETF-ները ներհոսք են գրանցել",
-        "summary": "ԱՄՆ-ի Bitcoin ETF-ները, հիմնականում BlackRock-ի IBIT-ի շնորհիվ, գրանցել են 118.86 միլիոն դոլարի զուտ ներհոսք, մինչդեռ Ether-ի ֆոնդերը վեցերորդ անգամ անընդմեջ կրել են արտահոսք։",
-        "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-pulls-122m-into-bitcoin-etfs-as-ether-loses-202m/",
-        "source": "Bitcoin News",
-        "enTitle": "Blackrock Pulls $122M Into Bitcoin ETFs as Ether Loses $202M",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/blackrock-pulls-122m-into-bitcoin-etfs-as-ether-loses-202m-1-768x432.jpg"
-      },
-      {
-        "headline": "Կրիպտո շուկայում 547 միլիոն դոլարի լիկվիդացիա",
-        "summary": "Bitcoin-ի գինը իջել է 84,000 դոլարից, քանի որ նավթի գների աճը հարվածել է կրիպտո շուկային, ինչի հետևանքով լիկվիդացիաները հասել են 547 միլիոն դոլարի։",
-        "link": "https://www.coindesk.com/markets/2026/10/07/liquidations-jump-to-usd547-million-as-oil-rally-drags-bitcoin-below-usd84-000",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Liquidations jump to $547 million as oil rally hits crypto market",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/f3430df54acdfaf6a8455e0fbd567673c2d85d35-1920x1080.png?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Abstract Ethereum L2-ը դադարեցնում է գործունեությունը",
-        "summary": "Սպառողակենտրոն Ethereum Layer 2 Abstract-ը հայտարարել է, որ դեկտեմբերի 15-ին կդադարեցնի իր գործունեությունը՝ վկայակոչելով լճացած աճը և սահմանափակ իրացվելիությունը։",
-        "link": "https://cryptoslate.com/why-abstract-is-killing-its-ethereum-l2-instead-of-launching-a-token-to-save-it/",
-        "source": "CryptoSlate",
-        "enTitle": "Why Abstract is killing its Ethereum L2 instead of launching a token to save it",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/abstract-migration-path.webp"
-      },
-      {
-        "headline": "ԱՄՆ Սենատը ուսումնասիրում է stablecoin գործարքները",
-        "summary": "ԱՄՆ Սենատի բացահայտումները, որոնք stablecoin-ները կապում են Իրանի ստվերային բանկային ցանցի հետ, կարող են մեծացնել կարգավորող ճնշումը Պարսից ծոցի տարածաշրջանի լիցենզավորված VASPs-ի վրա։",
-        "link": "https://news.bitcoin.com/stablecoins/us-senate-findings-put-gcc-stablecoin-transactions-under-spotlight/",
-        "source": "Bitcoin News",
-        "enTitle": "US Senate Findings Put GCC Stablecoin Transactions Under Spotlight",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/us-senate-usdt-probe-shakes-middle-east-crypto-768x432.jpg"
-      },
-      {
-        "headline": "Robinhood-ը Bitcoin է ավելացրել իր հաշվեկշռին",
-        "summary": "Robinhood-ը 25 միլիոն դոլար արժողությամբ Bitcoin է ավելացրել իր հաշվեկշռին՝ ընդգծելով իր հանձնառությունը կրիպտո հատվածին։",
-        "link": "https://www.coindesk.com/markets/2026/10/07/robinhood-adds-bitcoin-worth-usd25-million-to-its-balance-sheet-report",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Robinhood adds $25 million of bitcoin to its balance sheet",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/cb0bf014fcfb96a3b856413652b97154bb22a97e-720x406.jpg?fm=jpg&w=1920&h=1080&crop=focalpoint&fit=clip"
-      }
-    ]
-  },
-  {
     "date": "2026-10-08",
     "ts": 1791462569486,
     "fng": {
@@ -4280,6 +4207,71 @@
         "source": "Cointelegraph.com News",
         "enTitle": "France’s DeFi liability proposal could leave platforms paying",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "ts": 1796596287835,
+    "fng": {
+      "value": 8,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 46084,
+        "change24h": 5.41172946458879
+      },
+      {
+        "label": "Ethereum",
+        "price": 1434.71,
+        "change24h": 6.86933529717528
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բուռն արձագանքեց արհեստական բանականության կողմից կրիպտոգրաֆիկական խոցելիությունների բացահայտմանը, ինչը հանգեցրեց կտրուկ անկման, սակայն շաբաթվա վերջին նկատվեց մասնակի վերականգնում:",
+    "items": [
+      {
+        "headline": "ԱԲ մոդելները կրիպտոգրաֆիկական խոցելիություններ են հայտնաբերել",
+        "summary": "OpenAI-ի և Anthropic-ի չթողարկված մոդելները թերություններ են գտել ինտերնետային կրիպտոգրաֆիայում, ինչը մտահոգություններ է առաջացրել շուկայում:",
+        "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+        "source": "The Block",
+        "enTitle": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-57585409.jpg"
+      },
+      {
+        "headline": "Կրիպտո շուկան կտրուկ անկում է ապրել",
+        "summary": "Կրիպտոարժույթների համաշխարհային շուկան մեկ շաբաթում կորցրել է արժեքի մոտ 20%-ը՝ պայմանավորված վախերով և լայնածավալ լիկվիդացիաներով:",
+        "link": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
+        "source": "Bitcoin News",
+        "enTitle": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound-768x432.png"
+      },
+      {
+        "headline": "Ethereum Foundation-ը զգուշացրել է ծածկագրային թույլ կողմերի մասին",
+        "summary": "Հիմնադրամը հորդորել է Tornado Cash-ի օգտատերերին հանել իրենց միջոցները՝ կապված օգտագործվող կորերի անվտանգության խնդիրների հետ:",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+        "source": "The Block",
+        "enTitle": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1193481773.jpg"
+      },
+      {
+        "headline": "Փորձարկվել է Bitcoin-ի քվանտային պաշտպանությունը",
+        "summary": "Մշակողները հաջողությամբ իրականացրել են փորձնական քվանտադիմացկուն Bitcoin փոխանցում առանց հիմնական ցանցի թարմացման անհրաժեշտության:",
+        "link": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Quantum Defense Takes Shape as Major Miners Confirm Test Transfers",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers-768x432.png"
+      },
+      {
+        "headline": "Bitcoin-ը վերականգնվել է սուր անկումից հետո",
+        "summary": "Bitcoin-ի գինը աճել է գրեթե 15%-ով՝ որոշակիորեն շտկելով վերջին օրերի ագլեսիվ վաճառքների հետևանքները:",
+        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender-768x432.png"
       }
     ]
   }
