@@ -4212,9 +4212,9 @@
   },
   {
     "date": "2026-12-07",
-    "ts": 1796596287835,
+    "ts": 1796666108950,
     "fng": {
-      "value": 8,
+      "value": 6,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4222,56 +4222,56 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 46084,
-        "change24h": 5.41172946458879
+        "price": 47413,
+        "change24h": 2.1864139132462874
       },
       {
         "label": "Ethereum",
-        "price": 1434.71,
-        "change24h": 6.86933529717528
+        "price": 1454.8,
+        "change24h": 1.1325298828164843
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան բուռն արձագանքեց արհեստական բանականության կողմից կրիպտոգրաֆիկական խոցելիությունների բացահայտմանը, ինչը հանգեցրեց կտրուկ անկման, սակայն շաբաթվա վերջին նկատվեց մասնակի վերականգնում:",
+    "overview": "Կրիպտոարժույթների շուկան բուռն արձագանքեց արհեստական բանականության և քվանտային սպառնալիքների մասին լուրերին, ինչը հանգեցրեց պատմական անկման և մեծ լիկվիդացիաների, սակայն Bitcoin-ը սկսեց աստիճանաբար վերականգնվել։ Միևնույն ժամանակ, ավանդական ֆինանսական հսկաները շարունակում են ինտեգրել բլոկչեյն տեխնոլոգիաները և կարգավորել թոքենավորված ակտիվների շուկաները:",
     "items": [
       {
-        "headline": "ԱԲ մոդելները կրիպտոգրաֆիկական խոցելիություններ են հայտնաբերել",
-        "summary": "OpenAI-ի և Anthropic-ի չթողարկված մոդելները թերություններ են գտել ինտերնետային կրիպտոգրաֆիայում, ինչը մտահոգություններ է առաջացրել շուկայում:",
-        "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-        "source": "The Block",
-        "enTitle": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-57585409.jpg"
+        "headline": "Bitcoin-ը և խոշոր ընկերությունները պաշտպանվում են",
+        "summary": "BlackRock-ը, Coinbase-ը և այլ խոշոր խաղացողներ միացել են Bitcoin-ի քվանտային անվտանգության ծրագրին՝ ֆինանսավորելու և թեստավորելու պոստքվանտային ստորագրությունների ներդրումը:",
+        "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+        "source": "Decrypt",
+        "enTitle": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/BlackRock-Larry-Fink-decrypt-style-02-gID_7.png@png"
       },
       {
-        "headline": "Կրիպտո շուկան կտրուկ անկում է ապրել",
-        "summary": "Կրիպտոարժույթների համաշխարհային շուկան մեկ շաբաթում կորցրել է արժեքի մոտ 20%-ը՝ պայմանավորված վախերով և լայնածավալ լիկվիդացիաներով:",
-        "link": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/",
+        "headline": "Strategy-ն գնել է ևս 500 Bitcoin",
+        "summary": "Չնայած 24.4 միլիարդ դոլարի թղթային վնասներին՝ Michael Saylor-ի ընկերությունը շարունակում է ավելացնել իր պահուստները Bitcoin-ով:",
+        "link": "https://news.bitcoin.com/crypto-news/strategy-buys-500-more-bitcoin-as-paper-losses-hit-24-4-billion/",
         "source": "Bitcoin News",
-        "enTitle": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound-768x432.png"
+        "enTitle": "Strategy Buys 500 More Bitcoin as Paper Losses Hit $24.4 Billion",
+        "image": "https://static.news.bitcoin.com/Strattattat.webp"
       },
       {
-        "headline": "Ethereum Foundation-ը զգուշացրել է ծածկագրային թույլ կողմերի մասին",
-        "summary": "Հիմնադրամը հորդորել է Tornado Cash-ի օգտատերերին հանել իրենց միջոցները՝ կապված օգտագործվող կորերի անվտանգության խնդիրների հետ:",
-        "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-        "source": "The Block",
-        "enTitle": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1193481773.jpg"
+        "headline": "Chainalysis-ը ձեռք է բերել Gen Labs-ը",
+        "summary": "Բլոկչեյն վերլուծությունների հսկան 100 միլիոն դոլարանոց գործարքով գնել է AI գործակալների կրիպտովճարումների ստարտափը:",
+        "link": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/75ec71b975d23c7a44a70066a9200a0c7f22017c-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       },
       {
-        "headline": "Փորձարկվել է Bitcoin-ի քվանտային պաշտպանությունը",
-        "summary": "Մշակողները հաջողությամբ իրականացրել են փորձնական քվանտադիմացկուն Bitcoin փոխանցում առանց հիմնական ցանցի թարմացման անհրաժեշտության:",
-        "link": "https://news.bitcoin.com/technology/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitcoin Quantum Defense Takes Shape as Major Miners Confirm Test Transfers",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-quantum-defense-takes-shape-as-major-miners-confirm-test-transfers-768x432.png"
+        "headline": "NYSE-ի մայր ընկերությունը թույլ կտա USDC",
+        "summary": "ICE-ն որոշել է օգտագործել Circle-ի USDC-ն որպես գրավ կրիպտոֆյուչերսների համար՝ ընդլայնելով շուկայի հասանելիությունը ժամային գոտիներից դուրս:",
+        "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png"
       },
       {
-        "headline": "Bitcoin-ը վերականգնվել է սուր անկումից հետո",
-        "summary": "Bitcoin-ի գինը աճել է գրեթե 15%-ով՝ որոշակիորեն շտկելով վերջին օրերի ագլեսիվ վաճառքների հետևանքները:",
-        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/12/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender-768x432.png"
+        "headline": "Մեծ Բրիտանիան ընդլայնում է թոքենավորումը",
+        "summary": "Մեծ Բրիտանիայի գանձապետարանը և կարգավորող մարմինները նախատեսում են մինչև 2032 թվականը երկարաձգել թվային արժեթղթերի սանդղակը և զարգացնել թոքենավորված շուկաները:",
+        "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "UK to extend digital securities sandbox to 2032 under Project Athena",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg"
       }
     ]
   }
