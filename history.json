@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-08",
-    "ts": 1791462569486,
-    "fng": {
-      "value": 64,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 82347,
-        "change24h": -1.3121745627230537
-      },
-      {
-        "label": "Ethereum",
-        "price": 2531.82,
-        "change24h": -1.5746944710628583
-      }
-    ],
-    "overview": "Կրիպտոարժույթների շուկան այսօր բնութագրվում է խառը տրամադրություններով՝ կարևոր կարգավորող և ինստիտուցիոնալ զարգացումների, ինչպես նաև անվտանգության հետ կապված նախազգուշացումների ֆոնին։",
-    "items": [
-      {
-        "headline": "ԱՄՆ կառավարությունը տեղափոխել է $770M Bitcoin",
-        "summary": "ԱՄՆ կառավարությունը Coinbase Prime է տեղափոխել մոտ 9,261 BTC՝ $770 միլիոն արժողությամբ, որի մի մասը նոր հայտնաբերված միջոցներից է։",
-        "link": "https://news.bitcoin.com/featured/us-government-shifts-770m-in-bitcoin-as-mystery-wallets-emerge/",
-        "source": "Bitcoin News",
-        "enTitle": "US Government Shifts $770M in Bitcoin as Mystery Wallets Emerge",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/us-government-shifts-770m-in-bitcoin-as-mystery-wallets-emerge-768x432.png"
-      },
-      {
-        "headline": "Bitcoin ETF-ներից ամենամեծ արտահոսքը ամիսների ընթացքում",
-        "summary": "Bitcoin ETF-ները գրանցել են $485 միլիոնի արտահոսք, ինչը ամենամեծն է հունիսից ի վեր։",
-        "link": "https://www.coindesk.com/daybook-us/2026/10/08/bitcoin-etf-investors-head-for-the-exit-and-it-s-the-biggest-rush-in-months",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Bitcoin ETF investors head for the exit, and it's the biggest rush in months",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/6af94a0747793db9df5d2b93c808c0aa07ab3c78-1600x857.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "AI-ը կարող է կոտրել կրիպտո գաղտնագրումը",
-        "summary": "Ethereum-ի հետազոտողները նախազգուշացրել են, որ AI-ը կարող է խախտել Bitcoin-ի և Ethereum-ի անվտանգության ստորագրությունները մինչև քվանտային համակարգիչների հայտնվելը։",
-        "link": "https://decrypt.co/380402/morning-minute-ethereum-researcher-says-ai-may-break-crypto-encryption-before-quantum",
-        "source": "Decrypt",
-        "enTitle": "Morning Minute: Ethereum Researcher Says AI May Break Crypto Encryption Before Quantum",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png@png"
-      },
-      {
-        "headline": "Հունաստանը նախատեսում է 10% կրիպտո հարկ",
-        "summary": "Հունաստանը նախատեսում է 10% կապիտալ շահույթի հարկ սահմանել կրիպտոարժույթների վրա՝ տարեկան մինչև €500 շահույթի համար բացառությամբ։",
-        "link": "https://decrypt.co/380385/greece-plans-10-crypto-capital-gains-tax-down-from-15-floated-in-june",
-        "source": "Decrypt",
-        "enTitle": "Greece Plans 10% Crypto Capital Gains Tax, Down From 15% Floated in June",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/athens-greece-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "Standard Chartered-ը ընդլայնում է կրիպտո պահպանումը",
-        "summary": "Standard Chartered բանկը նախատեսում է ընդլայնել ինստիտուցիոնալ կրիպտոարժույթների և RWA-ների պահպանման ծառայությունները Սինգապուրում։",
-        "link": "https://www.coindesk.com/business/2026/10/08/standard-chartered-singapore-dives-into-crypto-stablecoins-and-tokenized-assets-custody",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Standard Chartered to expand institutional crypto and RWA custody to Singapore",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/b8d846e2133aa83a7cc8c40a8d6391ac0c3050bc-6192x4128.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Samsung Wallet-ը ինտեգրում է USDC փոխանցումները",
-        "summary": "Samsung Wallet-ը հոկտեմբերից կավելացնի USDC փոխանցումների հնարավորությունը ԱՄՆ-ի Galaxy սարքերի համար՝ օգտագործելով Solana-ն։",
-        "link": "https://decrypt.co/380377/samsung-wallet-taps-solana-for-usdc-transfers-on-82m-us-galaxy-devices",
-        "source": "Decrypt",
-        "enTitle": "Samsung Wallet Taps Solana for USDC Transfers on 82M US Galaxy Devices",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-samsung-galaxy-s26-gID_7.jpg@png"
-      }
-    ]
-  },
-  {
     "date": "2026-10-09",
     "ts": 1791548309444,
     "fng": {
@@ -4272,6 +4199,71 @@
         "source": "Cointelegraph.com News",
         "enTitle": "UK to extend digital securities sandbox to 2032 under Project Athena",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "ts": 1796750904033,
+    "fng": {
+      "value": 7,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 46559,
+        "change24h": -1.523825391457972
+      },
+      {
+        "label": "Ethereum",
+        "price": 1415.8,
+        "change24h": -2.4766102142059854
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան հիմնականում կենտրոնացած է քվանտային սպառնալիքների դեմ պաշտպանվելու, կարգավորող նոր նախաձեռնությունների և մակրոտնտեսական սպասումների վրա:",
+    "items": [
+      {
+        "headline": "Կարգավորող նոր կանոններ կրիպտոյի համար",
+        "summary": "ԱՄՆ SEC-ը առաջարկել է բրոքեր-դիլերային նոր կանոնակարգեր, որոնք կհեշտացնեն ավանդական ֆինանսական հաստատությունների կողմից կրիպտոծառայությունների մատուցումը:",
+        "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg"
+      },
+      {
+        "headline": "Քվանտային անվտանգության նախագծեր",
+        "summary": "Bitcoin-ի և Zcash-ի մշակողները նախաձեռնություններ են առաջարկել ցանցերը ապագա քվանտային սպառնալիքներից պաշտպանելու համար:",
+        "link": "https://cryptoslate.com/bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era/",
+        "source": "CryptoSlate",
+        "enTitle": "Bitcoin developers propose a backup spending route for the post-quantum era",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-wallet-backup-hatch.webp"
+      },
+      {
+        "headline": "UBS-ը և Galaxy-ն միավորում են ուժերը",
+        "summary": "UBS-ը ներգրավել է Galaxy-ին՝ իր հարուստ հաճախորդներին կրիպտոակտիվները spot ETP-ներ տեղափոխելու հարցում օգնելու համար:",
+        "link": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+        "source": "The Block",
+        "enTitle": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1474795818-scaled.jpg"
+      },
+      {
+        "headline": "Tether-ի ներդրումային ծրագրերը",
+        "summary": "Tether-ը պլանավորում է ներդրումներ կատարել Ethena-ում, քանի որ վերջինս պատրաստվում է USDT-ով ապահովված վարկային բիզնես սկսել:",
+        "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+        "source": "The Block",
+        "enTitle": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-26.png"
+      },
+      {
+        "headline": "KuCoin-ը բախվել է ԵՄ սահմանափակումների",
+        "summary": "ԵՄ քաղաքական գործիչներն առաջարկել են արգելել KuCoin կրիպտոբորսան Ռուսաստանի դեմ նոր պատժամիջոցների շրջանակում:",
+        "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/e057f6ccbf43ab470a527e71ae86e4184e2a5030-5472x3648.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
