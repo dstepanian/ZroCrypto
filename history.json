@@ -1,70 +1,5 @@
 [
   {
-    "date": "2026-10-09",
-    "ts": 1791548309444,
-    "fng": {
-      "value": 59,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 83254,
-        "change24h": 1.0463694437340683
-      },
-      {
-        "label": "Ethereum",
-        "price": 2505.57,
-        "change24h": -1.202940879273646
-      }
-    ],
-    "overview": "Այսօրվա կրիպտո շուկան բնութագրվում է կարգավորող մարմինների ակտիվությամբ, որոնք ներառում են նոր պատժամիջոցներ, ETF-ների հաստատումներ և stablecoin-ների վերաբերյալ կանոնների խստացում։",
-    "items": [
-      {
-        "headline": "Մեծ Բրիտանիան պատժամիջոցներ է կիրառում ռուսական կրիպտո փոխանակումների նկատմամբ",
-        "summary": "Մեծ Բրիտանիան պատժամիջոցներ է սահմանել երեք կրիպտո փոխանակումների և վճարային ծառայությունների նկատմամբ՝ Ռուսաստանի հետ ենթադրյալ կապերի պատճառով։",
-        "link": "https://decrypt.co/380568/uk-targets-cryptomus-and-tokenspot-in-new-russia-sanctions-package",
-        "source": "Decrypt",
-        "enTitle": "UK Targets Cryptomus and TokenSpot in New Russia Sanctions Package",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/russia-moscow-red-square-kremlin-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "Թաիլանդը թույլ է տալիս Bitcoin և Ether ETF-ներ",
-        "summary": "Թաիլանդի SEC-ը հրապարակել է Bitcoin և Ether ETF-ների կանոնները, որոնք ուժի մեջ կմտնեն հոկտեմբերի 16-ից՝ թույլ տալով տեղական ֆոնդային բորսայում ցուցակագրումը։",
-        "link": "https://www.theblock.co/news/regulation/2026-10-09-thailand-sec-issues-bitcoin-and-ether-etf-rules-set-to-take-effect-oct-16-418132",
-        "source": "The Block",
-        "enTitle": "Thailand SEC issues bitcoin and ether ETF rules set to take effect Oct. 16",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/thai-sec-crypto-etfs.png"
-      },
-      {
-        "headline": "ESMA-ն ուսումնասիրում է թոքենիզացված գրավի ռիսկերը",
-        "summary": "ESMA-ն արդյունաբերությունից տեղեկություններ է հավաքում թոքենիզացված գրավի իրավական, իրացվելիության և գործառնական ռիսկերի վերաբերյալ՝ նախքան ԵՄ կարգավորող միջոցառումների անհրաժեշտությունը որոշելը։",
-        "link": "https://cointelegraph.com/news/esma-tokenized-collateral-eu-clearinghouses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "ESMA seeks evidence tokenized collateral can be cashed out in crisis",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4G06R9TT5S4ED9Y271GTGVR/hi-company-wants-to-launch-digital-currency-bank-stablecoin-eu-1.jpg"
-      },
-      {
-        "headline": "ԵՄ կարգավորողները թիրախավորում են stablecoin-ները",
-        "summary": "ԵՄ կարգավորող մարմինները 90-օրյա ժամկետ են սահմանել անհամապատասխան stablecoin-ների համար՝ պահանջելով շտկող միջոցներ։",
-        "link": "https://cryptoslate.com/eu-regulators-target-non-compliant-stablecoins-with-a-90-day-deadline/",
-        "source": "CryptoSlate",
-        "enTitle": "EU regulators target non-compliant stablecoins with a 90-day deadline",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/mica-stablecoin-wind-down-standard.jpg"
-      },
-      {
-        "headline": "Ղրղզստանը դադարեցնում է USDKG stablecoin-ի գործունեությունը",
-        "summary": "Ղրղզստանը դադարեցնում է իր պետական ​​աջակցությամբ USDKG stablecoin-ի գործունեությունը և լուծարում է դրա թողարկողին՝ Մեծ Բրիտանիայի պատժամիջոցներից հետո։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/kyrgyzstan-shuts-stablecoin-usdkg-burns-50m-tokens-after-uk-sanctions/",
-        "source": "Bitcoin News",
-        "enTitle": "Kyrgyzstan Shuts Stablecoin USDKG, Burns 50M Tokens After UK Sanctions",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/kyrgyzstan-shuts-down-gold-stablecoin-usdkg-burns-50m-tokens-768x432.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-10",
     "ts": 1791661111329,
     "fng": {
@@ -4264,6 +4199,63 @@
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
         "image": "https://cdn.sanity.io/images/s3y3vcno/production/e057f6ccbf43ab470a527e71ae86e4184e2a5030-5472x3648.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "ts": 1796845370411,
+    "fng": {
+      "value": 5,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 49824,
+        "change24h": 4.533690975750944
+      },
+      {
+        "label": "Ethereum",
+        "price": 1487,
+        "change24h": 3.321193553060476
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բարելավում է դիրքերը մակրոտնտեսական ճնշումների և քվանտային սպառնալիքների շուրջ մտահոգությունների մեղմացման ֆոնին, մինչդեռ ոլորտի առաջատարները միավորում են ջանքերը անվտանգության բարելավման համար:",
+    "items": [
+      {
+        "headline": "Կրիպտոֆիրմաները միավորվում են քվանտային սպառնալիքների դեմ",
+        "summary": "Coinbase-ը, Ripple-ը և տասնյակ այլ կրիպտոընկերություններ միացել են Blockchain Association-ի նախաձեռնությանը՝ բլոկչեյն էկոհամակարգը քվանտային սպառնալիքներից պաշտպանելու համար:",
+        "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+        "source": "Decrypt",
+        "enTitle": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg@png"
+      },
+      {
+        "headline": "Ֆեդերալ պահուստային համակարգը բարձրացրել է տոկոսադրույքը",
+        "summary": "ԱՄՆ ՖՊՀ-ն բարձրացրել է տոկոսադրույքը 25 բազիսային կետով, ինչի հետևանքով Bitcoin-ի գինը կարճաժամկետ տատանումներ է ապրել շուկայում:",
+        "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+        "source": "Decrypt",
+        "enTitle": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/Federal-Reserve-Bank-gID_7.jpg@png"
+      },
+      {
+        "headline": "Bitcoin-ը վերականգնվում է և մոտենում $50,000-ին",
+        "summary": "Bitcoin-ը կտրուկ անկումից հետո վերականգնել է իր դիրքերը և կրկին հատել $50,000-ի շեմը՝ մարելով քվանտային վախերի հետ կապված խուճապը:",
+        "link": "https://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/",
+        "source": "CryptoSlate",
+        "enTitle": "Bitcoin fights its way back to $50,000 as quantum fears begin to fade",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-fifty-thousand-ascent.webp"
+      },
+      {
+        "headline": "Google-ի հետազոտությունը՝ քվանտային հարձակումների մասին",
+        "summary": "Google-ի հետազոտողների նոր զեկույցը ցույց է տվել, որ տեսական քվանտային համակարգերը կարող են վտանգել բանալիները, ինչն արագացնում է ոլորտի պատասխան քայլերը:",
+        "link": "https://news.bitcoin.com/security/google-researchers-quantum-computers-could-crack-bitcoin-keys-21-seconds/",
+        "source": "Bitcoin News",
+        "enTitle": "Google Researchers Say Quantum Computers Could Crack Bitcoin Keys in 21 Seconds",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/google-quantum-768x432.png"
       }
     ]
   }
