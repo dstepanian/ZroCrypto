@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-10",
-    "ts": 1791661111329,
-    "fng": {
-      "value": 64,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 83010,
-        "change24h": 0.8046181426810721
-      },
-      {
-        "label": "Ethereum",
-        "price": 2514.18,
-        "change24h": 1.4243163333468285
-      }
-    ],
-    "overview": "Այսօրվա կրիպտոարժույթների շուկան բնութագրվում է կարգավորող մարմինների կարևոր որոշումներով, անվտանգության հետ կապված մտահոգություններով և ինստիտուցիոնալ ընդունման նոր դրսևորումներով։",
-    "items": [
-      {
-        "headline": "Ledger-ը հաստատել է ապարատային ներդրում",
-        "summary": "Ledger-ը հաստատել է, որ իր հաճախորդներից մեկի ապարատային դրամապանակում հայտնաբերվել է չարտոնված ներդրում՝ ամրապնդելով մատակարարման շղթայի վրա հարձակման կասկածները։",
-        "link": "https://news.bitcoin.com/security/ledger-confirms-hidden-hardware-implant-in-affected-users-wallet/",
-        "source": "Bitcoin News",
-        "enTitle": "Ledger Confirms Hidden Hardware Implant in Affected User’s Wallet",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/ledger-confirms-hardware-implant-as-93m-wallet-mystery-grows-768x432.png"
-      },
-      {
-        "headline": "Ֆրանսիան հաստատել է stablecoin-ների հարկը",
-        "summary": "Ֆրանսիական կոմիտեն հավանություն է տվել stablecoin-ների փոխարկումների և կրիպտոարժույթների դուրսբերման հարկին՝ նպատակ ունենալով լրացնել գործող կանոնակարգերի բացերը։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/french-committee-approves-tax-on-stablecoin-conversions-from-2027/",
-        "source": "Bitcoin News",
-        "enTitle": "French Committee Approves Tax on Stablecoin Conversions From 2027",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/french-national-assembly-1-768x432.jpg"
-      },
-      {
-        "headline": "CFTC-ն սահմանազատում է կանխատեսման շուկաները",
-        "summary": "CFTC-ն առաջարկել է նոր կանոններ՝ հստակորեն սահմանելով իր իրավասությունը կանխատեսման շուկաների նկատմամբ և տարբերակելով դրանք խաղային գործունեությունից։",
-        "link": "https://decrypt.co/380635/cftc-draws-line-prediction-markets-and-gambling-new-rules",
-        "source": "Decrypt",
-        "enTitle": "CFTC Draws the Line Between Prediction Markets and Gambling in New Rules",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/cftc-decrypt-style-01-gID_7.jpg@png"
-      },
-      {
-        "headline": "Sam Altman-ի աջակցությամբ Bitcoin ապահովագրողը միջոցներ է ներգրավել",
-        "summary": "Sam Altman-ի աջակցությամբ Meanwhile կյանքի ապահովագրական ընկերությունը, որն ամբողջությամբ գործում է Bitcoin-ի վրա, հավաքել է 37.5 միլիոն դոլար՝ պահանջարկի աճի ֆոնին։",
-        "link": "https://decrypt.co/380633/sam-altman-backed-life-insurer-bitcoin-raise",
-        "source": "Decrypt",
-        "enTitle": "This Sam Altman-Backed Life Insurer Runs Entirely on Bitcoin, and Just Raised $37.5 Million",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-09-gID_7.png@png"
-      },
-      {
-        "headline": "XRP Ledger-ի հին սխալը շտկվել է",
-        "summary": "XRP Ledger-ը շտկել է տասնամյա վճարային համակարգի սխալը, որը կարող էր թույլ տալ չարտոնված XRP ստեղծել՝ վտանգելով ցանցի ամբողջականությունը։",
-        "link": "https://news.bitcoin.com/featured/xrp-ledger-bug-minted-xrp-overflow/",
-        "source": "Bitcoin News",
-        "enTitle": "A Decade-Old XRP Ledger Bug Could Have Minted XRP Out of Thin Air",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/ripple-1-768x432.jpg"
-      },
-      {
-        "headline": "ԱՄՆ-ը նախատեսում է առգրավել 1 միլիարդ դոլարի կրիպտոարժույթ",
-        "summary": "ԱՄՆ-ը նախատեսում է այս շաբաթ առգրավել 1 միլիարդ դոլարի կրիպտոարժույթ, որը կապված է Իրանի հետ՝ որպես պատժամիջոցների մաս։",
-        "link": "https://cointelegraph.com/news/scott-bessent-us-seize-crypto-iran-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "US plans to seize $1B in crypto linked to Iran this week: Scott Bessent",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4H3BG1JYYXKKGEB4KD8923P/hi-us-has-seized-iranian-crypto-1.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-11",
     "ts": 1791748119271,
     "fng": {
@@ -4256,6 +4183,63 @@
         "source": "Bitcoin News",
         "enTitle": "Google Researchers Say Quantum Computers Could Crack Bitcoin Keys in 21 Seconds",
         "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/google-quantum-768x432.png"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "ts": 1796938723258,
+    "fng": {
+      "value": 5,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 47507,
+        "change24h": -5.354640024297983
+      },
+      {
+        "label": "Ethereum",
+        "price": 1462.39,
+        "change24h": -3.1654036870237623
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բախվել է մակրոտնտեսական ճնշումների և գնաճային մտահոգությունների հետ, մինչդեռ ոլորտի առաջատար ընկերությունները շտապում են իրականացնել կամային և քվանտային անվտանգության արդիականացումներ:",
+    "items": [
+      {
+        "headline": "Bitcoin-ը նվազել է մակրոտնտեսական ճնշումների ֆոնին",
+        "summary": "Bitcoin-ի գինը կտրուկ անկում է ապրել՝ ընկնելով 48,000 դոլարից ցածր, քանի որ ԱՄՆ-ում պահպանվող գնաճն ու տոկոսադրույքների հետ կապված սպասումները բացասաբր են անդրադարձել ռիսկային ակտիվների վրա:",
+        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets",
+        "image": "https://static.news.bitcoin.com/bitcoin-price-dec10-2026.webp"
+      },
+      {
+        "headline": "Coinbase-ը շտապում է ապահովել Bitcoin-ի քվանտային անվտանգությունը",
+        "summary": "Coinbase բորսան հայտարարել է հաճախորդների միջոցները մինչև հունվարի վերջը միանգամյա օգտագործման դրամապանակներ տեղափոխելու ծրագրերի մասին՝ հնարավոր քվանտային սպառնալիքներից պաշտպանվելու համար:",
+        "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+        "source": "Decrypt",
+        "enTitle": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg@png"
+      },
+      {
+        "headline": "Ethereum-ը փոխում է զարգացման ուղղությունը",
+        "summary": "Ethereum-ի մշակողները որոշել են հետաձգել ոչ կրիտիկական թարմացումները՝ կենտրոնանալու քվանտային սպառնալիքներին դիմակայելու ընդհանուր համաձայնության արդիականացման վրա:",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+        "source": "The Block",
+        "enTitle": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/shubham-dhage-v0VjjYYFjOg-unsplash-scaled.jpg"
+      },
+      {
+        "headline": "ԱՄՆ կարգավորողները խստացնում են վերահսկողությունը",
+        "summary": "ԱՄՆ կարգավորող մարմինները ակտիվորեն առաջ են մղում սթեյբլքոինների և կրիպտոպահառության նոր կանոնները մինչև տարեվերջյան քաղաքական փոփոխությունները:",
+        "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "US regulators push ahead with crypto rules before Democrats take control",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg"
       }
     ]
   }
