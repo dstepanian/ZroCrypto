@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-11",
-    "ts": 1791748119271,
-    "fng": {
-      "value": 61,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 83645,
-        "change24h": 0.76253951380115
-      },
-      {
-        "label": "Ethereum",
-        "price": 2534.63,
-        "change24h": 0.8050697654841547
-      }
-    ],
-    "overview": "Այսօրվա կրիպտո նորությունները ցույց են տալիս շուկայի ընդլայնման և ինստիտուցիոնալ հետաքրքրության աճ, սակայն նաև ընդգծում են անվտանգության հետ կապված լուրջ մտահոգությունները։ Կարևոր իրադարձությունները ներառում են նոր կարգավորող նախաձեռնություններ և խոշոր անվտանգության խոցելիությունների շտկումներ։",
-    "items": [
-      {
-        "headline": "Մոսկվայի բորսան կփորձարկի կրիպտո առևտուրը",
-        "summary": "Մոսկվայի բորսան փորձնականորեն ներդնում է կրիպտոարժույթների առևտուրը՝ նախատեսելով ամբողջական գործարկում մինչև դեկտեմբեր։",
-        "link": "https://news.bitcoin.com/finance/russias-moscow-exchange-pilots-crypto-trading-for-december-launch/",
-        "source": "Bitcoin News",
-        "enTitle": "Russia’s Moscow Exchange Pilots Crypto Trading for December Launch",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/moscow-exchange-building-768x432.jpg"
-      },
-      {
-        "headline": "XRP Ledger-ը շտկել է հին սխալը",
-        "summary": "XRP Ledger-ը շտկել է տասնամյա սխալը, որը կարող էր թույլ տալ հարձակվողին ստեղծել տրիլիոնավոր XRP։",
-        "link": "https://www.theblock.co/news/ecosystems/2026-10-11-xrp-ledger-patches-decade-old-bug-that-could-have-minted-trillions-of-xrp-418230",
-        "source": "The Block",
-        "enTitle": "XRP Ledger patches decade-old bug that could have minted trillions of XRP",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/XRP-token-over-a-repaired-fissure_clean.png"
-      },
-      {
-        "headline": "MicroStrategy-ը հուշում է Bitcoin գնելու մասին",
-        "summary": "MicroStrategy-ի ղեկավար Մայքլ Սեյլորը հուշել է ընկերության կողմից լրացուցիչ Bitcoin գնելու հնարավորության մասին։",
-        "link": "https://news.bitcoin.com/featured/more-orange-saylor-hints-at-growing-strategys-848k-bitcoin-stash/",
-        "source": "Bitcoin News",
-        "enTitle": "More Orange: Saylor Hints at Growing Strategy’s 848K Bitcoin Stash",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/strategy-saylor-chart-oct-11-768x432.jpg"
-      },
-      {
-        "headline": "XRP ETF-ների ներհոսքը շարունակվում է",
-        "summary": "XRP ETF-ները շարունակում են ներհոսքերի շարքը, մինչդեռ Bitcoin, Ethereum և Solana ETF-ները գրանցել են զգալի արտահոսքեր։",
-        "link": "https://cryptoslate.com/bitcoin-ethereum-and-solana-etfs-lose-1-25-billion-as-xrp-extends-13-week-inflow-streak/",
-        "source": "CryptoSlate",
-        "enTitle": "XRP ETFs extend a 13-week inflow streak as Bitcoin, Ethereum and Solana funds shed $1.25 billion",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/xrp-versus-crypto-etfs.webp"
-      },
-      {
-        "headline": "Ledger-ը հաստատում է կորուստները",
-        "summary": "Ledger-ը հաստատել է չարտոնված ապարատային ներդրումը, որի հետևանքով կորուստները կարող են գերազանցել 86 միլիոն դոլարը։",
-        "link": "https://cointelegraph.com/news/ledger-confirms-unauthorized-hardware-implant-losses-may-exceed-86m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Ledger confirms unauthorized hardware implant, says losses may exceed $86M",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4N2YQ5YYNE3JRCF0HH088AW/hi-ledger1.png"
-      },
-      {
-        "headline": "Չինաստանը կոչ է անում ստեղծել ազգային բլոկչեյն",
-        "summary": "Չինաստանի Կոմունիստական կուսակցությունը կոչ է արել ստեղծել ազգային բլոկչեյն ցանց՝ իրական և թվային տնտեսությունների ինտեգրումը խորացնելու համար։",
-        "link": "https://news.bitcoin.com/blockchain/chinese-communist-party-calls-for-a-national-blockchain-network/",
-        "source": "Bitcoin News",
-        "enTitle": "Chinese Communist Party Calls for a National Blockchain Network",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/map-of-china-768x432.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-12",
     "ts": 1791813336642,
     "fng": {
@@ -4240,6 +4167,71 @@
         "source": "Cointelegraph.com News",
         "enTitle": "US regulators push ahead with crypto rules before Democrats take control",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "ts": 1797028822964,
+    "fng": {
+      "value": 5,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 46737,
+        "change24h": -1.1309693497821758
+      },
+      {
+        "label": "Ethereum",
+        "price": 1444.15,
+        "change24h": -0.886203583847406
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան վերջին ժամերին գտնվում է ճնշման տակ. Bitcoin-ի գինը նվազել է, մայներները բախվել են եկամուտների պատմական անկման հետ, իսկ անվտանգության և քվանտային սպառնալիքների թեմաները դարձել են ոլորտի գլխավոր քննարկումները:",
+    "items": [
+      {
+        "headline": "Bitcoin-ի գինը նվազել է",
+        "summary": "Bitcoin-ի գինը իջել է 46,000 դոլարից՝ շուկայում գրանցված խոշոր լիկվիդացիաների և մակրոտնտեսական ճնշումների ֆոնին։",
+        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-drops-below-46k-analysts-warn-another-move-lower/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower",
+        "image": "https://static.news.bitcoin.com/bitcoin-price-dec11-2026.webp"
+      },
+      {
+        "headline": "Bitcoin մայներների եկամուտների անկում",
+        "summary": "Bitcoin մայներների օրական եկամուտը հասել է պատմական նվազագույնի՝ ստիպելով օպերատորներին վաճառել կուտակված պահուստները։",
+        "link": "https://news.bitcoin.com/mining/bitcoin-mining-revenue-hits-historic-low-raising-fears-fresh-btc-sell-off/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Mining Revenue Hits Historic Low, Raising Fears of Fresh BTC Sell-Off",
+        "image": "https://static.news.bitcoin.com/Bitcoin%20Mining%20Revenue%20Hits%20Historic%20Low%2C%20Raising%20Fears%20of%20Fresh%20BTC%20Sell-Off.webp"
+      },
+      {
+        "headline": "Ledger-ը հաստատել է Taproot խոցելիությունը",
+        "summary": "Ledger-ը հաստատել է Bitcoin հավելվածների Taproot խոցելիության առկայությունը և օգտատերերին հրատապ հորդորել տեղափոխել միջոցները։",
+        "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+        "source": "The Block",
+        "enTitle": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-917888596.jpg"
+      },
+      {
+        "headline": "Zcash-ը փորձարկում է քվանտային պաշտպանություն",
+        "summary": "Zcash-ը իր թեստային ցանցում գործարկել է քվանտային դիմացկուն ստորագրություններ՝ նախապատրաստվելով ապագա սպառնալիքներին։",
+        "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+        "source": "Decrypt",
+        "enTitle": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-shutterstock-gID_7.png@png"
+      },
+      {
+        "headline": "Goldman Sachs-ը հրաժարվել է ETF-ից",
+        "summary": "Goldman Sachs-ը հետ է վերցրել Bitcoin Premium Income ETF-ի գործարկման իր հայտը NEOS Investments-ի ձեռքբերումից հետո։",
+        "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+        "source": "The Block",
+        "enTitle": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1638089906-scaled.jpg"
       }
     ]
   }
