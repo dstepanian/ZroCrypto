@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-13",
-    "ts": 1791897143434,
-    "fng": {
-      "value": 57,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 83156,
-        "change24h": 0.6580286214153895
-      },
-      {
-        "label": "Ethereum",
-        "price": 2499.24,
-        "change24h": -1.1331913985083735
-      }
-    ],
-    "overview": "Արժութային շուկայում դրական միտումներ են նկատվում, որտեղ Bitcoin-ը և Ether-ը վերականգնվում են, մինչդեռ Ռուսաստանը և Հարավային Կորեան ձեռնարկում են կարգավորիչ քայլեր՝ կապված կրիպտոարժույթների հետ:",
-    "items": [
-      {
-        "headline": "Ռուսաստանի խոշորագույն բանկը կկարգավորի կրիպտոարժույթների առևտուրը",
-        "summary": "Ռուսաստանի խոշորագույն բանկը՝ Sberbank-ը, ստացել է թույլտվություն կրիպտոարժույթների առևտուր իրականացնելու համար, որը նախատեսվում է մեկնարկել դեկտեմբերին՝ Bitcoin, Ether և Tether USDt առևտրի հնարավորությամբ:",
-        "link": "https://www.coindesk.com/business/2026/10/13/russia-s-largest-bank-sberbank-secures-approval-to-trade-crypto",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Russia’s largest bank Sberbank secures approval to trade crypto",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/4431859b83445fdd3e02e984cae83412cc8949df-3264x2040.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Հարավային Կորեան արգելափակում է 27 կրիպտո փոխանակման կայքեր",
-        "summary": "Հարավային Կորեայի կարգավորիչ մարմինները արգելափակել են 27 չգրանցված օֆշորային կրիպտո փոխանակման կայքերի մուտքը, ներառյալ Kucoin-ը և MEXC-ը, ընդլայնելով նախկինում սահմանված բջջային հավելվածների արգելքը:",
-        "link": "https://news.bitcoin.com/exchanges/south-korea-blocks-27-crypto-exchanges-kucoin-mexc/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitcoin Price Surges Past $83.5K as Kucoin and MEXC Go Dark in Korea",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/06/leading-south-korean-bank-toss-taps-solana-to-test-cross-border-remittances-for-15-million-customers2_nwmk-768x432.jpg"
-      },
-      {
-        "headline": "BlackRock-ը հանգեցնում է $150 մլն Bitcoin և Ether ETF-ների վաճառքին",
-        "summary": "ԱՄՆ-ի կրիպտո ETF-ները շաբաթը սկսել են նոր ճնշման ներքո, որտեղ Bitcoin-ի ֆոնդերը կորցրել են $65.40 մլն, իսկ Ether ETF-ները երկարացրել են իրենց արտահոսքի շարքը մինչև 10 անընդմեջ նիստ:",
-        "link": "https://news.bitcoin.com/market-updates/blackrock-drives-150m-bitcoin-ether-etf-selling/",
-        "source": "Bitcoin News",
-        "enTitle": "Blackrock Drives $150M Bitcoin, Ether ETF Selling",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/blackrock-drives-150m-bitcoin-ether-etf-selling-768x432.png"
-      },
-      {
-        "headline": "Մեծ Բրիտանիայի դատարանը որոշել է, որ չինական օրենքը կառավարում է $5 մլրդ-ի բռնագրավված Bitcoin-ի հավակնությունները",
-        "summary": "Մեծ Բրիտանիայի դատավորը որոշել է, որ չինական օրենքը կիրառվում է 61,000 բռնագրավված Bitcoin-ի վերաբերյալ տուժողների հավակնությունների նկատմամբ, ինչը անորոշ է թողնում սեփականության հարցը:",
-        "link": "https://www.theblock.co/news/regulation/2026-10-13-uk-high-court-rules-chinese-law-governs-claims-over-5-billion-in-seized-bitcoin-418409",
-        "source": "The Block",
-        "enTitle": "UK High Court rules Chinese law governs claims over $5 billion in seized bitcoin",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/Screenshot-2026-10-13-at-12.16.27.png"
-      },
-      {
-        "headline": "Bitcoin-ի գինը մոտենում է $84,000 դիմադրությանը",
-        "summary": "Bitcoin-ի գինը կազմում է $83,266, քանի որ գնորդները փորձում են պահպանել վերջին անկումներից վերականգնումը, սակայն կարճաժամկետ դիմադրությունը $83,800-ից մինչև $84,254-ը խոչընդոտում է առաջընթացին:",
-        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-recovery-stalls-as-84000-resistance-holds-firm/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitcoin Price Recovery Stalls as $84,000 Resistance Holds Firm",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/bitcoin-price-recovery-stalls-as-84000-resistance-holds-firm-768x432.png"
-      },
-      {
-        "headline": "Ledger-ը հայտնաբերել է «լրտես» չիպ, որը գողացել է վերականգնման բանալիները",
-        "summary": "Ledger-ը հայտնել է, որ իր սարքերում հայտնաբերվել է թաքնված չիպ, որը կարող է գողանալ վերականգնման բանալիները՝ անտեսելով անվտանգության միջոցները:",
-        "link": "https://decrypt.co/380826/ledger-finds-lte-implant-that-stole-recovery-phrases-in-suspected-86m-drain",
-        "source": "Decrypt",
-        "enTitle": "Ledger Finds LTE Implant That Stole Recovery Phrases in Suspected $86M Drain",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/ledger-flex-decrypt-style-01-gID_7.jpg@png"
-      }
-    ]
-  },
-  {
     "date": "2026-10-14",
     "ts": 1792007483733,
     "fng": {
@@ -4216,6 +4143,71 @@
         "source": "Bitcoin News",
         "enTitle": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%",
         "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/report-congressional-democrats-target-trumps-lucrative-crypto-ventures.png"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "ts": 1797194273092,
+    "fng": {
+      "value": 7,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 47936,
+        "change24h": 0.3184455174339652
+      },
+      {
+        "label": "Ethereum",
+        "price": 1476.05,
+        "change24h": 0.8807099655713221
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բախվում է քוանթային և արհեստական բանականության սպառնալիքներին, ինչը ստիպում է մշակողներին վերանայել անվտանգության հիմնական մեխանիզմները, մինչդեռ բորսաներն արձանագրում են զգալի լիկվիդացիաներ:",
+    "items": [
+      {
+        "headline": "Vitalik Buterin-ը հրաժարվում է վաճառել ETH-ը",
+        "summary": "Vitalik Buterin-ը հրաժարվում է վաճառել իր ETH-ը՝ չնայած այն մտավախություններին, որ արհեստական բանականության սպառնալիքները կարող են ոչնչացնել նրա կարողության մեծ մասը:",
+        "link": "https://news.bitcoin.com/crypto-news/vitalik-buterin-refuses-to-sell-eth-despite-ai-cybersecurity-threats/",
+        "source": "Bitcoin News",
+        "enTitle": "Vitalik Buterin Refuses to Sell ETH Despite AI Cybersecurity Threats",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/buterin-says-ethereums-last-normal-fork-is-planned-for-2027-768x432.png"
+      },
+      {
+        "headline": "Միլիարդավոր դոլարների լիկվիդացիաներ բորսաներում",
+        "summary": "Bitcoin-ի կտրուկ անկման ֆոնին կրիպտոբորսաներում լիկվիդացվել են ավելի քան 7 միլիարդ դոլարի դիրքեր:",
+        "link": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
+        "source": "CryptoSlate",
+        "enTitle": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-liquidation-collateral-sieve.webp"
+      },
+      {
+        "headline": "Քוանթային սպառնալիքը մտահոգում է Bitcoin մշակողներին",
+        "summary": "Bitcoin-ի անվտանգության և քוանթային սպառնալիքների քննարկումները ստիպում են փորձագետներին հրատապ լուծումներ պահանջել կրիպտոգրաֆիայում:",
+        "link": "https://news.bitcoin.com/featured/bitcoin-cryptographer-urges-secp256k1-exit-as-critics-demand-proof/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Cryptographer Urges secp256k1 Exit as Critics Demand Proof",
+        "image": "https://static.news.bitcoin.com/Bitcoin%20Cryptographer%20Urges%20secp256k1%20Exit%20as%20Critics%20Demand%20Proof.webp"
+      },
+      {
+        "headline": "Michael Saylor-ը նոր գնումներ է ակնարկում",
+        "summary": "Strategy-ն շարունակում է բաժնետոմսերի հետգնումը և պատրաստվում է Bitcoin-ի նոր ձեռքբերումների՝ չնայած չիրացված վնասներին:",
+        "link": "https://news.bitcoin.com/crypto-news/dots-dont-panic-saylor-signals-more-bitcoin-buying-despite-23b-loss/",
+        "source": "Bitcoin News",
+        "enTitle": "Dots Don’t Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/strategy-buys-1665-more-bitcoin-as-its-btc-treasury-hits-847666.png"
+      },
+      {
+        "headline": "Ethereum-ի ստեյքինգի ելքերի աճ",
+        "summary": "Ethereum-ի ստեյքինգից դուրս գալու հերթում է հայտնվել մոտ 1.5 միլիոն ETH՝ փոխելով նախկին միտումները:",
+        "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
