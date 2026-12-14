@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-14",
-    "ts": 1792007483733,
-    "fng": {
-      "value": 62,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 81649,
-        "change24h": -1.748765408713825
-      },
-      {
-        "label": "Ethereum",
-        "price": 2426.56,
-        "change24h": -3.025085349532421
-      }
-    ],
-    "overview": "Այսօրվա նորությունները ցույց են տալիս կրիպտոարժույթների շուկայում ինստիտուցիոնալ զարգացումների աճ, քանի որ խոշոր բանկերը ընդլայնում են իրենց ծառայությունները, իսկ կրիպտո փոխանակումները ձեռք են բերում ավանդական ֆինանսական կառույցներ։ Կարգավորող մարմինների գործողությունները և տեխնոլոգիական թարմացումները նույնպես կարևոր դեր են խաղում շուկայի ընդհանուր տրամադրության ձևավորման գործում։",
-    "items": [
-      {
-        "headline": "Ռուսական Sberbank-ը թույլտվություն է ստացել Bitcoin-ի առևտրի համար",
-        "summary": "Ռուսաստանի խոշորագույն Sberbank բանկը թույլտվություն է ստացել Bitcoin-ի, Ethereum-ի և USDT-ի առևտուր իրականացնելու համար՝ ծառայություններ մատուցելով 110 միլիոն մանրածախ հաճախորդների։",
-        "link": "https://decrypt.co/380981/sberbank-russia-bank-trade-crypto-bitcoin",
-        "source": "Decrypt",
-        "enTitle": "Russia's Biggest Bank Sberbank Wins Approval to Trade Bitcoin",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/russia-moscow-red-square-kremlin-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "Standard Chartered-ը Bitcoin և Ethereum է առաջարկում ԱՄԷ-ում",
-        "summary": "Standard Chartered բանկը Դուբայի կարգավորող մարմիններից հավանություն է ստացել՝ թույլ տալով հարուստ հաճախորդներին գնել Bitcoin և Ethereum անմիջապես իրենց բանկային հաշիվներից։",
-        "link": "https://decrypt.co/380967/standard-chartered-bitcoin-ethereum-trading",
-        "source": "Decrypt",
-        "enTitle": "Standard Chartered Opens Bitcoin and Ethereum Trading to Wealthy UAE Clients",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/bitcoin-ethereum-decrypt-style-new-01-1-gID_7.jpg@png"
-      },
-      {
-        "headline": "ԵՄ-ն USDC-ն դասակարգում է որպես «նշանակալի» MiCA-ի ներքո",
-        "summary": "Եվրոպական Միության մարմինը Circle-ի USDC stablecoin-ը դասակարգել է որպես «նշանակալի» MiCA կանոնակարգի ներքո, ինչը նշանակում է, որ այն կվերահսկվի ֆրանսիական և ԵՄ մարմինների կողմից։",
-        "link": "https://cointelegraph.com/news/eba-circle-usdc-stablecoin-significant-token-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "EU authority classifies Circle’s USDC as ‘significant’ under MiCA",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4XTT3VWKHJ84ZJBP443TGSN/hi-globe-usdc.png"
-      },
-      {
-        "headline": "Kraken-ի մայր ընկերությունը բանկ է ձեռք բերում Եվրոպայում",
-        "summary": "Kraken-ի մայր ընկերությունը՝ Payward-ը, համաձայնություն է ձեռք բերել Լիտվայում լիցենզավորված Saldo Bank-ը ձեռք բերելու համար՝ ընդլայնելով իր ֆինանսական գործունեությունը Եվրոպայում։",
-        "link": "https://news.bitcoin.com/finance/krakens-parent-company-moves-acquire-bank-europe/",
-        "source": "Bitcoin News",
-        "enTitle": "Kraken’s Parent Company Moves to Acquire a Bank in Europe",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/07/kraken-wins-22-million-arbitration-as-arjun-sethi-calls-for-clear-crypto-rules-768x432.jpg"
-      },
-      {
-        "headline": "HEX-ի հիմնադիր Ռիչարդ Հարթը ձերբակալվել է Ստամբուլում",
-        "summary": "Թուրքական լրատվամիջոցները հայտնում են, որ HEX և PulseChain նախագծերի հիմնադիր Ռիչարդ Հարթը ձերբակալվել է Ստամբուլում՝ Ինտերպոլի կողմից տրված կարմիր ծանուցման հիման վրա։",
-        "link": "https://www.theblock.co/news/regulation/2026-10-14-hex-pulsechain-founder-richard-heart-detained-istanbul-turkish-media-reports-418574",
-        "source": "The Block",
-        "enTitle": "Hex and PulseChain founder Richard Heart detained in Istanbul: reports",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2019/12/20191210_Hex-FTC-SEC.jpg"
-      },
-      {
-        "headline": "Solana-ն հայտարարել է իր հաջորդ խոշոր թարմացման ամսաթիվը",
-        "summary": "Solana-ն հայտարարել է Alpenglow թարմացման ամսաթիվը, որը հոկտեմբերի 21-ին կփոխարինի TowerBFT քվեարկության համակարգը՝ զգալիորեն կրճատելով գործարքների վերջնականացման ժամանակը։",
-        "link": "https://decrypt.co/380974/solana-alpenglow-upgrade-date",
-        "source": "Decrypt",
-        "enTitle": "Solana Sets a Date for Its Next Major Upgrade",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/solana-decrypt-style-04-gID_7.png@png"
-      }
-    ]
-  },
-  {
     "date": "2026-10-15",
     "ts": 1792092858548,
     "fng": {
@@ -4208,6 +4135,63 @@
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
         "image": "https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "ts": 1797292563423,
+    "fng": {
+      "value": 6,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 45821,
+        "change24h": -3.7905320049746614
+      },
+      {
+        "label": "Ethereum",
+        "price": 1386.73,
+        "change24h": -5.665995085728496
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան այսօր գտնվում է կարգավորող նոր պահանջների և անվտանգության մարտահրավերների կենտրոնում, մինչդեռ Bitcoin-ը փորձում է կայունանալ գների տատանումների ֆոնին:",
+    "items": [
+      {
+        "headline": "Trezor-ը հայտնել է հաճախորդների տվյալների արտահոսքի մասին",
+        "summary": "Trezor-ը զգուշացրել է Skladon գործընկերի մոտ տեղի ունեցած տվյալների արտահոսքի մասին, որը շոշափել է ավելի քան 114 հազար հաճախորդի:",
+        "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Trezor says more data leaked from Skladon, affecting 114K customers",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VD0F1CG1S0RK4669YZPJMR/hi-how-blockchain-technology-is-used-in-supply-chain-management.jpg"
+      },
+      {
+        "headline": "ԱՄՆ-ում բացվել է սթեյքոինների լիցենզավորման գործընթացը",
+        "summary": "ԱՄՆ Արժեթղթերի և բորսաների վերահսկող մարմինը սթեյքոին թողարկողներին հնարավորություն է տվել դիմելու դաշնային լիցենզիաների համար GENIUS օրենքի շրջանակում:",
+        "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+        "source": "Decrypt",
+        "enTitle": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg@png"
+      },
+      {
+        "headline": "Clavicular-ը չեղարկել է Satoshi Nakamoto-ի բացահայտումը",
+        "summary": "Հայտնի բլոգերը հրաժարվել է հրապարակել Bitcoin-ի ստեղծողի անունը՝ պատճառաբանելով ընտանիքի անվտանգության և հնարավոր հետապնդումների մասին մտահոգությունները:",
+        "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+        "source": "Decrypt",
+        "enTitle": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/Homem-Pensativo-em-Estilo-Pop-Art-gID_7.png@png"
+      },
+      {
+        "headline": "Bitcoin-ը նահանջել է 47,000 դոլարից ցածր",
+        "summary": "Շուկայական անկայունության և ռիսկային ակտիվների նկատմամբ նվազող հետաքրքրության պայմաններում Bitcoin-ի գինը կրկին ընկել է:",
+        "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg"
       }
     ]
   }
