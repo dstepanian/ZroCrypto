@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-15",
-    "ts": 1792092858548,
-    "fng": {
-      "value": 53,
-      "label": "Neutral",
-      "hy": "Չեզոք",
-      "dot": "🟡"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 82376,
-        "change24h": 0.8316674762558321
-      },
-      {
-        "label": "Ethereum",
-        "price": 2452.18,
-        "change24h": 0.940705544901126
-      }
-    ],
-    "overview": "Շուկան այսօր զգալի անկայունություն է ցուցաբերել՝ պայմանավորված մակրոտնտեսական տվյալներով։ Միևնույն ժամանակ, ավանդական ֆինանսները շարունակում են ուսումնասիրել կրիպտո ինտեգրումը, մինչդեռ տարբեր երկրներում կարգավորող դաշտերը ցույց են տալիս ինչպես առաջընթաց, այնպես էլ հետընթաց։",
-    "items": [
-      {
-        "headline": "Bitwise-ի CIO-ն կանխատեսում է Bitcoin-ի աճը AI-ի ցանկացած սցենարում",
-        "summary": "Bitwise-ի գլխավոր ներդրումային տնօրեն Մեթ Հուգանը կարծում է, որ անկախ AI-ի զարգացումներից՝ գերառատությունից մինչև փլուզում, Bitcoin-ի արժեքը կաճի։",
-        "link": "https://decrypt.co/381077/bitwise-cio-bitcoin-wins-ai-boom-or-bust",
-        "source": "Decrypt",
-        "enTitle": "Boom or Bust, Bitcoin Wins the AI Trade, Bitwise CIO Says",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-05-gID_7.png@png"
-      },
-      {
-        "headline": "Սպիտակ տնից հեռացել է կրիպտո խորհրդականը",
-        "summary": "Նախագահ Դոնալդ Թրամփի կրիպտո խորհրդական Պատրիկ Վիթի հեռանալը թափուր է թողնում թվային ակտիվների գրասենյակը և անորոշ դարձնում դրա քաղաքական նպատակները։",
-        "link": "https://www.coindesk.com/news-analysis/2026/10/15/at-the-white-house-crypto-policy-vacancy-looms-large",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "At the White House, crypto policy vacancy looms large",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/a557d00cbe2a4f9b6f42b53082f2cd587490332b-4031x2267.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Mastercard-ը ինտեգրում է stablecoin-ները ավանդական բանկային համակարգ",
-        "summary": "Mastercard-ը BVNK-ի հետ համատեղ գործարկել է «Global Money Platform»-ը, որը թույլ է տալիս բանկերին և ֆինտեխ ընկերություններին պահել, փոխարկել և ծախսել fiat և stablecoin-ներ մեկ API-ի միջոցով։",
-        "link": "https://decrypt.co/381057/mastercard-bvnk-global-money-platform-fiat-stablecoins",
-        "source": "Decrypt",
-        "enTitle": "Mastercard and BVNK Launch 'Global Money Platform' to Merge Fiat and Stablecoins",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/mastercard-decrypt-style-01-gID_7.png@png"
-      },
-      {
-        "headline": "Binance US-ը ֆինանսավորում է փնտրում ցածր գնահատմամբ",
-        "summary": "Bloomberg-ի հաղորդմամբ՝ Binance US-ը ձգտում է մինչև 100 միլիոն դոլարի նոր կապիտալ ներգրավել մոտ 1 միլիարդ դոլար գնահատմամբ, ինչը զգալի անկում է 2022 թվականի 4.5 միլիարդ դոլարի նախնական գնահատականից։",
-        "link": "https://news.bitcoin.com/crypto-news/binance-us-chases-100-million-fraction-past-valuation/",
-        "source": "Bitcoin News",
-        "enTitle": "Binance US Chases $100 Million at a Fraction of Past Valuation: Bloomberg",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/report-binance-us-chases-100-million-at-a-fraction-of-its-old-value-768x432.png"
-      },
-      {
-        "headline": "Bitcoin-ի անկայունություն և լիկվիդացիաներ ԱՄՆ գնաճի պատճառով",
-        "summary": "ԱՄՆ-ի բարձր գնաճի տվյալները վերակենդանացրել են Fed-ի տոկոսադրույքների բարձրացման ակնկալիքները, ինչը հանգեցրել է գրեթե 1 միլիարդ դոլարի կրիպտո դիրքերի լիկվիդացիայի և Bitcoin-ի գնի անկայունության։",
-        "link": "https://cryptoslate.com/bitcoins-100000-dream-slips-away-as-939-million-crypto-wipeout-pushes-traders-toward-78000/",
-        "source": "CryptoSlate",
-        "enTitle": "Bitcoin’s $100,000 dream slips away as $939 million crypto wipeout pushes traders toward $78,000",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/bitcoin-market-selloff-underwater.webp"
-      },
-      {
-        "headline": "Ռուսաստանը կարգելափակի P2P կրիպտո առևտուրը",
-        "summary": "Ռուսաստանը նախատեսում է 2027 թվականի հուլիսի 1-ից արգելել P2P կրիպտո առևտուրը, մինչդեռ առանձին կանոններ արդեն արգելում են փոխանցումները թվային հաշիվներից դեպի ինքնապահպանման դրամապանակներ։",
-        "link": "https://cointelegraph.com/news/russia-ban-p2p-crypto-trades-july-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Russia to ban direct peer-to-peer crypto trades starting July 2027",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4ZXEK5DTKX65782NKWA8C3M/russia-p2p-ban-illustration-1.png"
-      }
-    ]
-  },
-  {
     "date": "2026-10-16",
     "ts": 1792177708261,
     "fng": {
@@ -4192,6 +4119,63 @@
         "source": "Cointelegraph.com News",
         "enTitle": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "ts": 1797385495849,
+    "fng": {
+      "value": 6,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 44443,
+        "change24h": -2.5172047525203074
+      },
+      {
+        "label": "Ethereum",
+        "price": 1384.32,
+        "change24h": -0.4217748112494862
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ. Bitcoin-ի կտրուկ անկումը և հնարավոր քվանտային սպառնալիքների հետ կապված մտահոգությունները ուղեկցվում են կարգավորող նոր նախաձեռնություններով և ոլորտի ենթակառուցվածքային փոփոխություններով:",
+    "items": [
+      {
+        "headline": "SEC-ի որոշումը WisdomTree-ի համար",
+        "summary": "SEC-ի աշխատակիցների նամակը թույլ է տալիս WisdomTree-ին թողարկել ֆոնդի բաժնետոմսեր ուղղակիորեն բլոկչեյն ցանցերում՝ հնարավորություն բացելով 16 տրիլիոն դոլարանոց ETF շուկայի համար:",
+        "link": "https://news.bitcoin.com/regulation-and-legal/sec-staff-opens-door-16t-etf-market-moving-onchain-wisdomtree-letter/",
+        "source": "Bitcoin News",
+        "enTitle": "SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter",
+        "image": "https://static.news.bitcoin.com/SEC%20Proposes%20Sweeping%20Crypto%20Custody%20Rules%20for%20Broker-Dealers.webp"
+      },
+      {
+        "headline": "Bitcoin-ի կտրուկ անկում և լիկվիդացիաներ",
+        "summary": "Bitcoin-ի գինը նվազել է մինչև 44,000 դոլարից ցածր մակարդակ՝ առաջացնելով հարյուր միլիոնավոր դոլարների լիկվիդացիաներ և մեծացնելով շուկայական անհանգստությունը:",
+        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-hold-45k-bulls-suffer-349-million-liquidation-blow/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow",
+        "image": "https://static.news.bitcoin.com/bitcoin-price-dec15-2026.webp"
+      },
+      {
+        "headline": "Zcash-ի քվանտային անվտանգության թարմացումը",
+        "summary": "Zcash-ը նախատեսում է ներդնել քվանտային սպառնալիքներին դիմակայող վճարման հնարավորություններ իր հաջորդ ցանցային թարմացման ընթացքում:",
+        "link": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
+        "source": "CryptoSlate",
+        "enTitle": "Zcash schedules opt-in quantum-resistant payments for its next upgrade",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-bonsai-address-migration.webp"
+      },
+      {
+        "headline": "Gemini-ն դիտարկում է Bitcoin-ի վաճառքի հնարավորությունը",
+        "summary": "Gemini բորսան հայտարարել է, որ հնարավոր է ստիպված լինի վաճառել Bitcoin՝ ներդրողներին մարելու համար, քանի որ ընկերության բաժնետոմսերի արժեքը կտրուկ անկում է ապրել:",
+        "link": "https://news.bitcoin.com/exchanges/gemini-may-sell-bitcoin-shares-plunge/",
+        "source": "Bitcoin News",
+        "enTitle": "Gemini May Sell Bitcoin as Shares Plunge Below $1",
+        "image": "https://static.news.bitcoin.com/Gemini%20May%20Sell%20Bitcoin%20as%20Shares%20Plunge%2098%25%20From%20Peak.webp"
       }
     ]
   }
