@@ -4124,7 +4124,7 @@
   },
   {
     "date": "2026-12-16",
-    "ts": 1797385495849,
+    "ts": 1797438591323,
     "fng": {
       "value": 6,
       "label": "Extreme Fear",
@@ -4134,48 +4134,64 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 44443,
-        "change24h": -2.5172047525203074
+        "price": 42677,
+        "change24h": -5.002060733138511
       },
       {
         "label": "Ethereum",
-        "price": 1384.32,
-        "change24h": -0.4217748112494862
+        "price": 1312.42,
+        "change24h": -5.331550331453619
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ. Bitcoin-ի կտրուկ անկումը և հնարավոր քվանտային սպառնալիքների հետ կապված մտահոգությունները ուղեկցվում են կարգավորող նոր նախաձեռնություններով և ոլորտի ենթակառուցվածքային փոփոխություններով:",
+    "overview": "Արժութային շուկաներում նկատվում է անկում, որը հիմնականում պայմանավորված է Bitcoin-ի գնի անկմամբ և ETF-ներից դուրս բերվող միջոցների աճով։ Միևնույն ժամանակ, նոր տեխնոլոգիաները, ինչպիսին է AI-ն, և նորարարությունները, ինչպիսին է ակնթարթային ակտիվների թոքենիզացիան, շարունակում են զարգանալ։",
     "items": [
       {
-        "headline": "SEC-ի որոշումը WisdomTree-ի համար",
-        "summary": "SEC-ի աշխատակիցների նամակը թույլ է տալիս WisdomTree-ին թողարկել ֆոնդի բաժնետոմսեր ուղղակիորեն բլոկչեյն ցանցերում՝ հնարավորություն բացելով 16 տրիլիոն դոլարանոց ETF շուկայի համար:",
-        "link": "https://news.bitcoin.com/regulation-and-legal/sec-staff-opens-door-16t-etf-market-moving-onchain-wisdomtree-letter/",
-        "source": "Bitcoin News",
-        "enTitle": "SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter",
-        "image": "https://static.news.bitcoin.com/SEC%20Proposes%20Sweeping%20Crypto%20Custody%20Rules%20for%20Broker-Dealers.webp"
+        "headline": "Բիթքոյնի գինը նվազել է ETF-ների դուրսբերումների պատճառով",
+        "summary": "Բիթքոյնը նվազել է 43,000 դոլարից ցածր՝ ներդրողների կողմից ETF-ներից 780 միլիոն դոլար դուրս բերելուց հետո, քանի որ նրանք պատրաստվում են հնարավոր տոկոսադրույքների բարձրացմանը։",
+        "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg"
       },
       {
-        "headline": "Bitcoin-ի կտրուկ անկում և լիկվիդացիաներ",
-        "summary": "Bitcoin-ի գինը նվազել է մինչև 44,000 դոլարից ցածր մակարդակ՝ առաջացնելով հարյուր միլիոնավոր դոլարների լիկվիդացիաներ և մեծացնելով շուկայական անհանգստությունը:",
-        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-hold-45k-bulls-suffer-349-million-liquidation-blow/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow",
-        "image": "https://static.news.bitcoin.com/bitcoin-price-dec15-2026.webp"
+        "headline": "Բիթքոյնի գինը շարունակում է անկումը, շուկան ծայրահեղ վախի մեջ է",
+        "summary": "Բիթքոյնը մոտենում է իր դեկտեմբերյան նվազագույններին ETF-ների դուրսբերումների և տոկոսադրույքների բարձրացման սպասումների ֆոնին, ինչը կարող է հանգեցնել 40,000 դոլարի նշագծի խախտմանը։",
+        "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+        "source": "Decrypt",
+        "enTitle": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png"
       },
       {
-        "headline": "Zcash-ի քվանտային անվտանգության թարմացումը",
-        "summary": "Zcash-ը նախատեսում է ներդնել քվանտային սպառնալիքներին դիմակայող վճարման հնարավորություններ իր հաջորդ ցանցային թարմացման ընթացքում:",
-        "link": "https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/",
-        "source": "CryptoSlate",
-        "enTitle": "Zcash schedules opt-in quantum-resistant payments for its next upgrade",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-bonsai-address-migration.webp"
+        "headline": "Coinbase-ը թոքենիզացնում է Blackrock ETF-ները Base հարթակում",
+        "summary": "Coinbase-ը Base հարթակում թոքենիզացրել է 11 Blackrock ETF-ների հետ կապված ակտիվներ, որոնց առևտրային ծավալը գերազանցել է 11 միլիարդ դոլարը։",
+        "link": "https://news.bitcoin.com/finance/coinbase-brings-11-blackrock-etfs-onchain-tokenized-stock-trading-tops-11b/",
+        "source": "Bitcoin News",
+        "enTitle": "Coinbase Brings 11 Blackrock ETFs Onchain as Tokenized Stock Trading Tops $11B",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/coinbase-768x432.jpg"
       },
       {
-        "headline": "Gemini-ն դիտարկում է Bitcoin-ի վաճառքի հնարավորությունը",
-        "summary": "Gemini բորսան հայտարարել է, որ հնարավոր է ստիպված լինի վաճառել Bitcoin՝ ներդրողներին մարելու համար, քանի որ ընկերության բաժնետոմսերի արժեքը կտրուկ անկում է ապրել:",
-        "link": "https://news.bitcoin.com/exchanges/gemini-may-sell-bitcoin-shares-plunge/",
+        "headline": "Բիթքոյնի ETF-ները կորցրել են 782 միլիոն դոլար չորս օրում",
+        "summary": "Բիթքոյնի ETF-ները չորս օրվա ընթացքում կորցրել են 782 միլիոն դոլար, ինչը ջնջել է նախորդ շաբաթվա զուտ ներհոսքերի մեծ մասը, մինչդեռ Ethereum ETF-ները վերադարձել են դրական տարածք։",
+        "link": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-782m-in-4-days-as-bitcoin-price-slips-below-44k/",
         "source": "Bitcoin News",
-        "enTitle": "Gemini May Sell Bitcoin as Shares Plunge Below $1",
-        "image": "https://static.news.bitcoin.com/Gemini%20May%20Sell%20Bitcoin%20as%20Shares%20Plunge%2098%25%20From%20Peak.webp"
+        "enTitle": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K",
+        "image": "https://static.news.bitcoin.com/Bitcoin%20ETFs%20Lose%20%24782M%20in%204%20Days%20as%20Bitcoin%20Price%20Slips%20Below%20%2444K.webp"
+      },
+      {
+        "headline": "AI-ի կողմից ստեղծված հետազոտությունը պնդում է կրիպտոգրաֆիայի վրա նոր առաջընթաց",
+        "summary": "AI-ի կողմից ստեղծված հետազոտությունը պնդում է տեսական առաջընթաց Բիթքոյնի կողմից օգտագործվող էլիպտիկ կորի կրիպտոգրաֆիան կոտրելու գործում, սակայն մեթոդը մնում է ոչ պրակտիկ։",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+        "source": "The Block",
+        "enTitle": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2240312575-scaled.jpg"
+      },
+      {
+        "headline": "Մեծ քանակությամբ Բիթքոյն դուրս է բերվել բորսաներից",
+        "summary": "Բիթքոյնի բորսաներից դուրսբերումները հասել են տարեկան առավելագույնին՝ 46,601 BTC, ինչը վկայում է շուկայում վաճառքի ճնշման նվազման մասին։",
+        "link": "https://news.bitcoin.com/market-updates/2-1b-in-bitcoin-leaves-exchanges-in-biggest-weekly-exodus-in-a-year/",
+        "source": "Bitcoin News",
+        "enTitle": "$2.1B in Bitcoin Leaves Exchanges in Biggest Weekly Exodus in a Year",
+        "image": "https://static.news.bitcoin.com/%242.1B%20in%20Bitcoin%20Leaves%20Exchanges%20in%20Biggest%20Weekly%20Exodus%20in%20a%20Year.webp"
       }
     ]
   }
