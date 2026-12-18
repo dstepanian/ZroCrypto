@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-18",
-    "ts": 1792347734550,
-    "fng": {
-      "value": 53,
-      "label": "Neutral",
-      "hy": "Չեզոք",
-      "dot": "🟡"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 81069,
-        "change24h": -0.46425727766952163
-      },
-      {
-        "label": "Ethereum",
-        "price": 2363.55,
-        "change24h": -2.1294111876011685
-      }
-    ],
-    "overview": "Կրիպտո շուկան այսօր խառը ազդանշաններ է ցույց տալիս, քանի որ Bitcoin ETF-ներից զգալի արտահոսքը վկայում է ներդրողների զգուշության մասին, մինչդեռ stablecoin-ների վճարումները ցույց են տալիս իրական աշխարհում օգտագործման ուժեղ աճ։ Ռուսաստանում կարգավորող զարգացումները և թոքենացված բաժնետոմսերի առևտրի մարտահրավերները ընդգծում են ոլորտի համար շարունակվող իրավական և համապատասխանության խոչընդոտները։",
-    "items": [
-      {
-        "headline": "Bitcoin ETF-ներից զգալի արտահոսք",
-        "summary": "Վերջին երկու շաբաթվա ընթացքում Bitcoin ETF-ներից մոտ 1 միլիարդ դոլար է արտահոսել՝ հոկտեմբեր ամիսը դարձնելով բացասական։",
-        "link": "https://decrypt.co/381246/bitcoin-etfs-shed-nearly-1-billion-two-weeks-uptober-red",
-        "source": "Decrypt",
-        "enTitle": "Bitcoin ETFs Shed Nearly $1 Billion in Two Weeks as Uptober Stays Red",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg@png"
-      },
-      {
-        "headline": "Ռուսաստանը արգելում է P2P կրիպտո գործարքները",
-        "summary": "Ռուսաստանի Կենտրոնական բանկը 2027 թվականի հուլիսից կարգելափակի ռուս քաղաքացիների միջև P2P կրիպտո գործարքները՝ թույլատրելով դրանք միայն կարգավորվող բրոքերների միջոցով։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/russia-sets-july-2027-deadline-to-halt-p2p-crypto-transactions/",
-        "source": "Bitcoin News",
-        "enTitle": "Russia Sets July 2027 Deadline to Halt P2P Crypto Transactions",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/bank-of-russia-logo-768x432.jpg"
-      },
-      {
-        "headline": "OKXICE-ի թոքենացված բաժնետոմսերի դեմ առարկություններ",
-        "summary": "Ինը խոշոր ընկերություններ, այդ թվում՝ Broadcom-ը և Verizon-ը, պաշտոնապես առարկել են OKXICE-ում իրենց բաժնետոմսերի թոքենացված տարբերակների առևտրի դեմ։",
-        "link": "https://news.bitcoin.com/finance/okxice-faces-9-formal-objections-to-tokenized-share-trading/",
-        "source": "Bitcoin News",
-        "enTitle": "OKXICE Faces 9 Formal Objections to Tokenized Share Trading",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/okxice-faces-9-formal-objections-to-tokenized-share-trading-768x432.png"
-      },
-      {
-        "headline": "Stablecoin վճարումների զգալի աճ",
-        "summary": "Չնայած stablecoin-ների առաջարկի դանդաղմանը, այս տարի վճարումները աճել են 45%-ով՝ հասնելով 482 միլիարդ դոլարի, քանի որ Visa-ն, Mastercard-ը և Stripe-ը ինտեգրում են կրիպտոն։",
-        "link": "https://www.coindesk.com/business/2026/10/18/stablecoin-supply-stalls-but-payments-jump-45-as-visa-mastercard-and-stripe-connect-crypto-to-cash",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Stablecoin supply stalls, but payments jump 45% as Visa, Mastercard and Stripe connect crypto to cash",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/eb1df4637820d42a650a8dcab7641953887ebff1-720x406.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Cysic կամրջի կասեցում հաքերային հարձակման պատճառով",
-        "summary": "Cysic-ը կասեցրել է իր կամուրջը այն բանից հետո, երբ հարձակվողը 10 միլիոն CYS թոքեն է ստեղծել և մոտ 727,000 դոլար տեղափոխել Ethereum։",
-        "link": "https://www.theblock.co/news/defi/2026-10-18-cysic-suspends-bridge-after-attacker-mints-tokens-and-moves-727000-to-ethereum-418863",
-        "source": "The Block",
-        "enTitle": "Cysic suspends bridge after attacker mints tokens and moves $727,000 to Ethereum",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2021/09/20210917_Hack_General.jpg"
-      },
-      {
-        "headline": "Կրիպտո ոլորտի քաղաքական ազդեցությունը ԱՄՆ-ում",
-        "summary": "ԱՄՆ-ում կրիպտո ոլորտը ձգտում է աջակցել այն թեկնածուներին, ովքեր համաձայն են իրենց դիրքորոշման հետ՝ անկախ կուսակցական պատկանելությունից։",
-        "link": "https://cryptoslate.com/crypto-doesnt-need-your-party-to-win-just-its-candidates/",
-        "source": "CryptoSlate",
-        "enTitle": "Crypto doesn’t need your party to win, just its candidates",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/bitcoin-election-influence.webp"
-      }
-    ]
-  },
-  {
     "date": "2026-10-19",
     "ts": 1792409780509,
     "fng": {
@@ -4168,6 +4095,63 @@
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
         "image": "https://cdn.sanity.io/images/s3y3vcno/production/1d87eabe2ada7e5c5fb5014805876879c803feba-3388x2472.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "ts": 1797624895473,
+    "fng": {
+      "value": 10,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 45608,
+        "change24h": -0.45109544987328953
+      },
+      {
+        "label": "Ethereum",
+        "price": 1496.22,
+        "change24h": 0.453157709887278
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բախվում է մակրոտնտեսական ճնշումների և կարգավորող խստացումների հետ, մինչդեռ բլոկչեյն նախագծերը ակտիվորեն քննարկում և ներդնում են հետքվանտային անվտանգության լուծումներ:",
+    "items": [
+      {
+        "headline": "Bitcoin-ը փորձում է վերականգնվել",
+        "summary": "Bitcoin-ի գինը կայունացել է 45,000 դոլարի շուրջ, մինչդեռ Ճապոնիայի կենտրոնական բանկը տոկոսադրույքները բարձրացրել է մինչև 31-ամյա առավելագույնը:",
+        "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg"
+      },
+      {
+        "headline": "Bitcoin-ի նոր առաջարկ՝ քվանտային սպառնալիքների դեմ",
+        "summary": " Bitcoin մշակողները ներկայացրել են Waystone թարմացված առաջարկը, որը նպատակ ունի պաշտպանել ցանցը ապագա քվանտային հարձակումներից:",
+        "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg"
+      },
+      {
+        "headline": "ԵՄ-ն պատժամիջոցներ է սահմանել",
+        "summary": "Եվրամիությունը կիրառել է կրիպտոարժույթային արգելքներ Ղրղզստանի նկատմամբ և սահմանափակումներ մտցրել KuCoin-ի ու այլ հարթակների համար:",
+        "link": "https://news.bitcoin.com/regulation-and-legal/eu-hits-kyrgyzstan-with-first-country-wide-crypto-ban/",
+        "source": "Bitcoin News",
+        "enTitle": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban",
+        "image": "https://static.news.bitcoin.com/European%20Council%20Building.webp"
+      },
+      {
+        "headline": "ՖԲԻ-ի զգուշացումը հաքերների մասին",
+        "summary": "Ֆեդերալ հետաքննությունների բյուրոն զգուշացրել է կրիպտոընկերությունների վրա հարձակվող կեղծ կազմակերպությունների և հյուսիսկորեացի հաքերների գործունեության մասին:",
+        "link": "https://news.bitcoin.com/security/fbi-warns-fake-crypto-company-north-korean-hackers-steal-funds/",
+        "source": "Bitcoin News",
+        "enTitle": "FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/fbi.jpg"
       }
     ]
   }
