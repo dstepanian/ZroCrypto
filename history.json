@@ -4116,9 +4116,9 @@
   },
   {
     "date": "2026-12-18",
-    "ts": 1797538195101,
+    "ts": 1797594415937,
     "fng": {
-      "value": 8,
+      "value": 10,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4126,48 +4126,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 45792,
-        "change24h": 4.691737381952357
+        "price": 44439,
+        "change24h": -2.7215619616321964
       },
       {
         "label": "Ethereum",
-        "price": 1487.85,
-        "change24h": 10.238636192676461
+        "price": 1439.74,
+        "change24h": 0.6966199352517476
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան այսօր ցուցաբերում է վերականգնման նշաններ՝ Bitcoin-ի գնի վերադարձով մինչև 45,000 դոլար, մինչդեռ ոլորտում լայնածավալ քննարկումներ են ծավալվել անվտանգության, կանոնակարգերի և քվանտային սպառնալիքների դեմ նախապատրաստվելու շուրջ:",
+    "overview": "Կրիպտոարժույթների շուկայում այսօր ուշադրության կենտրոնում են բլոկչեյնների պաշտպանությունը հնարավոր քվանտային սպառնալիքներից, խոշոր ընկերությունների կարգավորչային խնդիրները և բորսաների նոր ռազմավարությունները:",
     "items": [
       {
-        "headline": "Bitcoin-ը վերականգնվել է մինչև 45,000 դոլար",
-        "summary": "Bitcoin-ի գինը բարձրացել է՝ չնայած ԱՄՆ-ի spot Bitcoin ETF-ներից արձանագրված զգալի արտահոսքերին և շուկայում առկա լարվածությանը:",
-        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-rebounds-above-46k-analysts-warns-another-sell-off/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitcoin Price Rebounds Above $46K, but Analysts Warn of Another Potential Sell-Off",
-        "image": "https://static.news.bitcoin.com/bitcoin-price-dec17-2026.webp"
-      },
-      {
-        "headline": "SEC-ը նոր դիրքորոշում է հայտնել DeFi-ի վերաբերյալ",
-        "summary": "ԱՄՆ SEC-ի կորպորատիվ ֆինանսների բաժինը հայտարարել է, որ ոչ արժեթղթային կրիպտոարժույթների տրամադրումը դեպի պերմիսիոն լողացող հիմնադրամներ արժեթղթային գործարք չէ:",
-        "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+        "headline": "Bitcoin-ի թարմացված քվանտային պաշտպանություն",
+        "summary": "Bitcoin-ի մշակողները ներկայացրել են «Waystone» անունով նորացված առաջարկը, որը նպատակ ունի պաշտպանել ցանցը ապագա քվանտային հարձակումներից:",
+        "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
         "source": "Decrypt",
-        "enTitle": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png@png"
+        "enTitle": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-B2-decrypt-style-gID_7.png@png"
       },
       {
-        "headline": "Kraken-ի մայր ընկերությունը թողարկում է xPO հարթակը",
-        "summary": "Payward-ը ներկայացրել է նոր հարթակ՝ մասնավոր ընկերությունների բաժնետոմսերը թոքենավորելու և գլոբալ ներդրողների համար հասանելի դարձնելու նպատակով:",
-        "link": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+        "headline": "Block ընկերության միլիարդանոց տուգանքը",
+        "summary": "Jack Dorsey-ի Block ընկերությունը համաձայնել է վճարել 964 միլիոն դոլար՝ Cash App-ում փողերի լվացման դեմ պայքարի կանոնների խախտման մեղադրանքները կարգավորելու համար:",
+        "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
         "source": "The Block",
-        "enTitle": "Kraken parent Payward launches xPO to tokenize shares in private companies",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1569755914-scaled.jpg"
+        "enTitle": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321753374-scaled.jpg"
       },
       {
-        "headline": "Կրիպտոարժույթների նախապատրաստումը քվանտային սպառնալիքներին",
-        "summary": "Բլոկչեյն նախագծերը, ներառյալ Binance-ը, Base-ը և Avalanche-ը, ակտիվորեն քայլեր են ձեռնարկում ապագա քվանտային հարձակումներից պաշտպանվելու համար:",
-        "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-        "source": "The Block",
-        "enTitle": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg"
+        "headline": "Coinbase-ը մուտք է գործում NFT շուկա",
+        "summary": "Coinbase-ը թողարկել է Pokémon քարտերի հավաքագրման գործառույթ՝ մուտք գործելով օնլայն թրեյդինգային քարտերի բազմամիլիարդանոց շուկա:",
+        "link": "https://news.bitcoin.com/defi/coinbase-enters-2-3b-onchain-trading-card-market-pokemon-packs/",
+        "source": "Bitcoin News",
+        "enTitle": "Coinbase Enters $2.3B Onchain Trading Card Market With Pokémon Packs",
+        "image": "https://static.news.bitcoin.com/Coinbase%20Enters%20%242.3B%20Trading%20Card%20Market%20With%20Poke%CC%81mon%20Packs.webp"
+      },
+      {
+        "headline": "Ճապոնիայի տոկոսադրույքների բարձրացումը",
+        "summary": "Ճապոնիայի Կենտրոնական բանկի կողմից տոկոսադրույքների բարձրացման ֆոնին Bitcoin-ի գինը համեմատաբար կայուն է մնացել:",
+        "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/1d87eabe2ada7e5c5fb5014805876879c803feba-3388x2472.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
