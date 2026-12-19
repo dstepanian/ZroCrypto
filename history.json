@@ -4100,7 +4100,7 @@
   },
   {
     "date": "2026-12-19",
-    "ts": 1797678873708,
+    "ts": 1797708353384,
     "fng": {
       "value": 12,
       "label": "Extreme Fear",
@@ -4110,56 +4110,56 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 47162,
-        "change24h": 5.739399813898265
+        "price": 47008,
+        "change24h": 2.829611593599332
       },
       {
         "label": "Ethereum",
-        "price": 1567.23,
-        "change24h": 8.749620781783689
+        "price": 1548.94,
+        "change24h": 3.468734159069923
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկայում վերջին ժամանակահատվածում նկատվում է ակտիվություն․ Bitcoin-ը վերականգնում է դիրքերը, մինչդեռ կարգավորող մարմինները և բորսաները հարմարվում են նոր մարտահրավերներին, ներառյալ կիբերանվտանգության և քվանտային սպառնալիքների դեմ պայքարը։",
+    "overview": "Կրիպտոարժույթների շուկայում վերջին օրերին նկատվում է ակտիվության աճ. Bitcoin-ը վերադարձել է $47,000-ի մակարդակ՝ լուծարելով միլիոնավոր դոլարների շորթ դիրքեր, մինչդեռ կարգավորող մարմինները և բլոկչեյն նախագծերը քայլեր են ձեռնարկում տոկենիզացիայի և քվանտային անվտանգության ուղղությամբ:",
     "items": [
       {
-        "headline": "Bitcoin-ը վերականգնում է դիրքերը",
-        "summary": "Bitcoin-ի գինը կրկին անցավ 47,000 դոլարի շեմը, քանի որ շուկայում փակվեցին մեծ թվով կարճ դիրքեր և ավարտվեց վախի երկարատև շրջանը։",
+        "headline": "Bitcoin-ը վերադարձել է $47,000-ը",
+        "summary": "Bitcoin-ի գինը հասել է $47,279-ի, ինչի հետևանքով շուկայում լուծարվել է շուրջ 400 միլիոն դոլարի կարճ դիրք, և ավարտվել է վախի երկշաբաթյա շրջանը:",
         "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
         "source": "Bitcoin News",
         "enTitle": "Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends",
         "image": "https://static.news.bitcoin.com/BTC%20latest%20price%20Dec%2019.webp"
       },
       {
-        "headline": "Binance-ը սահմանափակումներ է մտցնում",
-        "summary": "Binance բորսան սահմանափակել է փոխանցումները ԵՄ նոր պատժամիջոցների շրջանակում ներառված 16 մատակարարների հետ։",
-        "link": "https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/",
-        "source": "Bitcoin News",
-        "enTitle": "Binance Restricts Transfers With 16 Providers Under New EU Sanctions",
-        "image": "https://static.news.bitcoin.com/Binance.webp"
-      },
-      {
-        "headline": "SEC-ի դիրքորոշումը ակտիվների թոքենիզացիայի վերաբերյալ",
-        "summary": "SEC-ի աշխատակիցները թույլտվություն են տվել Bullish-ին և Equiniti-ին իրականացնել ավանդական բաժնետոմսերի թոքենիզացիա։",
+        "headline": "SEC-ը հեշտացնում է ակտիվների տոկենիզացիան",
+        "summary": "SEC-ի անձնակազմը կարգավորող թույլտվություն է տվել Bullish-ին և Equiniti-ին ավանդական բաժնետոմսերը թոկենների վերածելու համար:",
         "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
         "source": "The Block",
         "enTitle": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
         "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg"
       },
       {
-        "headline": "Կրիպտոգողությունների ծավալները աճել են",
-        "summary": "Chainalysis-ի տվյալներով՝ 2026 թվականին կրիպտոարժույթների գողության ծավալները գերազանցել են 10 միլիարդ դոլարը, ընդ որում՝ հիմնական մասը կապված է Հյուսիսային Կորեայի հետ։",
+        "headline": "Gala Games-ը ենթարկվել է հարձակման",
+        "summary": "Հաքերը Gala Games-ի կամրջի խոցելիության միջոցով թողարկել է 3.5 միլիարդ GALA թոկեն և միջոցները փոխանցել Tornado Cash:",
+        "link": "https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/",
+        "source": "Bitcoin News",
+        "enTitle": "Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash",
+        "image": "https://static.news.bitcoin.com/PeckShieldAlert.webp"
+      },
+      {
+        "headline": "2026 թվականին կրիպտոգողությունները հասել են ռեկորդային 10 միլիարդ դոլարի",
+        "summary": "Chainalysis-ի տվյալներով՝ այս տարի գողացված միջոցների ծավալը կրկնապատկվել է, ընդ որում՝ հարձակումների մեծ մասի հետևում կանգնած է Հյուսիսային Կորեան:",
         "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
         "source": "Decrypt",
         "enTitle": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
         "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/north-korea-lazarus-group-dprk-hacker-decrypt-style-02-gID_7.jpg@png"
       },
       {
-        "headline": "Ethereum-ը և Bitcoin-ը պատրաստվում են քվանտային սպառնալիքներին",
-        "summary": "Ethereum-ի և Bitcoin-ի մշակողները վերանայում են իրենց ծրագրերը՝ ցանցերը հետագա քվանտային հարձակումներից պաշտպանելու համար։",
-        "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+        "headline": "Binance-ը թողարկում է USDC-ով հաշվարկվող ֆյուչերսներ",
+        "summary": "Binance-ը ընդլայնում է Circle-ի հետ համագործակցությունը՝ առաջարկելով ոսկու, արծաթի և ավանդական բաժնետոմսերի պերպետուալ ֆյուչերսներ:",
+        "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
         "source": "The Block",
-        "enTitle": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1037473808-scaled.jpg"
+        "enTitle": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302659444-scaled.jpg"
       }
     ]
   }
