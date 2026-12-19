@@ -4100,9 +4100,9 @@
   },
   {
     "date": "2026-12-19",
-    "ts": 1797624895473,
+    "ts": 1797678873708,
     "fng": {
-      "value": 10,
+      "value": 12,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4110,48 +4110,56 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 45608,
-        "change24h": -0.45109544987328953
+        "price": 47162,
+        "change24h": 5.739399813898265
       },
       {
         "label": "Ethereum",
-        "price": 1496.22,
-        "change24h": 0.453157709887278
+        "price": 1567.23,
+        "change24h": 8.749620781783689
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան բախվում է մակրոտնտեսական ճնշումների և կարգավորող խստացումների հետ, մինչդեռ բլոկչեյն նախագծերը ակտիվորեն քննարկում և ներդնում են հետքվանտային անվտանգության լուծումներ:",
+    "overview": "Կրիպտոարժույթների շուկայում վերջին ժամանակահատվածում նկատվում է ակտիվություն․ Bitcoin-ը վերականգնում է դիրքերը, մինչդեռ կարգավորող մարմինները և բորսաները հարմարվում են նոր մարտահրավերներին, ներառյալ կիբերանվտանգության և քվանտային սպառնալիքների դեմ պայքարը։",
     "items": [
       {
-        "headline": "Bitcoin-ը փորձում է վերականգնվել",
-        "summary": "Bitcoin-ի գինը կայունացել է 45,000 դոլարի շուրջ, մինչդեռ Ճապոնիայի կենտրոնական բանկը տոկոսադրույքները բարձրացրել է մինչև 31-ամյա առավելագույնը:",
-        "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg"
-      },
-      {
-        "headline": "Bitcoin-ի նոր առաջարկ՝ քվանտային սպառնալիքների դեմ",
-        "summary": " Bitcoin մշակողները ներկայացրել են Waystone թարմացված առաջարկը, որը նպատակ ունի պաշտպանել ցանցը ապագա քվանտային հարձակումներից:",
-        "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg"
-      },
-      {
-        "headline": "ԵՄ-ն պատժամիջոցներ է սահմանել",
-        "summary": "Եվրամիությունը կիրառել է կրիպտոարժույթային արգելքներ Ղրղզստանի նկատմամբ և սահմանափակումներ մտցրել KuCoin-ի ու այլ հարթակների համար:",
-        "link": "https://news.bitcoin.com/regulation-and-legal/eu-hits-kyrgyzstan-with-first-country-wide-crypto-ban/",
+        "headline": "Bitcoin-ը վերականգնում է դիրքերը",
+        "summary": "Bitcoin-ի գինը կրկին անցավ 47,000 դոլարի շեմը, քանի որ շուկայում փակվեցին մեծ թվով կարճ դիրքեր և ավարտվեց վախի երկարատև շրջանը։",
+        "link": "https://news.bitcoin.com/crypto-news/bitcoin-price-47k-record-fear-streak-ends-shorts-liquidated/",
         "source": "Bitcoin News",
-        "enTitle": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban",
-        "image": "https://static.news.bitcoin.com/European%20Council%20Building.webp"
+        "enTitle": "Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends",
+        "image": "https://static.news.bitcoin.com/BTC%20latest%20price%20Dec%2019.webp"
       },
       {
-        "headline": "ՖԲԻ-ի զգուշացումը հաքերների մասին",
-        "summary": "Ֆեդերալ հետաքննությունների բյուրոն զգուշացրել է կրիպտոընկերությունների վրա հարձակվող կեղծ կազմակերպությունների և հյուսիսկորեացի հաքերների գործունեության մասին:",
-        "link": "https://news.bitcoin.com/security/fbi-warns-fake-crypto-company-north-korean-hackers-steal-funds/",
+        "headline": "Binance-ը սահմանափակումներ է մտցնում",
+        "summary": "Binance բորսան սահմանափակել է փոխանցումները ԵՄ նոր պատժամիջոցների շրջանակում ներառված 16 մատակարարների հետ։",
+        "link": "https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/",
         "source": "Bitcoin News",
-        "enTitle": "FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/fbi.jpg"
+        "enTitle": "Binance Restricts Transfers With 16 Providers Under New EU Sanctions",
+        "image": "https://static.news.bitcoin.com/Binance.webp"
+      },
+      {
+        "headline": "SEC-ի դիրքորոշումը ակտիվների թոքենիզացիայի վերաբերյալ",
+        "summary": "SEC-ի աշխատակիցները թույլտվություն են տվել Bullish-ին և Equiniti-ին իրականացնել ավանդական բաժնետոմսերի թոքենիզացիա։",
+        "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+        "source": "The Block",
+        "enTitle": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg"
+      },
+      {
+        "headline": "Կրիպտոգողությունների ծավալները աճել են",
+        "summary": "Chainalysis-ի տվյալներով՝ 2026 թվականին կրիպտոարժույթների գողության ծավալները գերազանցել են 10 միլիարդ դոլարը, ընդ որում՝ հիմնական մասը կապված է Հյուսիսային Կորեայի հետ։",
+        "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+        "source": "Decrypt",
+        "enTitle": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/north-korea-lazarus-group-dprk-hacker-decrypt-style-02-gID_7.jpg@png"
+      },
+      {
+        "headline": "Ethereum-ը և Bitcoin-ը պատրաստվում են քվանտային սպառնալիքներին",
+        "summary": "Ethereum-ի և Bitcoin-ի մշակողները վերանայում են իրենց ծրագրերը՝ ցանցերը հետագա քվանտային հարձակումներից պաշտպանելու համար։",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+        "source": "The Block",
+        "enTitle": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1037473808-scaled.jpg"
       }
     ]
   }
