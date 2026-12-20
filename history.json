@@ -4092,7 +4092,7 @@
   },
   {
     "date": "2026-12-20",
-    "ts": 1797765866066,
+    "ts": 1797795720129,
     "fng": {
       "value": 13,
       "label": "Extreme Fear",
@@ -4102,56 +4102,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 46384,
-        "change24h": -1.6551925574941266
+        "price": 46815,
+        "change24h": -0.4501398944409679
       },
       {
         "label": "Ethereum",
-        "price": 1546.56,
-        "change24h": -1.3090937553321988
+        "price": 1551.31,
+        "change24h": 0.22373871327342815
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան բնութագրվում է կարգավորող նոր մարտահրավերներով, անվտանգության ապահովման և կվանտային սպառնալիքների դեմ նախապատրաստվելու միտումներով:",
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ, մինչդեռ զարգացումները կենտրոնացած են Bitcoin-ի քվանտային անվտանգության բարելավման, կարգավորող խստացումների և հարթակների անվտանգության մարտահրավերների վրա:",
     "items": [
       {
-        "headline": "Dubai-ը լիցենզավորել է Bitget-ին",
-        "summary": "Dubai-ը շնորհել է Bitget-ի տեղական ստորաբաժանմանը կրիպտոբիրժայի լիցենզիա՝ մանրածախ և ինստիտուցիոնալ ներդրողների համար մարժինային առևտուր իրականացնելու նպատակով:",
-        "link": "https://news.bitcoin.com/regulation-and-legal/dubai-licenses-bitget-for-crypto-exchange-and-retail-margin-trading/",
-        "source": "Bitcoin News",
-        "enTitle": "Dubai Licenses Bitget for Crypto Exchange and Retail Margin Trading",
-        "image": "https://static.news.bitcoin.com/vara%20bitget.webp"
+        "headline": "Bitcoin-ի քվանտային արդիականացման շուրջ վեճեր",
+        "summary": "Bitcoin-ի մշակողները բաժանվել են երկու մրցակցող առաջարկների միջև՝ նոր դրամապանակները քվանտային համակարգիչներից պաշտպանելու համար:",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+        "source": "The Block",
+        "enTitle": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2248908067-scaled.jpg"
       },
       {
-        "headline": "Եվրամիությունը արգելել է ռուսական ֆիրմաներին",
-        "summary": "Եվրոպական Միությունը նոր փաթեթի շրջանակներում արգելել է գործարքները յոթ ռուսական կրիպտոընկերությունների հետ:",
-        "link": "https://news.bitcoin.com/regulation-and-legal/eu-bans-transactions-with-7-russian-crypto-firms-in-new-sweep/",
+        "headline": "Կրիպտոարժույթների շուկայի անկումը 2026 թվականին",
+        "summary": "Bitcoin-ի գնի նվազման և շուկայական ճնշումների ֆոնին լավագույն կրիպտո բաժնետոմսերը կորցրել են իրենց արժեքի 45%-ը:",
+        "link": "https://news.bitcoin.com/finance/top-20-crypto-stocks-plunge-45-as-bitcoin-halves-in-2026/",
         "source": "Bitcoin News",
-        "enTitle": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep",
-        "image": "https://static.news.bitcoin.com/european%20union.webp"
+        "enTitle": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
+        "image": "https://static.news.bitcoin.com/Candlestick%20chart%202.webp"
       },
       {
-        "headline": "DeFi արձանագրությունները ենթարկվել են հարձակման",
-        "summary": "Panoptic և EVAA աուդիտ անցած DeFi արձանագրությունները կորցրել են ավելի քան 1.5 միլիոն դոլար առանձին միջադեպերի հետևանքով:",
+        "headline": "Սենատը հաստատել է SEC-ի և CFTC-ի նոր անդամներին",
+        "summary": "ԱՄՆ Սենատը ձայների մեծամասնությամբ հաստատել է նախագահի թեկնածուներին կարգավորող մարմիններում՝ նախապատրաստվելով վերահսկողության նոր փուլին:",
+        "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+        "source": "The Block",
+        "enTitle": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211986639-scaled.jpg"
+      },
+      {
+        "headline": "DeFi արձանագրությունների հաքերային հարձակումներ",
+        "summary": "Panoptic և EVAA աուդիտ անցած վարկային հարթակները առանձին հարձակումների հետևանքով կորցրել են ավելի քան 1.5 միլիոն դոլար:",
         "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
         "source": "The Block",
         "enTitle": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
         "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg"
-      },
-      {
-        "headline": "Gala Games-ը ենթարկվել է հաքերային հարձակման",
-        "summary": "Gala Games-ի հաքերային հարձակման արդյունքում գողացվել է 4.5 միլիոն դոլար՝ կապված վերջին ժամանակների այլ նմանատիպ միջադեպերի հետ:",
-        "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-        "source": "The Block",
-        "enTitle": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg"
-      },
-      {
-        "headline": "Bitcoin-ը բարձրացել է մինչև 47,000 դոլար",
-        "summary": "Bitcoin-ի 6 տոկոսանոց աճը և կարճ դիրքերի փակումը հանգեցրել են շուկայում մեծածավալ լիկվիդացիաների:",
-        "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/3a10f0f1f99cb5edbe4443d5281553bd75080b6b-6048x4024.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
