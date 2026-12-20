@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-19",
-    "ts": 1792409780509,
-    "fng": {
-      "value": 59,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 82119,
-        "change24h": 0.20054746554656228
-      },
-      {
-        "label": "Ethereum",
-        "price": 2411.87,
-        "change24h": -0.11102177117308805
-      }
-    ],
-    "overview": "Այսօրվա կրիպտո շուկան բնութագրվում է խառը տրամադրություններով։ Մինչ JPMorgan-ը և Deutsche Bank-ը ընդլայնում են իրենց կրիպտո ծառայությունները, Եվրոպայում կարգավորիչները քննարկում են նոր հարկեր և թվային արժույթներ։",
-    "items": [
-      {
-        "headline": "JPMorgan-ը JPM Coin-ը տեղափոխում է Ethereum",
-        "summary": "JPMorgan-ը JPM Coin ավանդային թոքենը տեղափոխում է Ethereum՝ այն ավելի լայն ինստիտուցիոնալ հաճախորդներին առաջարկելու համար։",
-        "link": "https://www.coindesk.com/markets/2026/10/19/jpmorgan-s-jpm-coin-representing-dollar-deposits-is-coming-to-ethereum-bloomberg",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "JPMorgan's JPM Coin, representing dollar deposits, is coming to Ethereum: Bloomberg",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/3f6583d261d45cb78f830c786e9a0cf1931cdc32-4000x2250.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Bitcoin և Ether ETF-ներից արտահոսքեր",
-        "summary": "ԱՄՆ-ում գրանցված Bitcoin և Ether ETF-ներից հոկտեմբերին արտահոսել է մոտ $549 միլիոն, իսկ Ether-ի արտահոսքերը մոտենում են $1 միլիարդի։",
-        "link": "https://cointelegraph.com/markets/bitcoin-ether-etfs-549-million-weekly-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin, Ether ETFs shed $549M as October ETH outflows near $1B",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M59F6KYERPENFDEPMTNEM29K/big-wave-bitcoin-ethereum-market-fall-1.jpg"
-      },
-      {
-        "headline": "Ֆրանսիան առաջ է տանում stablecoin հարկը",
-        "summary": "Ֆրանսիայի Ազգային ժողովն ընդունել է կրիպտո հարկի փոփոխություն, որն ուղղված է որոշակի stablecoin փոխանակումներին։",
-        "link": "https://cointelegraph.com/news/france-stablecoin-tax-eyes-self-custodial-wallets-exit-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "France advances stablecoin tax, eyes self-custodial wallets and exit tax proposals",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M59SSVV6QT83TT37RVGQG9M0/hi-what-can-other-algorithmic-stablecoins-learn-for-tougher-limits-france.jpg"
-      },
-      {
-        "headline": "Mt. Gox-ի վճարման ժամկետը հետաձգվել է",
-        "summary": "Mt. Gox-ի պարտատերերը ևս մեկ տարի կսպասեն, քանի որ վճարման վերջնաժամկետը տեղափոխվել է 2027 թվական։",
-        "link": "https://cryptoslate.com/mt-gox-creditors-face-another-year-of-waiting-as-repayment-deadline-slips-to-2027/",
-        "source": "CryptoSlate",
-        "enTitle": "Mt. Gox creditors face another year of waiting as repayment deadline slips to 2027",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/mt-gox-bitcoin-hourglass.webp"
-      },
-      {
-        "headline": "Deutsche Bank-ը ընդլայնում է կրիպտո պահպանումը",
-        "summary": "Deutsche Bank-ը նպատակ ունի 2027 թվականին ընդլայնել կրիպտո ակտիվների պահպանման ծառայությունները Ասիայում՝ Գերմանիայում մեկնարկից հետո։",
-        "link": "https://www.coindesk.com/business/2026/10/18/deutsche-bank-targets-asia-crypto-custody-expansion-in-2027-as-german-launch-nears",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Deutsche Bank targets Asia crypto custody expansion in 2027 as German launch nears",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/20b41cccd25baec46feebbec67358ee865ee71db-1920x1440.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Լագարդը խթանում է թվային եվրոն",
-        "summary": "Եվրոպական Կենտրոնական բանկի նախագահ Լագարդը կրկին շեշտել է թվային եվրոն որպես մանրածախ վճարումների արդյունավետ թվային համարժեք առաջ մղելու կարևորությունը։",
-        "link": "https://news.bitcoin.com/crypto-news/lagarde-advances-digital-euro-to-defend-eu-financial-autonomy/",
-        "source": "Bitcoin News",
-        "enTitle": "Lagarde Advances Digital Euro to Defend EU Financial Autonomy",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/christine-lagarde-768x432.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-20",
     "ts": 1792525506183,
     "fng": {
@@ -4160,6 +4087,71 @@
         "source": "The Block",
         "enTitle": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
         "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302659444-scaled.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "ts": 1797765866066,
+    "fng": {
+      "value": 13,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 46384,
+        "change24h": -1.6551925574941266
+      },
+      {
+        "label": "Ethereum",
+        "price": 1546.56,
+        "change24h": -1.3090937553321988
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բնութագրվում է կարգավորող նոր մարտահրավերներով, անվտանգության ապահովման և կվանտային սպառնալիքների դեմ նախապատրաստվելու միտումներով:",
+    "items": [
+      {
+        "headline": "Dubai-ը լիցենզավորել է Bitget-ին",
+        "summary": "Dubai-ը շնորհել է Bitget-ի տեղական ստորաբաժանմանը կրիպտոբիրժայի լիցենզիա՝ մանրածախ և ինստիտուցիոնալ ներդրողների համար մարժինային առևտուր իրականացնելու նպատակով:",
+        "link": "https://news.bitcoin.com/regulation-and-legal/dubai-licenses-bitget-for-crypto-exchange-and-retail-margin-trading/",
+        "source": "Bitcoin News",
+        "enTitle": "Dubai Licenses Bitget for Crypto Exchange and Retail Margin Trading",
+        "image": "https://static.news.bitcoin.com/vara%20bitget.webp"
+      },
+      {
+        "headline": "Եվրամիությունը արգելել է ռուսական ֆիրմաներին",
+        "summary": "Եվրոպական Միությունը նոր փաթեթի շրջանակներում արգելել է գործարքները յոթ ռուսական կրիպտոընկերությունների հետ:",
+        "link": "https://news.bitcoin.com/regulation-and-legal/eu-bans-transactions-with-7-russian-crypto-firms-in-new-sweep/",
+        "source": "Bitcoin News",
+        "enTitle": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep",
+        "image": "https://static.news.bitcoin.com/european%20union.webp"
+      },
+      {
+        "headline": "DeFi արձանագրությունները ենթարկվել են հարձակման",
+        "summary": "Panoptic և EVAA աուդիտ անցած DeFi արձանագրությունները կորցրել են ավելի քան 1.5 միլիոն դոլար առանձին միջադեպերի հետևանքով:",
+        "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+        "source": "The Block",
+        "enTitle": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg"
+      },
+      {
+        "headline": "Gala Games-ը ենթարկվել է հաքերային հարձակման",
+        "summary": "Gala Games-ի հաքերային հարձակման արդյունքում գողացվել է 4.5 միլիոն դոլար՝ կապված վերջին ժամանակների այլ նմանատիպ միջադեպերի հետ:",
+        "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+        "source": "The Block",
+        "enTitle": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg"
+      },
+      {
+        "headline": "Bitcoin-ը բարձրացել է մինչև 47,000 դոլար",
+        "summary": "Bitcoin-ի 6 տոկոսանոց աճը և կարճ դիրքերի փակումը հանգեցրել են շուկայում մեծածավալ լիկվիդացիաների:",
+        "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/3a10f0f1f99cb5edbe4443d5281553bd75080b6b-6048x4024.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
