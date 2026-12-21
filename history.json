@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-21",
-    "ts": 1792612037394,
-    "fng": {
-      "value": 63,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 84497,
-        "change24h": 2.3666557664184156
-      },
-      {
-        "label": "Ethereum",
-        "price": 2494.23,
-        "change24h": 2.352142877834113
-      }
-    ],
-    "overview": "Այսօրվա կրիպտո շուկան բնութագրվում է կարգավորող մարմինների և բանկային հատվածի միջև շարունակվող լարվածությամբ՝ stablecoin-ների կանոնակարգման շուրջ, մինչդեռ նկատվում են զգալի տեխնոլոգիական առաջընթացներ և էկոհամակարգի զարգացումներ։ Կարևոր իրադարձությունները ներառում են Solana-ի խոշոր թարմացումը և Grayscale-ի կողմից ETF-ների մուտքի ընդլայնումը։",
-    "items": [
-      {
-        "headline": "Բանկերը մարտահրավեր են նետում OCC-ին stablecoin-ների կանոնակարգման համար",
-        "summary": "Ամերիկյան բանկային խմբերը դիմադրում են դաշնային կարգավորողներին stablecoin-ների կանոնակարգման շուրջ, որը կարող է վերաձևել, թե ինչպես են կրիպտո հարթակները պարգևատրում հաճախորդներին՝ զգուշացնելով 850 միլիարդ դոլարի վարկային հարվածի մասին։",
-        "link": "https://news.bitcoin.com/stablecoins/occ-faces-banking-backlash-over-850-billion-stablecoin-threat/",
-        "source": "Bitcoin News",
-        "enTitle": "OCC Faces Banking Backlash Over $850 Billion Stablecoin Threat",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/occ-faces-banking-backlash-over-850-billion-stablecoin-threat-768x432.png"
-      },
-      {
-        "headline": "Dogecoin Labs-ը գործարկվում է DOGE-ի օգտակարությունը բարձրացնելու համար",
-        "summary": "Dogecoin Labs-ը ստեղծվել է Dogecoin Foundation-ի հետ համագործակցությամբ՝ ընդլայնելու DOGE էկոհամակարգը և մեծացնելու դրա օգտակարությունը։",
-        "link": "https://news.bitcoin.com/crypto-news/dogecoin-labs-launches-boost-utility-original-meme-coin-network/",
-        "source": "Bitcoin News",
-        "enTitle": "Dogecoin Labs Launches to Boost Utility of Original Meme Coin Network",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/05/dogecoin-whale-bets-2-25m-with-10x-leverage-as-big-wallets-hoard-record-108b-doge_nwmk-768x432.png"
-      },
-      {
-        "headline": "Grayscale-ը բացում է ETF-ների ուղղակի մուտքը",
-        "summary": "Grayscale-ը նոր ուղի է բացում իրավասու կրիպտո ներդրողների համար՝ իրենց առկա թոքենները ուղղակիորեն փոխանակելու 10 ներդրումային ապրանքների բաժնետոմսերի հետ՝ շրջանցելով նախապես կանխիկ վաճառելու անհրաժեշտությունը։",
-        "link": "https://news.bitcoin.com/finance/grayscale-opens-in-kind-etf-access-six-figure-entry-minimums/",
-        "source": "Bitcoin News",
-        "enTitle": "Grayscale Opens In-Kind ETF Access With Six-Figure Entry Minimums",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/grayscale-1-768x432.jpg"
-      },
-      {
-        "headline": "Musk-ի Tesla-SpaceX միաձուլումը կստեղծի Bitcoin հսկա",
-        "summary": "Elon Musk-ի առաջարկած Tesla-ի և SpaceX-ի միաձուլումը կմիավորի մոտ 2.5 միլիարդ դոլար արժողությամբ 30,221 BTC մեկ հաշվեկշռի վրա՝ ստեղծելով Bitcoin-ի հզոր գանձարան։",
-        "link": "https://decrypt.co/381538/musk-spacex-tesla-merger-bitcoin-treasury-behemoth",
-        "source": "Decrypt",
-        "enTitle": "Musk’s SpaceX-Tesla Merger Would Create a Bitcoin Treasury Behemoth",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-4-gID_7.png@png"
-      },
-      {
-        "headline": "PHP-ի կրիտիկական խոցելիությունները սպառնում են ինտերնետին",
-        "summary": "PHP-ի երկու կրիտիկական խոցելիությունները, որոնք հնարավորություն են տալիս չարտոնված հարձակվողներին կոդ կատարել վեբ սերվերների վրա, ստիպել են կառավարություններին անջատել իրենց կայքերը, իսկ կրիպտո անվտանգության ղեկավարները զգուշացնում են շտապ թարմացումների անհրաժեշտության մասին։",
-        "link": "https://decrypt.co/381519/php-panic-critical-bugs-70-percent-internet-risk-everyone-freaking-out",
-        "source": "Decrypt",
-        "enTitle": "PHP Panic: Two Critical Bugs Put 70% of the Internet at Risk, and Everyone Is Freaking Out",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/panic-decrypt-style-02-gID_7.jpg@png"
-      },
-      {
-        "headline": "Solana-ի Alpenglow թարմացումը գործարկվել է",
-        "summary": "Solana-ն ակտիվացրել է իր երկար սպասված Alpenglow ցանցային թարմացումը, որը խոստանում է գործարքների վերջնականացման ժամանակը կրճատել մոտ 99%-ով՝ զգալիորեն բարելավելով ցանցի արագությունը։",
-        "link": "https://news.bitcoin.com/technology/solana-alpenglow-upgrade-live-promising-99-faster-finality/",
-        "source": "Bitcoin News",
-        "enTitle": "Solana’s Alpenglow Upgrade Goes Live, Promising 99% Faster Finality",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/solana-dex-trades-top-nyse-with-208m-weekly-transactions-768x432.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-22",
     "ts": 1792697918389,
     "fng": {
@@ -4136,6 +4063,63 @@
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
         "image": "https://cdn.sanity.io/images/s3y3vcno/production/90631b37a8483061be3cf89c15ca56d8cf5895c7-1024x683.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "ts": 1797893238625,
+    "fng": {
+      "value": 14,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 45086,
+        "change24h": -2.263641566249409
+      },
+      {
+        "label": "Ethereum",
+        "price": 1486.19,
+        "change24h": -2.6599478723747088
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ. Bitcoin-ը նվազում է մինչև 45,000 դոլար՝ մակրոտնտեսական լարվածության և ETF-ներից մեծածավալ արտահոսքերի ֆոնին, մինչդեռ խոշոր խաղացողները շարունակում են ռազմավարական քայլերը:",
+    "items": [
+      {
+        "headline": "Bitcoin-ը նվազում է մինչև 45,000 դոլար",
+        "summary": "Bitcoin-ի գինը շարունակում է նվազել մակրոտնտեսական լարվածության և ETF-ներից գրանցված զգալի արտահոսքերի պատճառով։",
+        "link": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/",
+        "source": "Bitcoin News",
+        "enTitle": "Bears Keep Tugging Bitcoin’s Price Below $45K as Glassnode Flags Year-End Risks",
+        "image": "https://static.news.bitcoin.com/Bears%20Keep%20Tugging%20Bitcoin%20Below%20%2445K%20as%20Glassnode%20Flags%20Year-End%20Risks.webp"
+      },
+      {
+        "headline": "Bitmine-ը հասել է Ethereum-ի 5%-ին",
+        "summary": "Bitmine ընկերությունը հաջողությամբ ավարտել է իր գնումների արշավը՝ կուտակելով Ethereum-ի ընդհանուր առաջարկի 5%-ը:",
+        "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+        "source": "Decrypt",
+        "enTitle": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-decrypt-style-03-1-gID_7.jpg@png"
+      },
+      {
+        "headline": "Կոնգրեսն արգելում է կանխատեսումների շուկաները",
+        "summary": "ԱՄՆ Կոնգրեսն ընդունել է պատերազմի և մահվան վրա խաղադրույքներն արգելող օրինագիծ, որն ուղարկվել է նախագահի սեղանին։",
+        "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "US Congress passes bill to ban prediction market bets on war, death",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png"
+      },
+      {
+        "headline": "Strategy-ն գնել է ևս 1,500 BTC",
+        "summary": "Strategy ընկերությունը շարունակել է ակտիվների համալրումը՝ գնելով ևս 1,500 Bitcoin և հասցնելով իր պահուստները 855,000-ի։",
+        "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+        "source": "The Block",
+        "enTitle": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-dRgxo-ujT2U-unsplash-scaled.jpg"
       }
     ]
   }
