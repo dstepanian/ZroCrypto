@@ -1,70 +1,5 @@
 [
   {
-    "date": "2026-10-20",
-    "ts": 1792525506183,
-    "fng": {
-      "value": 55,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 82496,
-        "change24h": 0.6051305396622888
-      },
-      {
-        "label": "Ethereum",
-        "price": 2434.14,
-        "change24h": 1.3555683240871048
-      }
-    ],
-    "overview": "Կրիպտոարժույթների շուկայում նկատվում է ինստիտուցիոնալ ընդունման և իրական աշխարհում կիրառելիության աճ։ Կարգավորող մարմինների կողմից նույնպես դրական զարգացումներ կան։",
-    "items": [
-      {
-        "headline": "Շվեյցարիան հաստատում է Bitcoin ֆոնդը",
-        "summary": "Շվեյցարիայի կարգավորող մարմինը հաստատել է առաջին մանրածախ ֆոնդը, որն ուղղակիորեն պահում է Bitcoin։",
-        "link": "https://decrypt.co/381446/swiss-regulator-first-retail-fund-holds-bitcoin-directly",
-        "source": "Decrypt",
-        "enTitle": "Swiss Regulator Approves First Retail Fund That Holds Bitcoin Directly",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-town-gID_7.png@png"
-      },
-      {
-        "headline": "Mastercard-ը գործարկում է AI վճարումներ",
-        "summary": "Mastercard-ը Coinbase-ի և Base-ի հետ համագործակցությամբ սկսում է AI գործակալների վճարումների ծառայության ներդրումը։",
-        "link": "https://news.bitcoin.com/crypto-news/mastercard-rolling-out-ai-agent-payments-coinbase-base/",
-        "source": "Bitcoin News",
-        "enTitle": "Mastercard Begins Rolling Out AI Agent Payments Service With Coinbase, Base",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/08/mastercard-closes-1-8b-bvnk-deal-in-stablecoin-payments-bet-768x432.jpg"
-      },
-      {
-        "headline": "Bitcoin ETF-ները գրանցել են ռեկորդային օր",
-        "summary": "ԱՄՆ-ի spot Bitcoin ETF-ները գրանցել են իրենց լավագույն օրը գրեթե մեկ ամսվա ընթացքում, ընդ որում BlackRock-ի IBIT-ը կատարել է բոլոր գնումները։",
-        "link": "https://decrypt.co/381444/bitcoin-etfs-best-day-nearly-month-blackrock-does-most-buying",
-        "source": "Decrypt",
-        "enTitle": "Bitcoin ETFs Post Their Best Day in Nearly a Month as BlackRock Does All the Buying",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-etf-decrypt-style-01-gID_7.jpg@png"
-      },
-      {
-        "headline": "JPMorgan-ը կանխատեսում է Bitcoin-ի եկամտաբերություն",
-        "summary": "JPMorgan-ը հրապարակել է Bitcoin-ի իր առաջին երկարաժամկետ եկամտաբերության կանխատեսումը՝ տարեկան 10%։",
-        "link": "https://www.theblock.co/news/markets/2026-10-20-jpmorgan-bitcoin-10-year-return-forecast-ltcma-421436",
-        "source": "The Block",
-        "enTitle": "JPMorgan issues first long-term bitcoin return forecast, projecting 10% annually",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/05/20240501_JpMorgan_News_3.jpg"
-      },
-      {
-        "headline": "Coinbase-ը ընդլայնում է stablecoin-ի հասանելիությունը",
-        "summary": "Coinbase-ը համագործակցում է Thunes-ի հետ՝ stablecoin փոխանցումները միլիարդավոր բանկային հաշիվների և բջջային դրամապանակների հետ կապելու համար։",
-        "link": "https://news.bitcoin.com/exchanges/coinbase-taps-thunes-link-stablecoins-billions-accounts/",
-        "source": "Bitcoin News",
-        "enTitle": "Coinbase Taps Thunes to Link Stablecoins to Billions of Accounts",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/coinbase-1-768x432.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-21",
     "ts": 1792612037394,
     "fng": {
@@ -4144,6 +4079,63 @@
         "source": "The Block",
         "enTitle": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
         "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "ts": 1797861052749,
+    "fng": {
+      "value": 14,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 45037,
+        "change24h": -4.542761272350761
+      },
+      {
+        "label": "Ethereum",
+        "price": 1481.72,
+        "change24h": -5.464334319204854
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է փոխակերպման փուլում, քանի որ խոշոր խաղացողները հրաժարվում են զուտ սպեկուլյատիվ թրենդներից՝ կենտրոնանալով իրական ֆինանսական գործիքների և կանոնակարգերի վրա:",
+    "items": [
+      {
+        "headline": "Strategy-ն եռապատկել է Bitcoin-ի գնումները",
+        "summary": "Strategy ընկերությունը գնել է 1,500 Bitcoin՝ ֆինանսավորելով այն MSTR բաժնետոմսերի վաճառքի միջոցով:",
+        "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg"
+      },
+      {
+        "headline": "Coinbase-ի գործադիր տնօրենը հայտարարել է սպեկուլյացիայի ավարտի մասին",
+        "summary": "Բրայան Արմսթրոգը նշել է, որ կրիպտոարդյունաբերությունը հեռանում է աղմկահարույց թոքեններից՝ անցնելով իրական ֆինանսական լուծումների:",
+        "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+        "source": "Decrypt",
+        "enTitle": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png@png"
+      },
+      {
+        "headline": "Հոնկոնգը խստացրել է կրիպտոբրոքերների վերահսկողությունը",
+        "summary": "Կարգավորողները հրահանգել են կրիպտոբրոքերներին դադարեցնել միջոցների դուրսբերումը, եթե չեն պահպանվում անվտանգության նոր կանոնները:",
+        "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg"
+      },
+      {
+        "headline": "Dogecoin կամրջի վրա հարձակում է տեղի ունեցել",
+        "summary": "Հարձակվողը թողարկել է կեղծ DOGE, ինչի հետևանքով կամուրջը կորցրել է մոտ 5 միլիոն դոլար:",
+        "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/90631b37a8483061be3cf89c15ca56d8cf5895c7-1024x683.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
