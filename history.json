@@ -4068,9 +4068,9 @@
   },
   {
     "date": "2026-12-22",
-    "ts": 1797893238625,
+    "ts": 1797945143373,
     "fng": {
-      "value": 14,
+      "value": 12,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4078,48 +4078,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 45086,
-        "change24h": -2.263641566249409
+        "price": 45215,
+        "change24h": 0.2694232136661441
       },
       {
         "label": "Ethereum",
-        "price": 1486.19,
-        "change24h": -2.6599478723747088
+        "price": 1464.18,
+        "change24h": -1.6438549969770837
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ. Bitcoin-ը նվազում է մինչև 45,000 դոլար՝ մակրոտնտեսական լարվածության և ETF-ներից մեծածավալ արտահոսքերի ֆոնին, մինչդեռ խոշոր խաղացողները շարունակում են ռազմավարական քայլերը:",
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է զգուշավոր տրամադրությունների ներքո, քանի որ Bitcoin-ը կայունացել է 45,000 դոլարի շուրջ, մինչդեռ կարգավորող և իրավական նորությունները գրավում են ուշադրության կենտրոնը:",
     "items": [
       {
-        "headline": "Bitcoin-ը նվազում է մինչև 45,000 դոլար",
-        "summary": "Bitcoin-ի գինը շարունակում է նվազել մակրոտնտեսական լարվածության և ETF-ներից գրանցված զգալի արտահոսքերի պատճառով։",
-        "link": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/",
-        "source": "Bitcoin News",
-        "enTitle": "Bears Keep Tugging Bitcoin’s Price Below $45K as Glassnode Flags Year-End Risks",
-        "image": "https://static.news.bitcoin.com/Bears%20Keep%20Tugging%20Bitcoin%20Below%20%2445K%20as%20Glassnode%20Flags%20Year-End%20Risks.webp"
-      },
-      {
-        "headline": "Bitmine-ը հասել է Ethereum-ի 5%-ին",
-        "summary": "Bitmine ընկերությունը հաջողությամբ ավարտել է իր գնումների արշավը՝ կուտակելով Ethereum-ի ընդհանուր առաջարկի 5%-ը:",
-        "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+        "headline": "Galaxy Digital-ը պարտավոր է BitGo-ին վճարել 100 միլիոն դոլար",
+        "summary": "Դատարանը պարտավորեցրել է Galaxy Digital-ին 100 միլիոն դոլար վճարել BitGo-ին չկայացած խոշոր միաձուլման պատճառով:",
+        "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
         "source": "Decrypt",
-        "enTitle": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-decrypt-style-03-1-gID_7.jpg@png"
+        "enTitle": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png@png"
       },
       {
-        "headline": "Կոնգրեսն արգելում է կանխատեսումների շուկաները",
-        "summary": "ԱՄՆ Կոնգրեսն ընդունել է պատերազմի և մահվան վրա խաղադրույքներն արգելող օրինագիծ, որն ուղարկվել է նախագահի սեղանին։",
-        "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "headline": "Ռուսաստանում ընդունվել է կրիպտոմայնինգի մասին օրենք",
+        "summary": "Ռուսաստանի խորհրդարանը հավանություն է տվել ապօրինի կրիպտոմայնինգի համար մինչև 5 տարվա ազատազրկման քրեական պատժին:",
+        "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
-        "enTitle": "US Congress passes bill to ban prediction market bets on war, death",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png"
+        "enTitle": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg"
       },
       {
-        "headline": "Strategy-ն գնել է ևս 1,500 BTC",
-        "summary": "Strategy ընկերությունը շարունակել է ակտիվների համալրումը՝ գնելով ևս 1,500 Bitcoin և հասցնելով իր պահուստները 855,000-ի։",
-        "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-        "source": "The Block",
-        "enTitle": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-dRgxo-ujT2U-unsplash-scaled.jpg"
+        "headline": "ԱՄՆ Արդարադատության նախարարությունը առգրավել է 48 դոմեն",
+        "summary": "Իշխանությունները չեզոքացրել են PO Wealth Sharing և Vantapeak կրիպտո-պոնզի սխեմաների հետ կապված 48 վեբ դոմեն:",
+        "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+        "source": "Decrypt",
+        "enTitle": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/department-of-justice-doj-decrypt-style-scaled-gID_7.jpg@png"
+      },
+      {
+        "headline": "Bitcoin-հոլդերները տեղափոխում են միլիոնավոր մետաղադրամներ",
+        "summary": "Bitcoin ներդրողները վերջին 30 օրվա ընթացքում զգալիորեն կրճատել են վտանգված դրամապանակներում պահվող միջոցների ծավալը:",
+        "link": "https://news.bitcoin.com/security/quantum-exposed-bitcoin-falls-1-56-million-btc-30-days/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Holders Pull 1.56M BTC From Quantum-Exposed Wallets in 30 Days",
+        "image": "https://static.news.bitcoin.com/Glassnode%20data%20exposed%20BTC.webp"
       }
     ]
   }
