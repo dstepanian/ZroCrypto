@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-22",
-    "ts": 1792697918389,
-    "fng": {
-      "value": 68,
-      "label": "Greed",
-      "hy": "Ագահություն",
-      "dot": "🟢"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 81388,
-        "change24h": -3.67310494483711
-      },
-      {
-        "label": "Ethereum",
-        "price": 2386.94,
-        "change24h": -4.360088683662915
-      }
-    ],
-    "overview": "Վերջին 24 ժամվա ընթացքում կրիպտոարժույթների շուկան բնութագրվել է ավանդական ֆինանսական հաստատությունների ինտեգրմամբ, կարգավորող մարմինների ուշադրությամբ և տեխնոլոգիական զարգացումներով։",
-    "items": [
-      {
-        "headline": "Standard Chartered-ը կրիպտո ակտիվների պահպանման ոլորտում",
-        "summary": "Standard Chartered բանկը նախատեսում է ինքնուրույն իրականացնել կրիպտո ակտիվների պահպանումը՝ արագացնելով Wall Street-ի թվային ակտիվների ենթակառուցվածքի մրցավազքը։",
-        "link": "https://cryptoslate.com/standard-chartered-moves-to-bring-crypto-custody-in-house-as-wall-streets-digital-asset-infrastructure-race-accelerates/",
-        "source": "CryptoSlate",
-        "enTitle": "Standard Chartered moves to bring crypto custody in-house as Wall Street’s digital asset infrastructure race accelerates",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/zodia-custody-transaction-split.webp"
-      },
-      {
-        "headline": "Ethereum-ի նոր առաջարկը՝ ավելի արագ վերջնականության համար",
-        "summary": "Ethereum-ի հետազոտողները նոր առաջարկ են ներկայացրել, որը նպատակ ունի կրճատել գործարքների վերջնականության ժամանակը 16 րոպեից մինչև 4 րոպե և ուժեղացնել պաշտպանությունը քվանտային հարձակումներից։",
-        "link": "https://news.bitcoin.com/blockchain/ethereum-draft-targets-faster-finality-future-quantum-defense/",
-        "source": "Bitcoin News",
-        "enTitle": "Ethereum Draft Targets Faster Finality and Future Quantum Defense",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/ethereum-draft-targets-faster-finality-and-future-quantum-defense-768x432.png"
-      },
-      {
-        "headline": "Coinbase-ը տուգանվել է Իռլանդիայում",
-        "summary": "Իռլանդիայի Կենտրոնական բանկը Coinbase Ireland-ին տուգանել է 3.6 միլիոն դոլար՝ հաճախորդների միջոցների պահպանման կանոնները խախտելու համար։",
-        "link": "https://decrypt.co/381638/coinbase-fined-again-ireland-3-6m-fund-safeguarding",
-        "source": "Decrypt",
-        "enTitle": "Coinbase Fined Again in Ireland, This Time $3.6M Over Fund Safeguarding",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg@png"
-      },
-      {
-        "headline": "Fireblocks-ը հերքում է Visa-ի հետ գործարքի լուրերը",
-        "summary": "Fireblocks կրիպտո ենթակառուցվածքային ընկերությունը հերքել է Visa-ի կողմից իրեն մոտ 2.5 միլիարդ դոլարով ձեռք բերելու մասին լուրերը։",
-        "link": "https://news.bitcoin.com/finance/fireblocks-denies-visa-deal-rumors-after-2-5b-buyout-report/",
-        "source": "Bitcoin News",
-        "enTitle": "Fireblocks Denies Visa Deal Rumors After $2.5B Buyout Report",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/fireblocks-denies-visa-deal-rumors-after-2-5b-buyout-report-768x432.png"
-      },
-      {
-        "headline": "Չինաստանը պահանջում է Բրիտանիայում առգրավված Bitcoin-ները",
-        "summary": "Չինաստանի դատախազները ձգտում են բռնագրավել 61,896 Bitcoin, որոնք գնահատվում են մոտ 5.1 միլիարդ դոլար և ներկայումս պահվում են բրիտանական իշխանությունների կողմից։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/china-targets-61896-bitcoin-still-held-british-authorities-report/",
-        "source": "Bitcoin News",
-        "enTitle": "China Targets 61,896 Bitcoin Still Held by British Authorities: Report",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/report-china-targets-61896-bitcoin-still-held-by-british-authorities-768x432.png"
-      },
-      {
-        "headline": "Tether-ը ներդրում է կատարում Peso ֆինտեխ ընկերությունում",
-        "summary": "Tether-ը ներդրում է կատարել Peso ֆինտեխ ընկերությունում՝ նպատակ ունենալով ընդլայնել USDT-ի մանրածախ վճարումները Լատինական Ամերիկայի չորս հիմնական շուկաներում։",
-        "link": "https://news.bitcoin.com/crypto-news/tether-backs-fintech-peso-push-usdt-retail-payments-across-bolivia/",
-        "source": "Bitcoin News",
-        "enTitle": "Tether Backs Fintech Peso to Push USDT Retail Payments Across Bolivia",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/08/tether-pushes-into-artificial-intelligence-as-user-base-tops-650m-768x432.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-23",
     "ts": 1792784329425,
     "fng": {
@@ -4120,6 +4047,63 @@
         "source": "Bitcoin News",
         "enTitle": "Bitcoin Holders Pull 1.56M BTC From Quantum-Exposed Wallets in 30 Days",
         "image": "https://static.news.bitcoin.com/Glassnode%20data%20exposed%20BTC.webp"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "ts": 1797973816661,
+    "fng": {
+      "value": 12,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 47285,
+        "change24h": 5.378195368587805
+      },
+      {
+        "label": "Ethereum",
+        "price": 1528.83,
+        "change24h": 3.65051459709513
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բախվում է ճնշումների՝ պայմանավորված Bitcoin-ի տատանումներով և ֆոնդային շուկայի միտումներով, մինչդեռ խոշոր ընկերությունները շարունակում են ներդրումներ կատարել ենթակառուցվածքներում և նորաստեղծ լուծումներում։",
+    "items": [
+      {
+        "headline": "Bitcoin-ի ETF-ները գրանցում են մեծ արտահոսքեր",
+        "summary": "Bitcoin ETF-ներից դուրս է եկել 216.7 միլիոն դոլար՝ մոտեցնելով դեկտեմբերյան ընդհանուր արտահոսքը 2 միլիարդ դոլարին:",
+        "link": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-217m-as-december-outflows-approach-2b/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B",
+        "image": "https://static.news.bitcoin.com/Bitcoin%20ETFs%20Lose%20%24217M%20as%20December%20Outflows%20Approach%20%242B.webp"
+      },
+      {
+        "headline": "Circle-ը 300 միլիոն դոլար է ներդնում Variational-ում",
+        "summary": "USDC թողարկող Circle ընկերությունը ռազմավարական գործարք է կնքել Variational դերիվատիվների հարթակի հետ՝ ընդլայնելով իր գործունեությունը:",
+        "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png"
+      },
+      {
+        "headline": "Դատարանը պարտավորեցրել է Galaxy Digital-ին վճարել BitGo-ին",
+        "summary": "Դատավորի որոշմամբ Galaxy Digital-ըպետք է 100 միլիոն դոլար վճարի BitGo-ին՝ չեղարկված միաձուլման գործարքի համար:",
+        "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+        "source": "Decrypt",
+        "enTitle": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png@png"
+      },
+      {
+        "headline": "VanEck-ը թողարկում է տոկենիզացված ֆոնդ",
+        "summary": "VanEck ընկերությունը նպատակաուղղված է ստեղծել նոր թողարկվող դրամական շուկայի ֆոնդ՝ ստեյբլքոինների թողարկողների համար:",
+        "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/ed442dd3e6f0386354a2bbfb6b164960ce56422f-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
