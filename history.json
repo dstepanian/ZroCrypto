@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-23",
-    "ts": 1792784329425,
-    "fng": {
-      "value": 50,
-      "label": "Neutral",
-      "hy": "Չեզոք",
-      "dot": "🟡"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 81201,
-        "change24h": -0.17695539132251478
-      },
-      {
-        "label": "Ethereum",
-        "price": 2393.78,
-        "change24h": 0.3240900702715626
-      }
-    ],
-    "overview": "Օրվա նորությունները ներկայացնում են կարգավորող մարմինների մտահոգությունների, անվտանգության միջադեպերի և կրիպտո տարածքում շարունակվող ինստիտուցիոնալ ընդունման խառը պատկեր։ Կարևոր զարգացումներից են խոշոր բանկի կողմից stablecoin-ի գործարկումը և AI-ի առաջընթացներով պայմանավորված հիմնական արձանագրությունների թարմացումները։",
-    "items": [
-      {
-        "headline": "Իսրայելը քննարկում է բլոկչեյնը պատժամիջոցներից խուսափելու համար",
-        "summary": "Իսրայելի վարչապետ Բենյամին Նեթանյահուն հրահանգել է պաշտոնյաներին մշակել բլոկչեյն տեխնոլոգիայի և կրիպտոարժույթների կիրառման պլան՝ երկրին հնարավոր միջազգային տնտեսական պատժամիջոցներից խուսափելու համար։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/netanyahu-orders-blockchain-plan-israel-evade-sanctions/",
-        "source": "Bitcoin News",
-        "enTitle": "Netanyahu Orders Blockchain Plan to Help Israel Evade Potential Sanctions",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2022/02/israel.jpg"
-      },
-      {
-        "headline": "SEC-ը AI-ն և Tokenization-ը համարում է շուկայական ռիսկեր",
-        "summary": "SEC-ի քննությունների բաժինը «գերխելքը և այլ առաջադեմ տեխնոլոգիաները» նշել է որպես համակարգային շուկայական ռիսկերի ուշադրության կենտրոնում, ինչպես նաև Tokenization-ի հետ կապված ռիսկերը։",
-        "link": "https://decrypt.co/381745/sec-ai-super-intelligence-tokenization-2027-exam-list",
-        "source": "Decrypt",
-        "enTitle": "SEC Flags AI 'Super Intelligence' and Tokenization as Systemic Market Risks",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/SEC2-gID_7.jpg@png"
-      },
-      {
-        "headline": "Initia բլոկչեյնը դադարեցրել է աշխատանքը հաքերային հարձակումից հետո",
-        "summary": "Initia բլոկչեյնը դադարեցրել է իր layer-1 ցանցի և rollups-ի աշխատանքը այն բանից հետո, երբ անվտանգության հետազոտողները հայտնաբերել են չարտոնված token-ների թողարկում և միլիոնավոր ակտիվների փոխանցում Ethereum։",
-        "link": "https://cointelegraph.com/news/initia-halts-blockchain-exploit-drained?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Initia halts blockchain after exploit reportedly drains over $2.6M",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5MZKF3C8AJPVBYK5JQWCAWW/hi-got-crypto-losses-wallet.png"
-      },
-      {
-        "headline": "HSBC-ն գործարկել է իր առաջին stablecoin-ը",
-        "summary": "HSBC-ն գործարկել է իր առաջին stablecoin-ը՝ Հոնկոնգի դոլարով ապահովված թվային արժույթ, որը նախատեսված է ամենօրյա վճարումների համար։",
-        "link": "https://news.bitcoin.com/stablecoins/hsbc-first-stablecoin-hong-kong-dollar-payments-3-3m-users/",
-        "source": "Bitcoin News",
-        "enTitle": "HSBC Launches First Stablecoin, Bringing Hong Kong Dollar Payments to 3.3M Users",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/09/hsbc-768x432.jpg"
-      },
-      {
-        "headline": "Սենատորը հարցում է կատարում Tether-ի վերաբերյալ",
-        "summary": "Սենատոր Բլումենթալը պատասխաններ է պահանջել Tether-ից այն հաղորդումներից հետո, որ այն միլիոններ է վճարել նախկին Սպիտակ տան կրիպտո խորհրդականի կողմից հիմնադրված ընկերությանը։",
-        "link": "https://www.theblock.co/news/regulation/2026-10-23-sen-blumenthal-seeks-answers-tether-payments-firm-founded-ex-white-house-crypto-adviser-427785",
-        "source": "The Block",
-        "enTitle": "Sen. Blumenthal seeks answers from Tether over payments to firm founded by ex-White House crypto adviser",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/02/image-d3d3f946-f84d-4ec0-af8e-b8e8f8da2cab-4.jpg"
-      },
-      {
-        "headline": "Bitcoin Core-ը փոխում է անվտանգության քաղաքականությունը AI-ի պատճառով",
-        "summary": "Bitcoin Core-ի մշակողներն այժմ անմիջապես կթարմացնեն և կթողարկեն շտկումներ «հեշտությամբ հայտնաբերվող» թերությունների համար՝ հրաժարվելով երկար էմբարգոներից այն սխալների համար, որոնք հարձակվողը կարող է բացահայտել մեկ AI հրահանգով։",
-        "link": "https://decrypt.co/381715/bitcoin-core-security-policy-ai-threats",
-        "source": "Decrypt",
-        "enTitle": "Bitcoin Core Rewrites Its Security Policy for a World Where AI Finds Bugs in One Prompt",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-screen-gID_7.png@png"
-      }
-    ]
-  },
-  {
     "date": "2026-10-24",
     "ts": 1792866456535,
     "fng": {
@@ -4112,6 +4039,71 @@
         "source": "Bitcoin News",
         "enTitle": "VanEck Debuts Onchain Money Market Fund for Stablecoin Reserves",
         "image": "https://static.news.bitcoin.com/vaneck.webp"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "ts": 1798059512615,
+    "fng": {
+      "value": 10,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 47084,
+        "change24h": 0.3689174448717607
+      },
+      {
+        "label": "Ethereum",
+        "price": 1520.05,
+        "change24h": -0.021176425113599233
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ՝ մակրոտնտեսական գնաճային տվյալների և հնարավոր տոկոսադրույքների բարձրացման սպասումների ֆոնին, մինչդեռ անվտանգության նոր սպառնալիքներն ու բորսայական միջադեպերը պահպանում են զգուշավորությունը: Միևնույն ժամանակ, կարգավորման նոր նախաձեռնություններն ու քվանտային դիմադրության հետազոտությունները նոր ուշադրության կենտրոնում են հայտնվել:",
+    "items": [
+      {
+        "headline": "Ուկրաինան օրինակարգել է կրիպտոշուկան",
+        "summary": "Նախագահ Վոլոդիմիր Զելենսկին ստորագրել է օրենք կրիպտոշուկայի կարգավորման և շահութահարկի մասին, որն ուժի մեջ կմտնի 2027 թվականի հուլիսին:",
+        "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png"
+      },
+      {
+        "headline": "Թուրքական Paribu բորսայի հաքերային հարձակումը",
+        "summary": "Թուրքական Paribu կրիպտոբորսանենթարկվել է 13.6 միլիոն դոլարի հաքերային հարձակման, սակայն վերականգնել է դուրսբերումները և խոստացել փոխհատուցել հաճախորդների կորուստները:",
+        "link": "https://news.bitcoin.com/security/turkish-crypto-exchange-paribu-13-6-million-hot-wallet-breach/",
+        "source": "Bitcoin News",
+        "enTitle": "Turkish Crypto Exchange Paribu Hit by $13.6 Million Hot-Wallet Breach",
+        "image": "https://static.news.bitcoin.com/Turkish%20Crypto%20Exchange%20Paribu%20Hit%20by%20%2413.6%20Million%20Hot-Wallet%20Breach.webp"
+      },
+      {
+        "headline": "Գնաճային տվյալները ճնշում են Bitcoin-ին",
+        "summary": "ԱՄՆ-ի գնաճի տվյալների հրապարակումից հետո Bitcoin-ը առևտուր է անում 47,000 դոլարի շրջակայքում, քանի որ շուկան գնահատում է տոկոսադրույքների հնարավոր բարձրացումը:",
+        "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg"
+      },
+      {
+        "headline": "AI հետազոտությունները խթանել են Zcash-ը",
+        "summary": "Anthropic-ի կողմից կրիպտոգրաֆիկական հետազոտությունների հրապարակումից հետո Zcash-ը և այլ գաղտնիության արժույթներ կտրուկ աճ են արձանագրել:",
+        "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+        "source": "Decrypt",
+        "enTitle": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-decrypt-style-03-gID_7.jpg@png"
+      },
+      {
+        "headline": "World Liberty Financial-ի բաժնեմասի փոխանցումը",
+        "summary": "Արաբական Միացյալ Ամիրայությունների ներդրողը փոխանցել է Trump-ի կողմից աջակցվող World Liberty Financial-ի իր 49% բաժնեմասը ամերիկյան բարեգործական տրեստին:",
+        "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+        "source": "Decrypt",
+        "enTitle": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg@png"
       }
     ]
   }
