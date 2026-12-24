@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-24",
-    "ts": 1792866456535,
-    "fng": {
-      "value": 51,
-      "label": "Neutral",
-      "hy": "Չեզոք",
-      "dot": "🟡"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 80208,
-        "change24h": -1.5719323802592104
-      },
-      {
-        "label": "Ethereum",
-        "price": 2322.51,
-        "change24h": -3.3748092528998095
-      }
-    ],
-    "overview": "Վերջին 24 ժամվա ընթացքում կրիպտո շուկան բախվել է մակրոտնտեսական և աշխարհաքաղաքական անորոշությանը, ինչը դրդել է որոշ խոշոր խաղացողների դուրս գալ դիրքերից: Միաժամանակ, դիտվում է բլոկչեյն տեխնոլոգիայի և թոքենիզացված ակտիվների ինստիտուցիոնալ ընդունման շարունակական աճ, հատկապես ԱՄՆ-ից դուրս գտնվող տարածաշրջաններում, որտեղ կարգավորող հստակությունը նպաստում է նորարարություններին։",
-    "items": [
-      {
-        "headline": "Arthur Hayes-ը դուրս է գալիս կրիպտո դիրքերից",
-        "summary": "Arthur Hayes-ը դուրս է եկել Maelstrom-ի ուղղորդված կրիպտո դիրքերից՝ վկայակոչելով մակրոտնտեսական և աշխարհաքաղաքական աճող անորոշությունը։",
-        "link": "https://cryptoslate.com/arthur-hayes-exits-crypto-trading-positions-as-analysts-track-26-million-in-sales/",
-        "source": "CryptoSlate",
-        "enTitle": "Arthur Hayes exits crypto trading positions as analysts track $26 million in sales",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/arthur-hayes-crypto-retreat.webp"
-      },
-      {
-        "headline": "Նեթանյահուն դիտարկում է կրիպտո պլան",
-        "summary": "Իսրայելի վարչապետ Նեթանյահուն դիտարկում է բլոկչեյնի վրա հիմնված պլան՝ բանկային պատժամիջոցներից խուսափելու համար։",
-        "link": "https://decrypt.co/381758/netanyahu-crypto-plan-banking-sanctions-israel",
-        "source": "Decrypt",
-        "enTitle": "Netanyahu Considering Crypto Plan to Dodge Banking Sanctions on Israel",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/Israel-Flag-DecryptStyle-gID_7.jpg@png"
-      },
-      {
-        "headline": "NYSE-ի սեփականատերը աջակցում է 24/7 բաժնետոմսերի թոքեններին",
-        "summary": "New York Stock Exchange-ի սեփականատեր ընկերությունը ցանկանում է, որ մարդիկ կարողանան գնել բաժնետոմսեր 24/7՝ թոքենիզացված ակտիվների միջոցով։",
-        "link": "https://cryptoslate.com/nyses-owner-is-backing-24-7-stock-tokens-without-wall-streets-usual-price-rules/",
-        "source": "CryptoSlate",
-        "enTitle": "NYSE’s owner is backing 24/7 stock tokens without Wall Street’s usual price rules",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/stock-token-pricing-divide.webp"
-      },
-      {
-        "headline": "HSBC-ն Hong Kong դոլարի stablecoin է թողարկում",
-        "summary": "HSBC-ն իր Hong Kong դոլարի stablecoin-ը ներդրել է PayMe հավելվածում՝ փորձարկելով բանկի կողմից թողարկված թոքենի ամենօրյա օգտագործումը։",
-        "link": "https://decrypt.co/381760/hong-kong-bank-hsbc-stablecoin-3-million-wallets",
-        "source": "Decrypt",
-        "enTitle": "Hong Kong’s Biggest Bank Puts a Stablecoin in 3 Million Wallets",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/hong-kong-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "ԱՄՆ Clarity Act-ի ձախողումը մրցակցային առավելություն է տալիս",
-        "summary": "Apex Group-ի գործադիր տնօրենը զգուշացրել է, որ ԱՄՆ Clarity Act-ի ձախողումը թվային ակտիվների բիզնեսները կտանի դեպի Ասիայի և Մերձավոր Արևելքի ավելի արագ զարգացող իրավասություններ։",
-        "link": "https://www.coindesk.com/policy/2026/10/24/u-s-clarity-act-failure-gives-asia-and-middle-east-a-competitive-edge-says-apex-group-ceo",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "U.S. Clarity Act failure gives Asia and Middle East a competitive edge, says Apex Group CEO",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/cb2a91ec8eda764f9a0f74f30550a6a716563fda-2517x1416.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Սենատորը հետաքննում է Tether-ի վճարումները",
-        "summary": "Սենատոր Ռիչարդ Բլյումենթալը պահանջել է Tether-ից գրառումներ՝ նախկին Սպիտակ տան կրիպտո խորհրդականի ընկերությանը կատարված վճարումների վերաբերյալ։",
-        "link": "https://cryptoslate.com/senator-probes-tethers-reported-6-million-payments-to-ex-white-house-crypto-advisers-firm/",
-        "source": "CryptoSlate",
-        "enTitle": "Senator probes Tether’s reported $6 million payments to ex-White House crypto adviser’s firm",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/tether-payment-papertrail.webp"
-      }
-    ]
-  },
-  {
     "date": "2026-10-25",
     "ts": 1792953471825,
     "fng": {
@@ -4096,6 +4023,63 @@
         "source": "Cointelegraph.com News",
         "enTitle": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "ts": 1798145826003,
+    "fng": {
+      "value": 13,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 48414,
+        "change24h": 2.87013467454908
+      },
+      {
+        "label": "Ethereum",
+        "price": 1542.88,
+        "change24h": 1.5283460290523256
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է զգուշավոր տրամադրությունների ներքո, քանի որ ներդրողները ամփոփում են 2026 թվականի արդյունքները և ուշադրություն դարձնում կորպորատիվ ընդունման ու կարգավորման նորություններին:",
+    "items": [
+      {
+        "headline": "Sberbank-ը սկսել է կրիպտոարժույթների առևտուր",
+        "summary": "Ռուսաստանի խոշորագույն բանկը՝ Sberbank-ը, իր հավելվածում գործարկել է Bitcoin-ի և Ether-ի առևտուրը՝ հաճախորդների կողմից մեծ պահանջարկի պայմաններում:",
+        "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Russia’s largest bank Sberbank rolls out crypto trading",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg"
+      },
+      {
+        "headline": "Butter Network-ը տուժել է հաքերային հարձակումից",
+        "summary": "Butter Network-ի խելացի պայմանագրերի խոցելիության պատճառով օգտատերերի դրամապանակներից գողացվել է մոտ 3.2 միլիոն դոլար:",
+        "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg"
+      },
+      {
+        "headline": "ԱՄՆ-ի կայուն մետաղադրամների կանոնակարգեր",
+        "summary": "ԱՄՆ գանձապետարանը վերջնական տեսքի է բերել նահանգային մակարդակով կայուն մետաղադրամների վերահսկողության կանոնները:",
+        "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "US Treasury finalizes rules for state oversight of stablecoins",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg"
+      },
+      {
+        "headline": "Bitcoin-ը փորձում է վերականգնվել",
+        "summary": "Աշխարհաքաղաքտրական լարվածության թուլացման ֆոնին Bitcoin-ը փորձում է բարձրանալ, սակայն տոնական ցածր ակտիվությունը ռիսկեր է ստեղծում:",
+        "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
       }
     ]
   }
