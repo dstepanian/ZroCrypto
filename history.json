@@ -4028,9 +4028,9 @@
   },
   {
     "date": "2026-12-25",
-    "ts": 1798145826003,
+    "ts": 1798203062386,
     "fng": {
-      "value": 13,
+      "value": 15,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4038,48 +4038,56 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 48414,
-        "change24h": 2.87013467454908
+        "price": 50238,
+        "change24h": 3.793737707619823
       },
       {
         "label": "Ethereum",
-        "price": 1542.88,
-        "change24h": 1.5283460290523256
+        "price": 1607.8,
+        "change24h": 2.7407838873397887
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան գտնվում է զգուշավոր տրամադրությունների ներքո, քանի որ ներդրողները ամփոփում են 2026 թվականի արդյունքները և ուշադրություն դարձնում կորպորատիվ ընդունման ու կարգավորման նորություններին:",
+    "overview": "Կրիպտոարժույթների շուկան տոնական օրերին որոշակի աճ է գրանցել աշխարհաքաղաքկան լարվածության թուլացման ֆոնին, մինչդեռ կարգավորիչներն ու ընկերությունները ամփոփում են տարվա արդյունքները և նախապատրաստվում նոր պահանջներին:",
     "items": [
       {
-        "headline": "Sberbank-ը սկսել է կրիպտոարժույթների առևտուր",
-        "summary": "Ռուսաստանի խոշորագույն բանկը՝ Sberbank-ը, իր հավելվածում գործարկել է Bitcoin-ի և Ether-ի առևտուրը՝ հաճախորդների կողմից մեծ պահանջարկի պայմաններում:",
-        "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Russia’s largest bank Sberbank rolls out crypto trading",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg"
+        "headline": "Bitcoin-ը հատել է 50,000 դոլարի շեմը",
+        "summary": "Bitcoin-ի գինը բարձրացել է Սուրբ ծննդյան օրը՝ հասնելով վերջին երկու շաբաթվա առավելագույնին, քանի որ աշխարհաքաղաքական լարվածությունը որոշ չափով թուլացել է:",
+        "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/5593be60de4c01116ba4139c9e62bfb2fa16b3e1-1520x856.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       },
       {
-        "headline": "Butter Network-ը տուժել է հաքերային հարձակումից",
-        "summary": "Butter Network-ի խելացի պայմանագրերի խոցելիության պատճառով օգտատերերի դրամապանակներից գողացվել է մոտ 3.2 միլիոն դոլար:",
-        "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg"
+        "headline": "Sberbank-ը գործարկել է բիթքոյն առևտուր",
+        "summary": "Ռուսական խոշորագույն բանկը հաճախորդներին հնարավորություն է տվել ռուբլով գնել Bitcoin և Ether իր հավելվածի միջոցով:",
+        "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/1eef11e7f11451bd533a2ba2fd9dbee825d513cf-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       },
       {
-        "headline": "ԱՄՆ-ի կայուն մետաղադրամների կանոնակարգեր",
-        "summary": "ԱՄՆ գանձապետարանը վերջնական տեսքի է բերել նահանգային մակարդակով կայուն մետաղադրամների վերահսկողության կանոնները:",
-        "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "US Treasury finalizes rules for state oversight of stablecoins",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg"
+        "headline": "Չինաստանը պատրաստվում է արգելել մայնինգային սարքերը",
+        "summary": "Չինաստանում մշակվող նոր կանոնները նախատեսում են արգելել բիթքոյն մայնինգի սարքերի արտադրությունն ու պահպանումը:",
+        "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "China moves to ban building, selling and even storing bitcoin mining machines",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/581d6ca42b2d957d2c4718bae492ad0af231d3ee-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       },
       {
-        "headline": "Bitcoin-ը փորձում է վերականգնվել",
-        "summary": "Աշխարհաքաղաքտրական լարվածության թուլացման ֆոնին Bitcoin-ը փորձում է բարձրանալ, սակայն տոնական ցածր ակտիվությունը ռիսկեր է ստեղծում:",
-        "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "headline": "Bitcoin ETF-ները վերականգնվել են",
+        "summary": "ԱՄՆ-ում գործող սպոտ Bitcoin ETF-ները Սուրբ ծննդյան նախօրեին գրանցել են 282 միլիոն դոլարի զուտ մուտք՝ փոխհատուցելով նախորդ օրերի կորուստները:",
+        "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
+        "enTitle": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg"
+      },
+      {
+        "headline": "SEC-ը նոր ուղի է բացել թոքենավորված ակտիվների համար",
+        "summary": "SEC-ի աշխատակիցները հնարավորություն են ստեղծել, որ նույն արժեթուղթը միաժամանակ գոյություն ունենա ավանդական և թոքենավորված ձևաչափերով:",
+        "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+        "source": "The Block",
+        "enTitle": "One Token Is a Third of Tokenized Commodities",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Energy-token-cover-lightning-bolt-over-oil-drums.jpg"
       }
     ]
   }
