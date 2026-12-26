@@ -4020,7 +4020,7 @@
   },
   {
     "date": "2026-12-26",
-    "ts": 1798286900698,
+    "ts": 1798314522439,
     "fng": {
       "value": 15,
       "label": "Extreme Fear",
@@ -4030,48 +4030,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 49301,
-        "change24h": -2.0682278785073094
+        "price": 49405,
+        "change24h": -0.023733779438113334
       },
       {
         "label": "Ethereum",
-        "price": 1574.15,
-        "change24h": -2.4107827840661984
+        "price": 1577.75,
+        "change24h": 0.16523438360823214
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան ամփոփում է 2026 թվականը անկայուն տրամադրություններով, մինչդեռ անվտանգության միջադեպերն ու ինստիտուցիոնալ զարգացումները շարունակում են մնալ ուշադրության կենտրոնում։",
+    "overview": "Կրիպտոարժույթների շուկան բախվում է անվտանգության լուրջ մարտահրավերների և անհանգստացնող տվյալների հետ, մինչ ներդրողները ամփոփում են 2026 թվականի արդյունքները և պատրաստվում նոր կարգավորումներին:",
     "items": [
       {
-        "headline": "Coinbase-ը ենթարկվել է հարձակման Սուրբ ծննդին",
-        "summary": "Coinbase-ը հաստատել է Սուրբ ծննդյան օրը տեղի ունեցած միջադեպը, որի հետևանքով կորել է շուրջ 85 միլիոն դոլար, սակայն օգտատերերի միջոցները չեն տուժել։",
-        "link": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/",
-        "source": "Bitcoin News",
-        "enTitle": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
-        "image": "https://static.news.bitcoin.com/Coinbase%20logo%20in%20phone.webp"
+        "headline": "Կիբերհարձակում Coinbase-ի վրա",
+        "summary": "Onchain տվյալների համաձայն՝ Սուրբ ծննդյան օրը կատարված հարձակման հետևանքով Coinbase-ը կորցրել է 86 միլիոն դոլար:",
+        "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+        "source": "The Block",
+        "enTitle": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2261262425-scaled.jpg"
       },
       {
-        "headline": "Strategy-ն հասել է 855 հազար Bitcoin-ի",
-        "summary": "Strategy ընկերության վերջին հաշվետվության համաձայն՝ նրա տնօրինման տակ գտնվող Bitcoin-ների քանակը հասել է 855,000-ի՝ տարվա ընթացքում կատարված բազմամիլիարդանոց գնումների արդյունքում։",
-        "link": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/",
-        "source": "Bitcoin News",
-        "enTitle": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/08/michael-saylor-bitcoin-strategy-inc-2-2.jpg"
+        "headline": "Հյուսիսկորեական հաքերների թիրախում",
+        "summary": "Հաքերները կոտրել են Binance-ի բարձրաստիճան պաշտոնյաների համակարգիչները նախքան առանձին խմբի կողմից 6.3 միլիարդ դոլար գողանալը:",
+        "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+        "source": "The Block",
+        "enTitle": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2271276700-scaled.jpg"
       },
       {
-        "headline": "Lido-ի օպերատորը դուրս է գալիս վալիդատորներից",
-        "summary": "Launchnodes-ը պատրաստվում է դադարեցնել Ethereum վալիդատորների շահագործումը անվտանգության խախտման մասին հայտարարությունից հետո։",
+        "headline": "Bitcoin ETF-ների տարեկան արդյունքները",
+        "summary": "Spot Bitcoin ETF-ները 2026 թվականին գրանցել են 7.10 միլիարդ դոլարի զուտ արտահոսք՝ ունենալով պատմության մեջ առաջին վնասով տարին:",
+        "link": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year",
+        "image": "https://static.news.bitcoin.com/Bitcoin-ETF-Flows-2026.webp"
+      },
+      {
+        "headline": "Lido-ի վավերացնողի անվտանգության խախտում",
+        "summary": "Launchnodes օպերատորը դադարեցնում է Ethereum վավերացնողների աշխատանքը անվտանգության խախտման պատճառով, ինչը ևս մեկ անգամ շեշտում է ոլորտում առկա ռիսկերը:",
         "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
         "enTitle": "Lido operator Launchnodes to exit Ethereum validators following security breach",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
-      },
-      {
-        "headline": "Sberbank-ը գործարկել է Bitcoin-ի առևտուր",
-        "summary": "Ռուսաստանյան Sberbank բանկը բոլոր հաճախորդների համար հասանելի է դարձրել Bitcoin-ի և Ethereum-ի առևտուրը ռուբլով։",
-        "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/1eef11e7f11451bd533a2ba2fd9dbee825d513cf-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
