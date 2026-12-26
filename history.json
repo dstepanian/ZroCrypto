@@ -4020,7 +4020,7 @@
   },
   {
     "date": "2026-12-26",
-    "ts": 1798232407976,
+    "ts": 1798286900698,
     "fng": {
       "value": 15,
       "label": "Extreme Fear",
@@ -4030,48 +4030,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 49344,
-        "change24h": 1.6367207454347301
+        "price": 49301,
+        "change24h": -2.0682278785073094
       },
       {
         "label": "Ethereum",
-        "price": 1573.11,
-        "change24h": 1.8088795561771513
+        "price": 1574.15,
+        "change24h": -2.4107827840661984
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան Ամանորի տոնական օրերին ցույց է տալիս որոշակի ապաքինում, մինչդեռ ոլորտում շարունակվում են անվտանգության և կարգավորման խնդիրների շուրջ քննարկումները:",
+    "overview": "Կրիպտոարժույթների շուկան ամփոփում է 2026 թվականը անկայուն տրամադրություններով, մինչդեռ անվտանգության միջադեպերն ու ինստիտուցիոնալ զարգացումները շարունակում են մնալ ուշադրության կենտրոնում։",
     "items": [
       {
-        "headline": "Coinbase-ը ենթարկվել է հարձակման",
-        "summary": "Coinbase բորսան հայտնել է 85 միլիոն դոլարի կորստի մասին ավանդների մշակման խոցելիության պատճառով, սակայն հաճախորդների միջոցները չեն տուժել։",
-        "link": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
-        "source": "CryptoSlate",
-        "enTitle": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-christmas-ornament.webp"
+        "headline": "Coinbase-ը ենթարկվել է հարձակման Սուրբ ծննդին",
+        "summary": "Coinbase-ը հաստատել է Սուրբ ծննդյան օրը տեղի ունեցած միջադեպը, որի հետևանքով կորել է շուրջ 85 միլիոն դոլար, սակայն օգտատերերի միջոցները չեն տուժել։",
+        "link": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/",
+        "source": "Bitcoin News",
+        "enTitle": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
+        "image": "https://static.news.bitcoin.com/Coinbase%20logo%20in%20phone.webp"
       },
       {
-        "headline": "Bitcoin-ը գերազանցել է 50,000 դոլարը",
-        "summary": "Bitcoin-ի գինը Սուրբ ծննդյան տոներին բարձրացել է 50,000 դոլարից՝ պայմանավորված ռիսկերի նվազման և տոնական ակտիվության հետ։",
-        "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/5593be60de4c01116ba4139c9e62bfb2fa16b3e1-1520x856.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        "headline": "Strategy-ն հասել է 855 հազար Bitcoin-ի",
+        "summary": "Strategy ընկերության վերջին հաշվետվության համաձայն՝ նրա տնօրինման տակ գտնվող Bitcoin-ների քանակը հասել է 855,000-ի՝ տարվա ընթացքում կատարված բազմամիլիարդանոց գնումների արդյունքում։",
+        "link": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/",
+        "source": "Bitcoin News",
+        "enTitle": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
+        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/08/michael-saylor-bitcoin-strategy-inc-2-2.jpg"
       },
       {
-        "headline": "Sberbank-ը գործարկել է Bitcoin առևտուր",
-        "summary": "Ռուսական Sberbank-ը թույլ է տվել իր հաճախորդներին Bitcoin և ether գնել ռուբլով իրենց հավելվածի միջոցով։",
+        "headline": "Lido-ի օպերատորը դուրս է գալիս վալիդատորներից",
+        "summary": "Launchnodes-ը պատրաստվում է դադարեցնել Ethereum վալիդատորների շահագործումը անվտանգության խախտման մասին հայտարարությունից հետո։",
+        "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
+      },
+      {
+        "headline": "Sberbank-ը գործարկել է Bitcoin-ի առևտուր",
+        "summary": "Ռուսաստանյան Sberbank բանկը բոլոր հաճախորդների համար հասանելի է դարձրել Bitcoin-ի և Ethereum-ի առևտուրը ռուբլով։",
         "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
         "image": "https://cdn.sanity.io/images/s3y3vcno/production/1eef11e7f11451bd533a2ba2fd9dbee825d513cf-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Bitcoin ETF-ները գրանցել են ներհոսքեր",
-        "summary": "ԱՄՆ-ում գործող սպոտ Bitcoin ETF-ները Սուրբ ծննդյան նախօրեին գրանցել են 282 միլիոն դոլարի մուտքային հոսքեր։",
-        "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg"
       }
     ]
   }
