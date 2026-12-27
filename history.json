@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "ts": 1793015644106,
-    "fng": {
-      "value": 50,
-      "label": "Neutral",
-      "hy": "Չեզոք",
-      "dot": "🟡"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 80293,
-        "change24h": -0.26679730685965564
-      },
-      {
-        "label": "Ethereum",
-        "price": 2328.67,
-        "change24h": -0.4987089871167037
-      }
-    ],
-    "overview": "Կրիպտո շուկայում նկատվում է խառը տրամադրություն՝ ինստիտուցիոնալ ընդունման դրական նորություններով, ինչպիսիք են նոր ETF ներհոսքերը և թոքենիզացիան, սակայն նաև անվտանգության հետ կապված լուրջ մտահոգություններով, ներառյալ դրամապանակների խոցելիությունը և փոխանակումների կորուստները։",
-    "items": [
-      {
-        "headline": "Aviva Investors-ը թոքենիզացված ֆոնդ է գործարկում XRP Ledger-ում",
-        "summary": "Aviva Investors-ը Ripple-ի աջակցությամբ XRP Ledger-ում գործարկել է իր Sterling Liquidity Fund-ի թոքենիզացված բաժնետոմսերի դասը։",
-        "link": "https://www.theblock.co/news/business/2026-10-26-aviva-investors-ripple-tokenized-share-class-sterling-fund-xrp-ledger-431712",
-        "source": "The Block",
-        "enTitle": "Aviva Investors, Ripple launch tokenized share class of $29 billion sterling fund on XRP Ledger",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/Screenshot-2026-10-26-at-10.56.59.png"
-      },
-      {
-        "headline": "BlackRock-ի Bitcoin ETF-ները վերադառնում են ներհոսքերի",
-        "summary": "ԱՄՆ-ի Bitcoin ETF-ները, BlackRock-ի գլխավորությամբ, գրանցել են $305 միլիոնի շաբաթական ներհոսք՝ շրջելով նախորդ շաբաթվա արտահոսքերը։",
-        "link": "https://news.bitcoin.com/bitcoin-etf/blackrock-drives-305m-bitcoin-etf-comeback-with-676m-inflow/",
-        "source": "Bitcoin News",
-        "enTitle": "Blackrock Drives $305M Bitcoin ETF Comeback With $676M Inflow",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/blackrock-drives-305m-bitcoin-etf-comeback-with-676m-inflow-768x432.jpg"
-      },
-      {
-        "headline": "Foundation սարքային դրամապանակի տվյալների արտահոսք",
-        "summary": "Foundation սարքային դրամապանակի արտադրողը բախվել է հաճախորդների տվյալների արտահոսքի, որի ընթացքում հաքերները գողացել են անձնական տվյալներ։",
-        "link": "https://news.bitcoin.com/security/hardware-wallet-maker-foundation-faces-customer-data-breach/",
-        "source": "Bitcoin News",
-        "enTitle": "Hardware Wallet Maker Foundation Faces Customer Data Breach",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/hardware-wallet-maker-foundation-faces-customer-data-breach-768x432.png"
-      },
-      {
-        "headline": "Հարավային Կորեան քննարկում է կրիպտո հարկի հետաձգումը",
-        "summary": "Հարավային Կորեան քննարկում է կրիպտո շահույթի հարկի չորրորդ հետաձգումը՝ նպատակ ունենալով այն սկսել 2029 թվականին։",
-        "link": "https://www.theblock.co/news/regulation/2026-10-26-south-korea-weighs-fourth-delay-crypto-tax-431649",
-        "source": "The Block",
-        "enTitle": "South Korea weighs fourth delay of crypto gains tax, eyes 2029 start: report",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/korea.png"
-      },
-      {
-        "headline": "Հնդկաստանի խոշորագույն կրիպտո բորսան կորցրել է $16 միլիոն",
-        "summary": "Հնդկաստանի ամենամեծ կրիպտո բորսան կլանել է 16 միլիոն դոլարի կորուստ՝ ներքին գործընթացի ձախողման պատճառով։",
-        "link": "https://www.coindesk.com/markets/2026/10/26/coindcx-absorbs-usd16-million-loss-from-internal-process-failure-tied-to-retired-wallet",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "India's largest crypto exchange absorbs $16 million loss from internal process failure tied to retired wallet",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/00d356f53a801bd0f750248d0414a782fcdafaeb-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Հոնկոնգը Solana ընկերությանը ճանաչել է ռազմավարական ձեռնարկություն",
-        "summary": "Հոնկոնգը Nasdaq-ում գրանցված Solana ընկերությանը ճանաչել է ռազմավարական ձեռնարկություն, որը նախատեսում է Solana վալիդատորի գործունեություն հաստատել քաղաքում։",
-        "link": "https://cointelegraph.com/news/hong-kong-names-nasdaq-listed-solana-company-a-strategic-enterprise?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Hong Kong names Nasdaq-listed Solana Company a strategic enterprise",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5V29PC31CCCR3TY3KBGFNVX/hi-an-overview-of-the-cryptocurrency-regulations-in-hong-kong.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-27",
     "ts": 1793099826485,
     "fng": {
@@ -4072,6 +3999,71 @@
         "source": "Cointelegraph.com News",
         "enTitle": "Lido operator Launchnodes to exit Ethereum validators following security breach",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "ts": 1798374166288,
+    "fng": {
+      "value": 16,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 49836,
+        "change24h": 1.269904443402887
+      },
+      {
+        "label": "Ethereum",
+        "price": 1594.48,
+        "change24h": 1.44917472153486
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան բախվում է անվտանգության լուրջ մարտահրավերների և կարգավորման անորոշությունների, մինչ ներդրողները ամփոփում են 2026 թվականի արդյունքները:",
+    "items": [
+      {
+        "headline": "Հյուսիսկորեական հաքերները կոտրել են Binance-ի ղեկավարների համակարգիչները",
+        "summary": "Հաքերները մուտք են գործել Binance-ի աշխատակիցների համակարգիչներ նախքան 6.3 միլիարդ դոլարի հափշտակությունը:",
+        "link": "https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/",
+        "source": "Bitcoin News",
+        "enTitle": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
+        "image": "https://static.news.bitcoin.com/North%20Korean%20flag.webp"
+      },
+      {
+        "headline": "Coinbase-ը մեծ վնասներ է կրել Սուրբ ծննդյան հաքերային հարձակման հետևանքով",
+        "summary": "Onchain տվյալները ցույց են տալիս, որ Coinbase-ը կորցրել է 86 միլիոն դոլար արտասովոր կանխիկացումների պատճառով:",
+        "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+        "source": "The Block",
+        "enTitle": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2261262425-scaled.jpg"
+      },
+      {
+        "headline": "Ripple-ը ստացել է բանկային լիցենզիա, մինչդեռ XRP-ն նվազել է",
+        "summary": "Ripple-ը հասել է կարևոր հաստատագրական հաջողությունների, սակայն XRP-ի փոխարժեքը զգալիորեն նվազել է տարվա ընթացքում:",
+        "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+        "source": "Decrypt",
+        "enTitle": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/brad-garlinghouse-xrp-ripple-decrypt-style-2-scaled-gID_7.jpg@png"
+      },
+      {
+        "headline": "Lido-ն տեղափոխում է ETH-ը անվտանգության միջադեպից հետո",
+        "summary": "Lido-ն պլանավորում է փոխհատուցել stETH տիրապետողներին անցանց ռեժիմում գտնվող վալիդատորների պատճառով առաջացած կորուստների համար:",
+        "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+        "source": "CryptoSlate",
+        "enTitle": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-ethereum-stake-migration.webp"
+      },
+      {
+        "headline": "ԱՄՆ-ում շարունակվում են կրիպտոարժույթների կարգավորման շուրջ քննարկումները",
+        "summary": "2026 թվականին կարգավորիչներն առաջ են մղել նոր կանոններ, սակայն Կոնգրեսում ուժերի վերաբաշխումը անորոշություն է ստեղծում 2027-ի համար:",
+        "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "US crypto regulation: The year in review and what’s at stake in 2027",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
       }
     ]
   }
