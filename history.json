@@ -1,70 +1,5 @@
 [
   {
-    "date": "2026-10-27",
-    "ts": 1793099826485,
-    "fng": {
-      "value": 48,
-      "label": "Neutral",
-      "hy": "Չեզոք",
-      "dot": "🟡"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 79833,
-        "change24h": -0.45074152717628646
-      },
-      {
-        "label": "Ethereum",
-        "price": 2314.56,
-        "change24h": -0.3623422657987563
-      }
-    ],
-    "overview": "Կրիպտոարժույթների շուկան այսօր նշանավորվեց կարգավորող մարմինների կողմից կարևոր հաստատումներով և ինստիտուցիոնալ հետաքրքրության աճով։ Միևնույն ժամանակ, անվտանգության հետ կապված մտահոգությունները շարունակում են մնալ օրակարգում։",
-    "items": [
-      {
-        "headline": "Ripple-ը ստացել է վերջնական հաստատում",
-        "summary": "Ripple-ը ստացել է OCC-ի վերջնական հաստատումը՝ ստեղծելու իր Ripple National Trust Bank-ը, որը կկառավարի RLUSD stablecoin-ի պահուստները։",
-        "link": "https://decrypt.co/381899/ripple-wins-final-occ-approval-for-trust-bank-behind-2-6b-rlusd-stablecoin",
-        "source": "Decrypt",
-        "enTitle": "Ripple Wins Final OCC Approval for Trust Bank Behind $2.6B RLUSD Stablecoin",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ripple-logo-decrypt-style-01-gID_7.png@png"
-      },
-      {
-        "headline": "BlackRock-ը և SBI-ը՝ ճապոնական Yen stablecoin-ի համար",
-        "summary": "BlackRock-ը միացել է SBI Holdings-ին և Startale Group-ին՝ ուսումնասիրելու թոքենացված դրամական շուկայի ֆոնդերը Ճապոնիայի JPYSC Yen stablecoin-ի հետ կապելու հնարավորությունը։",
-        "link": "https://news.bitcoin.com/stablecoins/blackrock-sbi-startale-jpysc-yen-stablecoin-tokenized-funds/",
-        "source": "Bitcoin News",
-        "enTitle": "Blackrock Joins Ripple Ally SBI in a Yen Stablecoin Bet on Japan",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/blackrock-drives-305m-bitcoin-etf-comeback-with-676m-inflow-768x432.jpg"
-      },
-      {
-        "headline": "Binance-ը դիմել է Բրազիլիայում լիցենզիայի համար",
-        "summary": "Binance-ը դիմել է Բրազիլիայում կրիպտոարժույթների լիցենզիա ստանալու համար՝ նախքան ուրբաթ օրվա վերջնաժամկետը, միաժամանակ հանելով 22 կրիպտո ակտիվ բրազիլացի օգտատերերի համար։",
-        "link": "https://cointelegraph.com/news/binance-brazil-crypto-license-oct-30-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Binance files for Brazil crypto license ahead of Friday deadline",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5Y3HTZGMXQ7SC5P5EPWXX7B/binance-brazil-edition.png"
-      },
-      {
-        "headline": "Կանադայի նոր կանոնները stablecoin-ների համար",
-        "summary": "Կանադան հրապարակել է stablecoin-ների նախագծային կանոններ, որոնք սահմանում են մարման վճարները առավելագույնը 1%-ով և արգելում են տոկոսներ վճարել stablecoin-ի սեփականատերերին։",
-        "link": "https://decrypt.co/381889/canada-draft-stablecoin-rules-redemption-fees-ban-yield",
-        "source": "Decrypt",
-        "enTitle": "Canada’s Draft Stablecoin Rules Cap Redemption Fees at 1% and Ban Yield",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/stablecoins-decrypt-style-01-scaled-gID_7.jpg@png"
-      },
-      {
-        "headline": "Keystone-ի անվտանգության խախտումը խորանում է",
-        "summary": "Keystone-ի անվտանգության խախտման հետևանքով հաքերները գողացել են բանալի, որն օգտագործվում է դրամապանակների իսկությունը հաստատելու համար, ինչը խորացնում է նախնական տվյալների արտահոսքի խնդիրը։",
-        "link": "https://cointelegraph.com/news/keystone-breach-deepens-hackers-stole-key-used-to-verify-wallets-as-genuine?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Keystone breach deepens: Hackers stole key used to verify wallets as genuine",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5XH194AWQZA2BD0554BJQHS/hi-hardware-vs-software-wallets-key-differences-to-know.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-28",
     "ts": 1793188295430,
     "fng": {
@@ -4064,6 +3999,63 @@
         "source": "Cointelegraph.com News",
         "enTitle": "US crypto regulation: The year in review and what’s at stake in 2027",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "ts": 1798402568660,
+    "fng": {
+      "value": 16,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 50063,
+        "change24h": 1.4355337976390858
+      },
+      {
+        "label": "Ethereum",
+        "price": 1604.22,
+        "change24h": 1.8290342308663066
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է տարեվերջյան ամփոփումների և մակրոտնտեսական ճնշումների ազդեցության տակ։ Ուշադրության կենտրոնում են անվտանգության մարտահրավերները, ինստիտուցիոնալ հոսքերը և կարգավորող զարգացումները։",
+    "items": [
+      {
+        "headline": "Կրիպտոգողությունների աննախադեպ ծավալներ 2026-ին",
+        "summary": "2026 թվականին կրիպտոարժույթների ոլորտում գրանցված խոշոր գողությունները ստիպել են վերանայել բորսաների և սառը դրամապանակների անվտանգության չափանիշները։",
+        "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "The $10B question: Where is crypto safe after 2026?",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
+      },
+      {
+        "headline": "Bitcoin ETF-ների Սուրբծննդյան վերականգնում",
+        "summary": "Սուրբծննդյան նախօրեին Bitcoin և Ethereum ETF-ները գրանցել են համեստ ներհոսքեր, մինչդեռ Grayscale-ի Zcash ETF-ը գերազանցել է մյուս կրիպտոֆոնդերին։",
+        "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+        "source": "The Block",
+        "enTitle": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-965243508-scaled.jpg"
+      },
+      {
+        "headline": "Lido-ն տեղաշարժում է ETH-ը անվտանգության միջադեպից հետո",
+        "summary": "Անվտանգության միջադեպից հետո Lido-ն նախատեսում է տեղաշարժել շուրջ 259,596 ETH և փոխհատուցել stETH տերերին բաց թողնված պարգևների համար։",
+        "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+        "source": "CryptoSlate",
+        "enTitle": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-ethereum-stake-migration.webp"
+      },
+      {
+        "headline": "Բացահայտվել են Binance-ի նախնական խախտումները",
+        "summary": "ԶԼՄ-ների տվյալներով՝ արհեստական բանականություն օգտագործող հաքերները նախնական հարձակումներ են իրականացրել Binance-ի աշխատակիցների վրա մինչև խոշոր հափշտակությունը։",
+        "link": "https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/",
+        "source": "Bitcoin News",
+        "enTitle": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
+        "image": "https://static.news.bitcoin.com/North%20Korean%20flag.webp"
       }
     ]
   }
