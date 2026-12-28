@@ -4004,9 +4004,9 @@
   },
   {
     "date": "2026-12-28",
-    "ts": 1798402568660,
+    "ts": 1798470528944,
     "fng": {
-      "value": 16,
+      "value": 13,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -4014,48 +4014,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 50063,
-        "change24h": 1.4355337976390858
+        "price": 48537,
+        "change24h": -2.492648841303581
       },
       {
         "label": "Ethereum",
-        "price": 1604.22,
-        "change24h": 1.8290342308663066
+        "price": 1539.65,
+        "change24h": -3.297091641224597
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան գտնվում է տարեվերջյան ամփոփումների և մակրոտնտեսական ճնշումների ազդեցության տակ։ Ուշադրության կենտրոնում են անվտանգության մարտահրավերները, ինստիտուցիոնալ հոսքերը և կարգավորող զարգացումները։",
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ՝ պայմանավորված մակրոտնտեսական լարվածությամբ, աշխարհաքաղաքական նորություններով և անվտանգային միջադեպերով։",
     "items": [
       {
-        "headline": "Կրիպտոգողությունների աննախադեպ ծավալներ 2026-ին",
-        "summary": "2026 թվականին կրիպտոարժույթների ոլորտում գրանցված խոշոր գողությունները ստիպել են վերանայել բորսաների և սառը դրամապանակների անվտանգության չափանիշները։",
-        "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "The $10B question: Where is crypto safe after 2026?",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
-      },
-      {
-        "headline": "Bitcoin ETF-ների Սուրբծննդյան վերականգնում",
-        "summary": "Սուրբծննդյան նախօրեին Bitcoin և Ethereum ETF-ները գրանցել են համեստ ներհոսքեր, մինչդեռ Grayscale-ի Zcash ETF-ը գերազանցել է մյուս կրիպտոֆոնդերին։",
-        "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-        "source": "The Block",
-        "enTitle": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-965243508-scaled.jpg"
-      },
-      {
-        "headline": "Lido-ն տեղաշարժում է ETH-ը անվտանգության միջադեպից հետո",
-        "summary": "Անվտանգության միջադեպից հետո Lido-ն նախատեսում է տեղաշարժել շուրջ 259,596 ETH և փոխհատուցել stETH տերերին բաց թողնված պարգևների համար։",
-        "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
-        "source": "CryptoSlate",
-        "enTitle": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-ethereum-stake-migration.webp"
-      },
-      {
-        "headline": "Բացահայտվել են Binance-ի նախնական խախտումները",
-        "summary": "ԶԼՄ-ների տվյալներով՝ արհեստական բանականություն օգտագործող հաքերները նախնական հարձակումներ են իրականացրել Binance-ի աշխատակիցների վրա մինչև խոշոր հափշտակությունը։",
-        "link": "https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/",
+        "headline": "Bitcoin-ի գինը նվազել է",
+        "summary": "ԱՄՆ-ի կողմից Կուբայի ուղղությամբ ռազմական հարվածների մասին հայտարարությունից հետո Bitcoin-ի գինը իջել է 48,000 դոլարից.",
+        "link": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/",
         "source": "Bitcoin News",
-        "enTitle": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
-        "image": "https://static.news.bitcoin.com/North%20Korean%20flag.webp"
+        "enTitle": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
+        "image": "https://static.news.bitcoin.com/Drones%20in%20Cuba.webp"
+      },
+      {
+        "headline": "Mt. Gox-ը խոշոր տեղաշարժ է կատարել",
+        "summary": "Սնանկացած Mt. Gox բորսան վեց ամսվա դադարից հետո տեղաշարժել է 1.66 միլիարդ դոլար արժողությամբ Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/7faf70b521fc02bb7d5af627742ca21ebfd3627f-1426x500.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      },
+      {
+        "headline": "Վիետնամը տրամադրել է առաջին արտոնագիրը",
+        "summary": "Վիետնամում թողարկվել է առաջին կրիպտոբորսայի լիցենզիան, որը նոր կանոնակարգեր է սահմանում տեղական ներդրողների համար.",
+        "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Vietnam grants first crypto exchange license to SCEX",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYAYQFSH80C5XR59W3SZC4Y/hi-why-vietnam-is-one-of-the-most-crypto-friendly-countries-in-the-world.jpg"
+      },
+      {
+        "headline": "Nomura-ն վաճառում է իր դուստր ձեռնարկությունը",
+        "summary": "Nomura-ն պայմանավորվել է վաճառել իր Laser Digital կրիպտոպատկան դուստր ընկերությունը Marex-ին՝ ցածր շահութաբերության պատճառով.",
+        "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg"
       }
     ]
   }
