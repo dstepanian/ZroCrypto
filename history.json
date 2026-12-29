@@ -3988,7 +3988,7 @@
   },
   {
     "date": "2026-12-29",
-    "ts": 1798503705593,
+    "ts": 1798553694348,
     "fng": {
       "value": 12,
       "label": "Extreme Fear",
@@ -3998,52 +3998,52 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 48921,
-        "change24h": -0.5746199495130104
+        "price": 48266,
+        "change24h": -0.6518239284091202
       },
       {
         "label": "Ethereum",
-        "price": 1571.34,
-        "change24h": -0.44795138962952535
+        "price": 1547.31,
+        "change24h": 0.2927922849234485
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ՝ պայմանավորված աշխարհաքաղաքական լարվածությամբ և կարգավորող նոր նախաձեռնություններով, մինչ խոշոր խաղացողները վերանայում են իրենց ռազմավարությունները տարեվերջին:",
+    "overview": "Կրիպտոարժույթների շուկան վերջին օրերին գտնվում է իրավական նոր կարգավորումների և պետական մակարդակով թվային ակտիվների ինտեգրման միտումների ազդեցության տակ։ Մինչ Կենտրոնական Ասիայի երկրները սկսում են պետական պահուստներ ձևավորել մայնինգի միջոցով, Ռուսաստանն ու Հարավային Կորեն խստացնում և հստակեցնում են հարկային ու շուկայական կանոնները։",
     "items": [
       {
-        "headline": "Bitcoin-ը նվազում է աշխարհաքաղաքական լարվածության ֆոնին",
-        "summary": "ԱՄՆ-ի գործողությունները Կուբայում և ԿԺԴՀ-ի ուղղությամբ սահմանափակումները հանգեցրել են ռիսկային ակտիվների վաճառքին, և Bitcoin-ի գինը իջել է 48,000 դոլարից:",
-        "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-        "source": "Decrypt",
-        "enTitle": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Trump-decrypt-style-02-gID_7.png@png"
+        "headline": "Ղազախստանը ստեղծում է պետական կրիպտոպահուստ",
+        "summary": "Ղազախստանը սկսել է պետական կրիպտոպահուստում կուտակել տեղական մայնինգով ստացված Bitcoin-ը՝ մասնակիցներին տրամադրելով երկաթգծային և էլեկտրական երկարաժամկետ պայմանագրեր։",
+        "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/54bd04de039305784bf732dce245207bcc75ba21-7008x3942.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       },
       {
-        "headline": "Mt. Gox-ի դրամապանակներից տեղաշարժվել է 1.66 միլիարդ դոլարի Bitcoin",
-        "summary": "Mt. Gox-ի հետ կապված դրամապանակներից իրականացվել է մոտ 34,358 BTC-ի փոխանցում նոր հասցեներ՝ գործնականում դատարկելով սնանկացած բորսայի մնացորդը:",
-        "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-        "source": "Decrypt",
-        "enTitle": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/mt-gox-bitcoin-decrypt-style-gID_7.jpg@png"
+        "headline": "Ռուսաստանում ընդունվել են կրիպտոհարկերի օրենքներ",
+        "summary": "Ռուսաստանի նախագահ Վլադիմիր Պուտինը ստորագրել է օրենք, որը պահանջում է կրիպտոարժույթների բորսաներից և միջնորդներից հարկեր պահել ներդրողներից, ինչպես նաև քրեական պատասխանատվություն է սահմանում ապօրինի մայնինգի համար։",
+        "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg"
       },
       {
-        "headline": "Strategy-ն ժամանակավորապես դադարեցրել է Bitcoin-ի գնումները",
-        "summary": "Աշխարհի խոշորագույն կորպորատիվ սեփականատերը դադարեցրել է ութշաբաթյա գնումների շարքը և ծախսել 243 միլիոն դոլար՝ նախընտրելի բաժնետոմսերի հետգնման համար:",
-        "link": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
-        "source": "CryptoSlate",
-        "enTitle": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/strategy-strc-buyback-switch.webp"
+        "headline": "Հարավային Կորեան թույլատրում է շուկա ստեղծողներին",
+        "summary": "Հարավային Կորեայի Արդար մրցակցության հանձնաժողովը պաշտպանել է կրիպտոբորսաներում շուկա ստեղծողների ներգրավման ծրագիրը՝ իրացվելիության բացը նվազեցնելու և գների կտրուկ տատանումները սահմանափակելու նպատակով։",
+        "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M597BM0AMWQ1YPAXSBBRRVZN/south-korea-1.jpg"
       },
       {
-        "headline": "Վիետնամը տրամադրել է առաջին կրիպտոբորսայի լիցենզիան",
-        "summary": "Վիետնամը պաշտոնապես հավանություն է տվել Sacom Crypto Asset Exchange-ին (SCEX), ինչը նշանավորում է երկրում կարգավորվող կրիպտոշուկայի ձեւավորումը:",
-        "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-        "source": "The Block",
-        "enTitle": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1127024172-594x594-1.jpg"
+        "headline": "Lido-ն նախապատրաստվում է հետքվանտային անցման",
+        "summary": "Lido պրոտոկոլը հունվարին կանցկացնի կառավարման քվեարկություն՝ հանգույցների օպերատորներին պարտադրելու գրանցել քվանտադիմացկուն բանալիներ, հակառակ դեպքում վտանգելով ստեյքինգի պարգևատրումները։",
+        "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Lido plans January governance vote for post-quantum staking transition",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0E6Y5N8PN4VBTQF2CDPZ8C/hi-without-quantum-security-our-blockchain-future-is-uncertain2.jpg"
       },
       {
-        "headline": "SEC-ի նոր առաջարկը կարող է ընդլայնել տոկենիզացված ակտիվների շրջանառությունը",
-        "summary": "ԱՄՆ Արժեթղթերի և բորսաների հանձնաժողովի նոր կանոնները կարող են նոր ուղիներ բացել տոկենիզացված ներդրումների համար և մեծացնել մրցակցությունը բրոքերների միջև:",
+        "headline": "SEC-ի առաջարկը կարող է փոխել շուկայի կառուցվածքը",
+        "summary": "ԱՄՆ Արժեթղթերի և բորսաների հանձնաժողովի (SEC) նոր առաջարկները կարող են թույլ տալ բրոքերային հաշիվներին առաջարկել տոկենիզացված ակտիվներ՝ մրցակցություն ստեղծելով ավանդական կրիպտոբորսաների համար։",
         "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
