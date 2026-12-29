@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "ts": 1793188295430,
-    "fng": {
-      "value": 51,
-      "label": "Neutral",
-      "hy": "Չեզոք",
-      "dot": "🟡"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 81296,
-        "change24h": 1.8993026509302056
-      },
-      {
-        "label": "Ethereum",
-        "price": 2362.42,
-        "change24h": 2.164074089311435
-      }
-    ],
-    "overview": "Կրիպտո շուկան շարունակում է ինտեգրվել ավանդական ֆինանսների հետ՝ նոր թոքենացված արտադրանքների և կարգավորող քայլերի միջոցով, սակայն անվտանգության խախտումները մնում են մտահոգության առարկա։",
-    "items": [
-      {
-        "headline": "Bithumb-ի ներքին համակարգի կոտրում",
-        "summary": "Հարավկորեական Bithumb կրիպտո փոխանակումը հաստատել է ներքին համակարգի կոտրումը և անձնական տվյալների արտահոսքը։",
-        "link": "https://news.bitcoin.com/security/bithumb-confirms-breach-hackers-hit-south-korean-financial-firms/",
-        "source": "Bitcoin News",
-        "enTitle": "Bithumb Confirms Breach as Hackers Hit 3 South Korean Financial Firms",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/06/report-police-raid-bithumb-hq-in-probe-tied-to-lawmakers-son_nwmk-768x432.png"
-      },
-      {
-        "headline": "Coinbase-ի տվյալների արտահոսք վաճառողի մոտ",
-        "summary": "Coinbase-ը հայտարարել է, որ վերլուծական Amplitude ընկերությունում տեղի ունեցած միջադեպի հետևանքով տուժել են իր հաճախորդների տվյալները, սակայն միջոցները չեն տուժել։",
-        "link": "https://cointelegraph.com/news/coinbase-analytics-provider-customer-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Coinbase denies systems breach, says vendor exposed customer data",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M60N3ET67QN71X4TK3YBZTNR/hi-how-cryptocurrency-prices-work-explained3.jpg"
-      },
-      {
-        "headline": "Mirae Asset-ի թոքենացված արժեթղթեր Solana-ի վրա",
-        "summary": "Mirae Asset Securities-ի Հոնկոնգի ստորաբաժանումը թողարկել է թոքենացված արժեթղթեր Solana-ի վրա՝ ընդլայնելով բլոկչեյնի վրա հիմնված բաշխումը ինստիտուցիոնալ ներդրողներին։",
-        "link": "https://cointelegraph.com/news/mirae-asset-securities-tokenized-notes-solana?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Mirae Asset Securities issues tokenized notes on Solana",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M6120BTEQBS14CMZ858YG88A/hi-hong-kong-situation-solana.jpg"
-      },
-      {
-        "headline": "Moody’s-ը գնահատում է Ripple-ի RLUSD-ը",
-        "summary": "Moody’s Ratings-ը Ripple-ի RLUSD stablecoin-ին շնորհել է ներդրումային կարգի վարկանիշներ՝ հաշվի առնելով դրա պահուստային ակտիվների վարկային որակը և շուկայական արժեքը։",
-        "link": "https://www.theblock.co/news/web3/2026-10-28-moodys-ripple-rlusd-stablecoin-431969",
-        "source": "The Block",
-        "enTitle": "Moody’s assigns investment-grade ratings to Ripple’s RLUSD stablecoin",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/10/ripple-usd-rlusd-stablecoin.png"
-      },
-      {
-        "headline": "Բրազիլիայի բանկը պաշտոնականացնում է կրիպտո ծառայությունները",
-        "summary": "Բրազիլիայի խոշորագույն բանկ Itaú Unibanco-ն դարձել է առաջինը, որը պաշտոնականացրել է կրիպտո բրոքերային ծառայությունները նոր կանոնների համաձայն։",
-        "link": "https://www.coindesk.com/policy/2026/10/28/brazil-s-largest-lender-becomes-first-bank-to-formalize-crypto-brokerage-under-new-rules",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Brazil’s largest lender becomes first bank to formalize crypto brokerage under new rules",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/6d46ba6649c1aae115103732eff1cb5d1d02aaf6-960x720.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "ԱՄՆ Գանձապետարանը կրիպտո կանոնակարգման մասին",
-        "summary": "ԱՄՆ Գանձապետարանի քարտուղար Սքոթ Բեսենթը Ripple’s Swell կոնֆերանսում քննարկել է CLARITY Act-ի ձախողումից հետո առաջացած կրիպտո կանոնակարգման բացերը լրացնելու ուղիները։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/bessent-clarity-act-plan-b-ripple-swell/",
-        "source": "Bitcoin News",
-        "enTitle": "Ripple Swell Sees Bessent Bring a Plan B for the Stalled CLARITY Act",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/08/bessents-bond-buyback-gamble-could-pour-fuel-on-bitcoin-price-768x432.png"
-      }
-    ]
-  },
-  {
     "date": "2026-10-29",
     "ts": 1793275129979,
     "fng": {
@@ -4056,6 +3983,71 @@
         "source": "Cointelegraph.com News",
         "enTitle": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "ts": 1798503705593,
+    "fng": {
+      "value": 12,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 48921,
+        "change24h": -0.5746199495130104
+      },
+      {
+        "label": "Ethereum",
+        "price": 1571.34,
+        "change24h": -0.44795138962952535
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ՝ պայմանավորված աշխարհաքաղաքական լարվածությամբ և կարգավորող նոր նախաձեռնություններով, մինչ խոշոր խաղացողները վերանայում են իրենց ռազմավարությունները տարեվերջին:",
+    "items": [
+      {
+        "headline": "Bitcoin-ը նվազում է աշխարհաքաղաքական լարվածության ֆոնին",
+        "summary": "ԱՄՆ-ի գործողությունները Կուբայում և ԿԺԴՀ-ի ուղղությամբ սահմանափակումները հանգեցրել են ռիսկային ակտիվների վաճառքին, և Bitcoin-ի գինը իջել է 48,000 դոլարից:",
+        "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+        "source": "Decrypt",
+        "enTitle": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Trump-decrypt-style-02-gID_7.png@png"
+      },
+      {
+        "headline": "Mt. Gox-ի դրամապանակներից տեղաշարժվել է 1.66 միլիարդ դոլարի Bitcoin",
+        "summary": "Mt. Gox-ի հետ կապված դրամապանակներից իրականացվել է մոտ 34,358 BTC-ի փոխանցում նոր հասցեներ՝ գործնականում դատարկելով սնանկացած բորսայի մնացորդը:",
+        "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+        "source": "Decrypt",
+        "enTitle": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/mt-gox-bitcoin-decrypt-style-gID_7.jpg@png"
+      },
+      {
+        "headline": "Strategy-ն ժամանակավորապես դադարեցրել է Bitcoin-ի գնումները",
+        "summary": "Աշխարհի խոշորագույն կորպորատիվ սեփականատերը դադարեցրել է ութշաբաթյա գնումների շարքը և ծախսել 243 միլիոն դոլար՝ նախընտրելի բաժնետոմսերի հետգնման համար:",
+        "link": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+        "source": "CryptoSlate",
+        "enTitle": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
+        "image": "https://cryptoslate.com/wp-content/uploads/2026/12/strategy-strc-buyback-switch.webp"
+      },
+      {
+        "headline": "Վիետնամը տրամադրել է առաջին կրիպտոբորսայի լիցենզիան",
+        "summary": "Վիետնամը պաշտոնապես հավանություն է տվել Sacom Crypto Asset Exchange-ին (SCEX), ինչը նշանավորում է երկրում կարգավորվող կրիպտոշուկայի ձեւավորումը:",
+        "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+        "source": "The Block",
+        "enTitle": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1127024172-594x594-1.jpg"
+      },
+      {
+        "headline": "SEC-ի նոր առաջարկը կարող է ընդլայնել տոկենիզացված ակտիվների շրջանառությունը",
+        "summary": "ԱՄՆ Արժեթղթերի և բորսաների հանձնաժողովի նոր կանոնները կարող են նոր ուղիներ բացել տոկենիզացված ներդրումների համար և մեծացնել մրցակցությունը բրոքերների միջև:",
+        "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/4eba9c34ce7d85df8110b2eec67922156b004e9d-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
       }
     ]
   }
