@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-29",
-    "ts": 1793275129979,
-    "fng": {
-      "value": 51,
-      "label": "Neutral",
-      "hy": "Չեզոք",
-      "dot": "🟡"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 80094,
-        "change24h": -1.385714637899402
-      },
-      {
-        "label": "Ethereum",
-        "price": 2323.29,
-        "change24h": -1.4998351224895168
-      }
-    ],
-    "overview": "Այսօրվա կրիպտո շուկան բնութագրվում է ինստիտուցիոնալ ընդունման և կարգավորող զարգացումների խառնուրդով։ Խոշոր ընկերությունները, ինչպիսիք են Google-ը և NYSE-ի սեփականատերը, ընդլայնում են իրենց ներկայությունը կրիպտո տարածքում, մինչդեռ կարգավորող մարմինները շարունակում են լուծել անօրինական գործունեության և իրավական հստակության հարցերը։",
-    "items": [
-      {
-        "headline": "Google-ը կրիպտո պահպանման հարթակ է ստեղծում բանկերի համար",
-        "summary": "Google-ը ներկայացրել է բազմակողմանի հաշվարկային հարթակ, որը նախատեսված է բանկերին և ֆինանսական հաստատություններին օգնելու ապահովել կրիպտոարժույթները և թոքենացված ակտիվները՝ առանց ամբողջական մասնավոր բանալին մեկ տեղում պահելու։",
-        "link": "https://news.bitcoin.com/security/google-builds-crypto-custody-security-platform-for-banks/",
-        "source": "Bitcoin News",
-        "enTitle": "Google Builds Crypto Custody Security Platform for Banks",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/google-builds-crypto-custody-security-platform-for-banks-768x432.jpg"
-      },
-      {
-        "headline": "Գանձապետարանը պատժամիջոցներ է կիրառում Հյուսիսային Կորեայի դեմ",
-        "summary": "ԱՄՆ Գանձապետարանը պատժամիջոցներ է կիրառել 11 անձի նկատմամբ՝ Հյուսիսային Կորեայի ՏՏ աշխատողների սխեմայի համար, որը միլիոնավոր դոլարներ է տեղափոխել կրիպտոարժույթով։",
-        "link": "https://decrypt.co/382132/treasury-sanctions-11-over-north-korean-it-worker-scheme-that-moved-millions-in-crypto",
-        "source": "Decrypt",
-        "enTitle": "Treasury Sanctions 11 Over North Korean IT Worker Scheme That Moved Millions in Crypto",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg@png"
-      },
-      {
-        "headline": "NYSE-ի սեփականատերը քայլեր է ձեռնարկում Hyperliquid ֆյուչերսների համար",
-        "summary": "NYSE-ի սեփականատերը՝ Intercontinental Exchange-ը (ICE), քայլեր է ձեռնարկում ԱՄՆ-ում Hyperliquid perpetual futures-ը ներդնելու ուղղությամբ՝ սպասելով CFTC-ի հաստատմանը։",
-        "link": "https://www.coindesk.com/markets/2026/10/29/nyse-owner-takes-steps-to-bring-hyperliquid-perpetual-futures-to-u-s",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "NYSE owner takes steps to bring Hyperliquid perpetual futures to U.S.",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/ca9b2a4236d3b64cddb157ea18300e69cd1b587a-1200x800.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Թաիլանդի Գերագույն դատարանը Bitcoin-ը ճանաչել է որպես սեփականություն",
-        "summary": "Թաիլանդի Գերագույն դատարանը որոշել է, որ Bitcoin-ը սեփականություն է, քանի որ այն ունի շուկայական գին, կարող է կանխիկացվել և պահվել հանրության կողմից։",
-        "link": "https://www.coindesk.com/policy/2026/10/29/thai-supreme-court-rules-bitcoin-is-property-after-thief-challenges-conviction",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Thai Supreme Court rules bitcoin is property after thief challenges conviction",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/9289c1541319da92ae2e95b9caa00df9328e4bdf-1920x1272.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Bitcoin ETF-ները հոկտեմբերին ավելացրել են $137M",
-        "summary": "Bitcoin ETF-ները հոկտեմբերին ներգրավել են $137 միլիոն, ինչը ամսվա զուտ ներհոսքերը դրական է դարձրել։",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-137-million-october-back-green?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin ETFs add $137M, pushing October back into the green",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M635F2FZPQBQ2SP21XCPWHDQ/hi-bitcoins-are-flash-green-1.jpg"
-      },
-      {
-        "headline": "Ripple-ի RLUSD stablecoin-ը ստանում է Moody's-ի վարկանիշ",
-        "summary": "Ripple-ի RLUSD stablecoin-ը հասանելի է դարձել Coinbase-ում, այն բանից հետո, երբ Moody's-ը թոքենին շնորհել է ներդրումային կարգի վարկանիշ։",
-        "link": "https://cryptoslate.com/ripples-rlusd-stablecoin-gains-coinbase-access-as-moodys-awards-investment-grade-rating/",
-        "source": "CryptoSlate",
-        "enTitle": "Ripple’s RLUSD stablecoin gains Coinbase access as Moody’s awards investment-grade rating",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/rlusd-coinbase-base-launch-standard.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-10-30",
     "ts": 1793361172215,
     "fng": {
@@ -4048,6 +3975,63 @@
         "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
         "enTitle": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
         "image": "https://cdn.sanity.io/images/s3y3vcno/production/4eba9c34ce7d85df8110b2eec67922156b004e9d-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "ts": 1798581489294,
+    "fng": {
+      "value": 12,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 48062,
+        "change24h": -1.173497362336216
+      },
+      {
+        "label": "Ethereum",
+        "price": 1538.81,
+        "change24h": -0.9931185433455191
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկայում գերիշխում են կարգավորման և անվտանգության թեմաները, մինչդեռ տարբեր երկրներ և ընկերություններ շարունակում են հարմարվել փոփոխվող տնտեսական միջավայրին:",
+    "items": [
+      {
+        "headline": "Դատարանը կասեցրել է CFTC-ի որոշումը",
+        "summary": "Դատավորը կասեցրել է CFTC-ի կողմից մեկ բաժնետոմսի վրա հիմնված ֆյուչերսների հաստատումը՝ նշելով, որ գործակալությունը գերազանցել է իր լիազորությունները:",
+        "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+        "source": "Decrypt",
+        "enTitle": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png@png"
+      },
+      {
+        "headline": "Ղազախստանը ստեղծում է պետական պահուստ",
+        "summary": "Ղազախստանի նոր ռազմավարական ծրագրի համաձայն՝ երկրում մայնինգով զբաղվող ներդրողները արդյունահանված Bitcoin-ի մի մասը փոխանցում են պետությանը:",
+        "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+        "source": "Decrypt",
+        "enTitle": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-mining-decrypt-style-02-gID_7.png@png"
+      },
+      {
+        "headline": "Initia-ն փակում է իր բլոկչեյնը",
+        "summary": "Initia ցանցը որոշել է դադարեցնել գործունեությունը և միգրացիա կատարել դեպի Ethereum՝ մի շարք հաքերային հարձակումների հետևանքով կրած կորուստներից հետո:",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+        "source": "The Block",
+        "enTitle": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2301078477-scaled.jpg"
+      },
+      {
+        "headline": "ՀարավայինԿորեան թույլատրում է շուկայական մարկերներ",
+        "summary": "ՀարավայինԿորեայի առևտրային հանձնաժողովը պաշտպանել է կրիպտոբորսաներին շուկայական մարկերներ վարձելու հնարավորություն տալու նախագիծը:",
+        "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M597BM0AMWQ1YPAXSBBRRVZN/south-korea-1.jpg"
       }
     ]
   }
