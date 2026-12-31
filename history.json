@@ -3972,9 +3972,9 @@
   },
   {
     "date": "2026-12-31",
-    "ts": 1798667073808,
+    "ts": 1798724444396,
     "fng": {
-      "value": 10,
+      "value": 19,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -3982,48 +3982,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 48877,
-        "change24h": 1.8620604305832726
+        "price": 50806,
+        "change24h": 4.548907030814059
       },
       {
         "label": "Ethereum",
-        "price": 1571.55,
-        "change24h": 2.333011169308007
+        "price": 1634.58,
+        "change24h": 3.8682973646008043
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան բախվում է մակրոտնտեսական ճնշումների և անվտանգության նոր մարտահրավերների, մինչդեռ կարգավորող մարմինները խստացնում են վերահսկողությունը:",
+    "overview": "Կրիպտոարժույթների շուկան բախվում է անվտանգության նոր մարտահրավերների հետ, քանի որ ԱՄՆ գործակալությունները հրատապ կերպով պահանջում են անցնել քվանտային անվտանգության համակարգերի։ Միևնույն ժամանակ, Bitcoin-ը և այլ կրիպտոակտիվներ փորձում են կայունանալ մակրոտնտեսական ճնշումների և կարգավորող նոր փոփոխությունների ֆոնին:",
     "items": [
       {
-        "headline": "Coinbase-ը հաստատել է 87.5 միլիոն դոլարի հաքերային հարձակումը",
-        "summary": "Coinbase-ը հաստատել է, որ 87.5 միլիոն դոլարի կորուստը տեղի է ունեցել Solana ավանդների ծրագրային ապահովման խոցելիության պատճառով:",
-        "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-        "source": "Decrypt",
-        "enTitle": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase-phone-decrypt-style-01-gID_7.png@png"
+        "headline": "NSA-ն հրատապ կերպով պահանջում է անցնել քվանտային անվտանգ կրիպտոգրաֆիայի",
+        "summary": "ԱՄՆ կիբերանվտանգության գործակալությունները հրատապ կերպով հորդորել են արագացնել միգրացիան դեպի հետքվանտային ալգորիթմներ՝ հին կրիպտոգրաֆիկական գործիքների խոցելիության պատճառով:",
+        "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+        "source": "The Block",
+        "enTitle": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2175850847-scaled-e1798698464838.jpg"
       },
       {
-        "headline": "21Shares-ը փակում է մի քանի ETF-ներ",
-        "summary": "21Shares ընկերությունը որոշել է լիկվիդացնել իր Dogecoin, Ethereum Staking և Solana Staking ETF-ները մինչև փետրվարի սկիզբը:",
-        "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-        "source": "Decrypt",
-        "enTitle": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png@png"
-      },
-      {
-        "headline": "Bittensor-ի հիմնադիրը խոստացել է փոխհատուցել օգտատերերին",
-        "summary": "Bittensor-ի համահիմնադիրը խոստացել է վերադարձնել միջոցները 39 միլիոն դոլար արժողությամբ հաքերային հարձակումից հետո:",
-        "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "headline": "Bitcoin-ը կտրուկ բարձրացել է՝ հատելով 51,000 դոլարի շեմը",
+        "summary": "Bitcoin-ի գնի կարճաժամկետ աճը ուղեկցվել է շուկայում շուրջ 350 միլիոն դոլարի կարճ դիրքերի լիկվիդացիայով:",
+        "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
-        "enTitle": "Bittensor co-founder pledges to repay users after $39M hack",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg"
+        "enTitle": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg"
       },
       {
-        "headline": "Դատարանը սառեցրել է CFTC-ի հավանությունը",
-        "summary": "Դաշնային դատավորը սառեցրել է CFTC-ի կողմից բաժնետոմսերի վրա հիմնված պերպետուալ պայմանագրերի հավանությունը՝ վկայակոչելով SEC-ի իրավասությունը:",
-        "link": "https://news.bitcoin.com/regulation-and-legal/federal-judge-blocks-cftc-single-stock-perpetuals-approvals/",
-        "source": "Bitcoin News",
-        "enTitle": "Federal Judge Blocks CFTC Single-Stock Perpetuals Approvals",
-        "image": "https://static.news.bitcoin.com/CMAA%20v%20CFTC%20Opinion.webp"
+        "headline": "Vitalik Buterin-ը մանրամասնել է Ethereum-ի քվանտային անվտանգության անցման պլանները",
+        "summary": "Ethereum-ի մշակողները ակտիվորեն աշխատում են կապիտալի և դրամապանակների անվտանգության բարելավման ուղղությամբ՝ պատրաստվելով ապագա քվանտային սպառնալիքներին:",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+        "source": "The Block",
+        "enTitle": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/jonathan-borba-7omTiFYwZyY-unsplash-scaled.jpg"
+      },
+      {
+        "headline": "ԱՄՆ-ում պաշտոնապես արգելվել են պատերազմի և մահվան հետ կապված խաղադրույքները",
+        "summary": "Նախագահ Դոնալդ Թրամփը ստորագրել է օրենք, որն արգելում է կանխատեսումների շուկաներում պատերազմների և մահվան շուրջ խաղադրույքների կատարումը:",
+        "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+        "source": "The Block",
+        "enTitle": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2311580215-594x594-1.jpg"
       }
     ]
   }
