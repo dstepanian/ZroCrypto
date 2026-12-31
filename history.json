@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "ts": 1793475496659,
-    "fng": {
-      "value": 30,
-      "label": "Fear",
-      "hy": "Վախ",
-      "dot": "🟠"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 77498,
-        "change24h": 1.4654906917918922
-      },
-      {
-        "label": "Ethereum",
-        "price": 2253.21,
-        "change24h": 1.1664614708368355
-      }
-    ],
-    "overview": "Այսօրվա կրիպտո շուկան նշանավորվեց Binance-ի խոշոր հաքի հետևանքների շուրջ շարունակվող քննարկումներով և անվտանգության մտահոգություններով։ Միաժամանակ, դիտվում են ինստիտուցիոնալ ընդունման նոր նշաններ և Bitcoin-ի սպիտակ թղթի 18-ամյակը։",
-    "items": [
-      {
-        "headline": "Binance-ը վերականգնում է գողացված ակտիվները",
-        "summary": "Binance-ը հայտարարել է, որ վերականգնել է գողացված ակտիվների 90%-ը և նպատակ ունի վերսկսել դուրսբերումները կիրակի օրը։",
-        "link": "https://news.bitcoin.com/security/binance-says-btc-eth-xrp-and-7-other-cryptos-fully-backed-after-hack/",
-        "source": "Bitcoin News",
-        "enTitle": "Binance Says BTC, ETH, XRP and 7 Other Cryptos Fully Backed After Hack",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/binance-4-2-768x432.jpg"
-      },
-      {
-        "headline": "Binance-ի հաքը բարձրացնում է կարգավորման հարցեր",
-        "summary": "6.3 միլիարդ դոլարի Binance հաքը, որը կապված է Հյուսիսային Կորեայի հետ, առաջացրել է կարգավորող մարմինների բանավեճեր և կենտրոնացման մասին քննարկումներ։",
-        "link": "https://news.bitcoin.com/regulation-and-legal/cftc-and-us-lawmaker-offer-two-different-answers-to-binances-6-3b-hack/",
-        "source": "Bitcoin News",
-        "enTitle": "CFTC and US Lawmaker Offer Two Different Answers to Binance’s $6.3B Hack",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/cftc-and-us-lawmaker-offer-two-different-answers-to-binances-6-3b-hack-768x432.png"
-      },
-      {
-        "headline": "Bitcoin-ի սպիտակ թուղթը դարձավ 18 տարեկան",
-        "summary": "Bitcoin-ի սպիտակ թուղթը նշում է իր 18-ամյակը՝ ընդգծելով դրա հեղափոխական ազդեցությունը ֆինանսական համակարգի վրա։",
-        "link": "https://news.bitcoin.com/featured/satoshis-bitcoin-white-paper-turns-18-with-a-new-question-who-pays-for-security/",
-        "source": "Bitcoin News",
-        "enTitle": "Bitcoin’s White Paper Turns 18: From Nine Pages to Wall Street and Washington",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/10/xe9fsrf3-triple-entry-bookkeeping-how-satoshi-nakamoto-solved-the-byzantine-generals-problem.webp"
-      },
-      {
-        "headline": "Uber-ը փորձարկում է թոքենիզացված ֆոնդեր",
-        "summary": "Uber-ը HSBC-ի և Franklin Templeton-ի հետ փորձարկում է թոքենիզացված դրամական ֆոնդեր՝ 24/7 եկամտաբերություն ապահովելու համար։",
-        "link": "https://www.coindesk.com/business/2026/10/31/uber-tests-how-tokenization-can-put-idle-cash-to-work-with-hsbc-franklin-templeton",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "Uber tests how tokenization can put idle cash to work with HSBC, Franklin Templeton",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/cf10fe72dc45107c49ea689a4c5e174e19f59191-2488x1400.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Nasdaq-ի ընկերությունը դիտարկում է BTC վաճառք",
-        "summary": "Nasdaq-ում ցուցակված մի ընկերություն դիտարկում է 450 միլիոն դոլարի Bitcoin վաճառքը՝ վկայակոչելով Binance-ի հաքը և քվանտային հաշվարկների մտավախությունները։",
-        "link": "https://www.coindesk.com/markets/2026/10/31/a-nasdaq-listed-company-may-sell-usd450-million-bitcoin-citing-binance-hack-and-quantum-fears",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "A Nasdaq-listed company may sell $450 million bitcoin, citing Binance hack and quantum fears",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/4e9b4fc10f323d6782a7f938b1c23617a36d9d2b-1825x1369.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-      },
-      {
-        "headline": "Westpac-ը սահմանափակում է կրիպտո ավանդները",
-        "summary": "Westpac բանկը սահմանափատում է կրիպտո փոխանակումների ավանդները՝ խարդախության կանխարգելման և անվտանգության նկատառումներով։",
-        "link": "https://cryptoslate.com/westpac-limits-crypto-exchange-deposits-driven-by-fraud-rules/",
-        "source": "CryptoSlate",
-        "enTitle": "Westpac limits crypto exchange deposits driven by fraud rules",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/10/westpac-crypto-deposit-limit-standard-image-v2.jpg"
-      }
-    ]
-  },
-  {
     "date": "2026-11-01",
     "ts": 1793563128887,
     "fng": {
@@ -4024,6 +3951,63 @@
         "source": "The Block",
         "enTitle": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
         "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2311580215-594x594-1.jpg"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "ts": 1798753148239,
+    "fng": {
+      "value": 19,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 49377,
+        "change24h": 0.9028922362832448
+      },
+      {
+        "label": "Ethereum",
+        "price": 1594.43,
+        "change24h": 1.3768827133891852
+      }
+    ],
+    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ՝ պայմանավորված ֆոնդային շուկաների անկմամբ, քաղաքական լարվածությամբ և քվանտային անվտանգության հետ կապված նոր մտահոգություններով: Միևնույն ժամանակ, կարգավորող մարմինները և խոշոր ընկերությունները ամփոփում են 2026 թվականի արդյունքները:",
+    "items": [
+      {
+        "headline": "Bitcoin-ը պայքարում է 50,000 դոլարի համար",
+        "summary": "Bitcoin-ի գինը կտրուկ անկում ապրեց՝ հայտնվելով 50,000 դոլարի հոգեբանական սահմանին մոտ, մինչ ֆոնդային շուկաները փակում էին տարին անկումով:",
+        "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp"
+      },
+      {
+        "headline": "Կառավարությունները պահանջում են քվանտային անցում",
+        "summary": "ԱՄՆ գործակալությունները, ներառյալ NSA-ն, կոչ են անում հնարավորինս շուտ անցնել պոստքվանտային կրիպտոգրաֆիայի՝ հին ալգորիթմների խոցելիության պատճառով:",
+        "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+        "enTitle": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+        "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      },
+      {
+        "headline": "Սենատորը հետաքննում է Polymarket-ը",
+        "summary": "Սենատոր Բլումենթալը ճնշում է գործադրում Polymarket-ի վրա՝ կապված Կուբայի հարվածների նախաշեմին կասկածելի ներքին խաղադրույքների հետ:",
+        "link": "https://news.bitcoin.com/regulation-and-legal/sen-blumenthal-probes-polymarket-over-cuba-strike-bets/",
+        "source": "Bitcoin News",
+        "enTitle": "Sen. Blumenthal Probes Polymarket Over Cuba Strike Bets",
+        "image": "https://static.news.bitcoin.com/Blumethal%20Letter%20to%20Polymarket.webp"
+      },
+      {
+        "headline": "Bittensor-ը զգալի գողության է ենթարկվել",
+        "summary": "Bittensor ցանցում տեղի է ունեցել 229,000 TAO-ի գողություն, քանի որ մշակողները ժամանակին չէին կիրառել անվտանգության թարմացումը:",
+        "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+        "source": "The Block",
+        "enTitle": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2025/07/bittensor-tao-decentralized-ai.jpg"
       }
     ]
   }
