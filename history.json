@@ -1,78 +1,5 @@
 [
   {
-    "date": "2026-11-01",
-    "ts": 1793563128887,
-    "fng": {
-      "value": 34,
-      "label": "Fear",
-      "hy": "Վախ",
-      "dot": "🟠"
-    },
-    "prices": [
-      {
-        "label": "Bitcoin",
-        "price": 77707,
-        "change24h": 0.27672362709532616
-      },
-      {
-        "label": "Ethereum",
-        "price": 2256.47,
-        "change24h": 0.22368336721645493
-      }
-    ],
-    "overview": "Անցած 24 ժամվա ընթացքում կրիպտո շուկայի հիմնական ուշադրությունը կենտրոնացած էր Binance-ի խոշոր հաքերային հարձակման և դրա հետևանքների վրա։ ԱՄՆ Հետաքննությունների դաշնային բյուրոն (FBI) հաստատել է Հյուսիսային Կորեայի մասնակցությունը, ինչը հանգեցրել է շուկայի անորոշության և զգալի արտահոսքերի։",
-    "items": [
-      {
-        "headline": "FBI-ն Հյուսիսային Կորեային է մեղադրում Binance-ի հաքի համար",
-        "summary": "ԱՄՆ Հետաքննությունների դաշնային բյուրոն (FBI) Հյուսիսային Կորեային է մեղադրել Binance-ից 6.3 միլիարդ դոլարի ռեկորդային հաքերային հարձակման համար։",
-        "link": "https://cointelegraph.com/news/fbi-blames-north-korea-for-record-63b-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "FBI blames North Korea for record $6.3B Binance hack",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6B0XQQ2RWMNW96K4XFZN2DN/kimjong-unnorth-korea.jpg"
-      },
-      {
-        "headline": "Binance-ի զգալի արտահոսքեր հաքից հետո",
-        "summary": "Binance-ը գրանցել է 3.64 միլիարդ դոլարի զուտ արտահոսք՝ հաքերային հարձակումից հետո դուրսբերումները վերսկսելուց հետո։",
-        "link": "https://www.theblock.co/news/business/2026-11-01-binance-sees-3-64-billion-in-net-outflows-after-reopening-withdrawals-following-record-hack-432259",
-        "source": "The Block",
-        "enTitle": "Binance sees $3.64 billion in net outflows after reopening withdrawals following record hack",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/11/20241127_Binance_News_2.jpg"
-      },
-      {
-        "headline": "Bitcoin ETF ներդրողները դուրս են գալիս շուկայից",
-        "summary": "Bitcoin ETF-ները գրանցել են 643.2 միլիոն դոլարի արտահոսք ուրբաթ օրը՝ Binance-ի ռեկորդային հաքերային հարձակումից հետո։",
-        "link": "https://decrypt.co/382309/bitcoin-etf-investors-exits-record-binance-hack",
-        "source": "Decrypt",
-        "enTitle": "Bitcoin ETF Investors Head for the Exits After Record Binance Hack",
-        "image": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg@png"
-      },
-      {
-        "headline": "Հյուսիսային Կորեայի գողացված Bitcoin-ը մնում է անձեռնմխելի",
-        "summary": "Հյուսիսային Կորեայի կողմից Binance-ից գողացված մոտ 1.4 միլիարդ դոլար արժողությամբ Bitcoin-ը մինչ օրս մնում է անձեռնմխելի՝ տարածված 19 տարբեր դրամապանակներում։",
-        "link": "https://news.bitcoin.com/featured/north-koreas-1-4b-bitcoin-haul-from-binance-hack-remains-untouched/",
-        "source": "Bitcoin News",
-        "enTitle": "North Korea’s $1.4B Bitcoin Haul From Binance Hack Remains Untouched",
-        "image": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/north-koreas-1-4b-bitcoin-haul-from-binance-hack-remains-untouched-768x432.png"
-      },
-      {
-        "headline": "BlackRock-ի Bitcoin ETF-ը՝ Հյուսիսային Կորեայի թիրախ",
-        "summary": "OneKey-ի հիմնադիրը զգուշացրել է, որ BlackRock-ի Bitcoin ETF-ը կարող է դառնալ Հյուսիսային Կորեայի հաքերների թիրախ՝ Binance-ի վերջին հաքերային հարձակումից հետո։",
-        "link": "https://cryptoslate.com/onekey-founder-warns-blackrocks-bitcoin-etf-could-be-a-north-korean-target/",
-        "source": "CryptoSlate",
-        "enTitle": "OneKey founder warns BlackRock’s Bitcoin ETF could be a North Korean target",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/onekey-blackrock-ibit-warning-579693.webp"
-      },
-      {
-        "headline": "b14g պլատֆորմի հաքերային հարձակում",
-        "summary": "Bitcoin staking-ի b14g պլատֆորմը տուժել է 1.47 միլիոն դոլարի հաքերային հարձակումից, որի ընթացքում հաքերը դուրս է բերել մոտ 97 միլիոն CORE թոքեն։",
-        "link": "https://cryptoslate.com/zero-token-withdrawals-let-a-hacker-drain-97-million-core-from-bitcoin-staking-platform-b14g/",
-        "source": "CryptoSlate",
-        "enTitle": "Zero-token withdrawals let a hacker drain 97 million CORE from Bitcoin staking platform b14g",
-        "image": "https://cryptoslate.com/wp-content/uploads/2026/11/b14g-zero-withdrawal-579689.webp"
-      }
-    ]
-  },
-  {
     "date": "2026-11-02",
     "ts": 1793628914952,
     "fng": {
@@ -4008,6 +3935,71 @@
         "source": "Bitcoin News",
         "enTitle": "Stablecoins Face Their Biggest Real-World Test in 2027, Industry Leaders Say",
         "image": "https://static.news.bitcoin.com/Stablecoins%20Face%20Their%20Biggest%20Real-World%20Test%20in%202027%2C%20Industry%20Leaders%20Say.webp"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "ts": 1798840404386,
+    "fng": {
+      "value": 19,
+      "label": "Extreme Fear",
+      "hy": "Ծայրահեղ վախ",
+      "dot": "🔴"
+    },
+    "prices": [
+      {
+        "label": "Bitcoin",
+        "price": 47578,
+        "change24h": -3.651512521295943
+      },
+      {
+        "label": "Ethereum",
+        "price": 1563.75,
+        "change24h": -1.9170841408607198
+      }
+    ],
+    "overview": "Կրեպտոարժույթների շուկան ամփոփում է 2026 թվականի բարդ արդյունքները, որոնք նշանավորվել են գների անկմամբ, կարգավորման նոր մարտահրավերներով և ոլորտի կառուցվածքային փոփոխություններով:",
+    "items": [
+      {
+        "headline": "Bitcoin-ի ETF-ները գրանցել են տարեկան զուտ արտահոսք",
+        "summary": "ԱՄՆ-ում գործող սպոտ Bitcoin ETF-ները 2026 թվականն ամփոփել են 7.3 միլիարդ դոլարի ընդհանուր զուտ արտահոսքով՝ պայմանավորված շուկայում գրանցված անկմամբ:",
+        "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg"
+      },
+      {
+        "headline": "Bitcoin-ի մայնինգի դժվարությունը նվազել է",
+        "summary": "Արհեստական բանականության ոլորտի ազդեցության տակ Bitcoin-ի մայնինգի դժվարությունը գրանցել է պատմության մեջ առաջին տարեկան անկումը:",
+        "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg"
+      },
+      {
+        "headline": "2026 թվականին կրեպտո վենչուրային ֆինանսավորումը կրճատվել է",
+        "summary": "Կրեպտոարժույթների ոլորտում վենչուրային ներդրումները 2026 թվականին նվազել են 40%-ով՝ պահպանելով ավելի խոշոր, բայց սակավաթիվ գործարքների միտումը:",
+        "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+        "source": "The Block",
+        "enTitle": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1456916367-scaled.jpg"
+      },
+      {
+        "headline": "ԱՄՆ-ում նոր Կոնգրեսը կարող է փոխել կրեպտոկարգավորումը",
+        "summary": "Հարյուրից ավելի նոր օրենսդիրների մուտքը Կոնգրես սպառնում է վերաձևավորել թվային ակտիվների և կանխատեսումների շուկաների նկատմամբ պետական մոտեցումները:",
+        "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+        "source": "The Block",
+        "enTitle": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2304300103-594x594-1.jpg"
+      },
+      {
+        "headline": "Relay-ը դադարեցրել է աշխատանքը հաքերային հարձակման պատճառով",
+        "summary": "2027 թվականի սկզբին Relay պլատֆորմը ստիպված է եղել կասեցնել իր ծառայությունները մոտ 11 միլիոն դոլարի հնարավոր հարձակման հետևանքով:",
+        "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg"
       }
     ]
   }
