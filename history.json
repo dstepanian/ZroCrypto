@@ -3956,7 +3956,7 @@
   },
   {
     "date": "2027-01-01",
-    "ts": 1798753148239,
+    "ts": 1798812713063,
     "fng": {
       "value": 19,
       "label": "Extreme Fear",
@@ -3966,48 +3966,48 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 49377,
-        "change24h": 0.9028922362832448
+        "price": 49438,
+        "change24h": -2.939437705674077
       },
       {
         "label": "Ethereum",
-        "price": 1594.43,
-        "change24h": 1.3768827133891852
+        "price": 1618.23,
+        "change24h": -1.495336945645522
       }
     ],
-    "overview": "Կրիպտոարժույթների շուկան գտնվում է ճնշման տակ՝ պայմանավորված ֆոնդային շուկաների անկմամբ, քաղաքական լարվածությամբ և քվանտային անվտանգության հետ կապված նոր մտահոգություններով: Միևնույն ժամանակ, կարգավորող մարմինները և խոշոր ընկերությունները ամփոփում են 2026 թվականի արդյունքները:",
+    "overview": "Կրիպտոարժույթների շուկան ամփոփում է 2026 թվականը զգալի անկումներով և բարդ մարտահրավերներով, մինչդեռ 2027 թվականի սկզբին ուշադրության կենտրոնում են կանոնակարգերը, տեխնոլոգիական սպառնալիքներն ու վերականգնման հեռանկարները:",
     "items": [
       {
-        "headline": "Bitcoin-ը պայքարում է 50,000 դոլարի համար",
-        "summary": "Bitcoin-ի գինը կտրուկ անկում ապրեց՝ հայտնվելով 50,000 դոլարի հոգեբանական սահմանին մոտ, մինչ ֆոնդային շուկաները փակում էին տարին անկումով:",
-        "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "headline": "Bitcoin-ը տարին ավարտեց զգալի անկմամբ",
+        "summary": "Bitcoin-ի գինը 2026 թվականին նվազել է ավելի քան 43%-ով և տարեվերջին իջել 50,000 դոլարից՝ արտացոլելով շուկայում առկա լարվածությունը։",
+        "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp"
+        "enTitle": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp"
       },
       {
-        "headline": "Կառավարությունները պահանջում են քվանտային անցում",
-        "summary": "ԱՄՆ գործակալությունները, ներառյալ NSA-ն, կոչ են անում հնարավորինս շուտ անցնել պոստքվանտային կրիպտոգրաֆիայի՝ հին ալգորիթմների խոցելիության պատճառով:",
-        "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
-        "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-        "enTitle": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-        "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+        "headline": "Relay-ը դադարեցրել է աշխատանքը հաքերային հարձակման պատճառով",
+        "summary": "Relay հարթակը կասեցրել է իր ծառայությունները շուրջ 11 միլիոն դոլարի հնարավոր հարձակման բացահայտումից հետո։",
+        "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph.com News",
+        "enTitle": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg"
       },
       {
-        "headline": "Սենատորը հետաքննում է Polymarket-ը",
-        "summary": "Սենատոր Բլումենթալը ճնշում է գործադրում Polymarket-ի վրա՝ կապված Կուբայի հարվածների նախաշեմին կասկածելի ներքին խաղադրույքների հետ:",
+        "headline": "Սենատորը հետաքննություն է սկսել Polymarket-ի նկատմամբ",
+        "summary": "ԱՄՆ սենատոր Բլումենթալը քննադատել է Polymarket-ը՝ կապված Կուբայի գործողությունների շուրջ կասկածելի խաղադրույքների հետ։",
         "link": "https://news.bitcoin.com/regulation-and-legal/sen-blumenthal-probes-polymarket-over-cuba-strike-bets/",
         "source": "Bitcoin News",
         "enTitle": "Sen. Blumenthal Probes Polymarket Over Cuba Strike Bets",
         "image": "https://static.news.bitcoin.com/Blumethal%20Letter%20to%20Polymarket.webp"
       },
       {
-        "headline": "Bittensor-ը զգալի գողության է ենթարկվել",
-        "summary": "Bittensor ցանցում տեղի է ունեցել 229,000 TAO-ի գողություն, քանի որ մշակողները ժամանակին չէին կիրառել անվտանգության թարմացումը:",
-        "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-        "source": "The Block",
-        "enTitle": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2025/07/bittensor-tao-decentralized-ai.jpg"
+        "headline": "Կայուն մետաղադրամները մտնում են նոր կարգավորման փուլ",
+        "summary": "GENIUS օրենքի ուժի մեջ մտնելով՝ 2027 թվականին կայուն մետաղադրամները դառնում են գլոբալ վճարային համակարգերի կարևոր բաղադրիչ։",
+        "link": "https://news.bitcoin.com/featured/stablecoins-face-biggest-real-world-test-2027-industry-leaders-say/",
+        "source": "Bitcoin News",
+        "enTitle": "Stablecoins Face Their Biggest Real-World Test in 2027, Industry Leaders Say",
+        "image": "https://static.news.bitcoin.com/Stablecoins%20Face%20Their%20Biggest%20Real-World%20Test%20in%202027%2C%20Industry%20Leaders%20Say.webp"
       }
     ]
   }
