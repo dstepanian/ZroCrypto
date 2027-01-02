@@ -3940,9 +3940,9 @@
   },
   {
     "date": "2027-01-02",
-    "ts": 1798840404386,
+    "ts": 1798894130220,
     "fng": {
-      "value": 19,
+      "value": 12,
       "label": "Extreme Fear",
       "hy": "Ծայրահեղ վախ",
       "dot": "🔴"
@@ -3950,56 +3950,56 @@
     "prices": [
       {
         "label": "Bitcoin",
-        "price": 47578,
-        "change24h": -3.651512521295943
+        "price": 46981,
+        "change24h": -4.695226117785153
       },
       {
         "label": "Ethereum",
-        "price": 1563.75,
-        "change24h": -1.9170841408607198
+        "price": 1525.1,
+        "change24h": -5.561441394414865
       }
     ],
-    "overview": "Կրեպտոարժույթների շուկան ամփոփում է 2026 թվականի բարդ արդյունքները, որոնք նշանավորվել են գների անկմամբ, կարգավորման նոր մարտահրավերներով և ոլորտի կառուցվածքային փոփոխություններով:",
+    "overview": "Կրիպտոարժույթների շուկան բացասական միտումներ է գրանցել աշխարհաքաղաքական լարվածության և կարգավորող խստացումների ֆոնին, մինչդեռ անվտանգության և քվանտային սպառնալիքները դարձել են նոր մարտահրավեր արդյունաբերության համար։",
     "items": [
       {
-        "headline": "Bitcoin-ի ETF-ները գրանցել են տարեկան զուտ արտահոսք",
-        "summary": "ԱՄՆ-ում գործող սպոտ Bitcoin ETF-ները 2026 թվականն ամփոփել են 7.3 միլիարդ դոլարի ընդհանուր զուտ արտահոսքով՝ պայմանավորված շուկայում գրանցված անկմամբ:",
+        "headline": "Bitcoin-ի կտրուկ անկումը Իրանի դեմ գործողություններից հետո",
+        "summary": "ԱՄՆ-ի և Իրանի համատեղ գործողությունների մասին հայտարարությունից հետո Bitcoin-ի գինը կտրուկ նվազել է՝ հասնելով մինչև 46,500 դոլարի և առաջացնելով զգալի լիկվիդացիաներ։",
+        "link": "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/",
+        "source": "Bitcoin News",
+        "enTitle": "Bitcoin Sinks to $46.5K as US and Israel Strike Iran",
+        "image": "https://static.news.bitcoin.com/B1%20Bomber.webp"
+      },
+      {
+        "headline": "Ripple-ն արագացնում է XRP-ի քվանտային պաշտպանությունը",
+        "summary": "ԱՄՆ-ի կողմից կրիպտոգրաֆիկական պաշտպանության ժամկետը մինչև 2027 թվականը տեղափոխելու պատճառով Ripple-ն արագացրել է XRP-ի քվանտային թարմացման գործընթացը։",
+        "link": "https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/",
+        "source": "Bitcoin News",
+        "enTitle": "Ripple Accelerates XRP Quantum Defense as US Deadline Moves Up 8 Years",
+        "image": "https://static.news.bitcoin.com/Ripple%204.webp"
+      },
+      {
+        "headline": "US Bitcoin ETF-ները գրանցել են տարեկան զուտ արտահոսք",
+        "summary": "ԱՄՆ-ում գործող սպոտ Bitcoin ETF-ներն ավարտել են տարին 7.3 միլիարդ դոլարի ընդհանուր զուտ արտահոսքով, քանի որ ներդրողները դուրս են բերել միջոցները գների անկման ֆոնին։",
         "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
         "enTitle": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
         "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf.jpg"
       },
       {
-        "headline": "Bitcoin-ի մայնինգի դժվարությունը նվազել է",
-        "summary": "Արհեստական բանականության ոլորտի ազդեցության տակ Bitcoin-ի մայնինգի դժվարությունը գրանցել է պատմության մեջ առաջին տարեկան անկումը:",
-        "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "headline": "Դեկտեմբերին կրիպտոհակերների գողացված միջոցները նվազել են",
+        "summary": "PeckShield անվտանգության ընկերության տվյալներով՝ դեկտեմբեր ամսին կրիպտոհակերների պատճառած վնասները նվազել են 25 տոկոսով և կազմել 206 միլիոն դոլար։",
+        "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph.com News",
-        "enTitle": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19FKD0H29MGP4HDYDPGT90/hi-reimagining-bitcoin-mining-for-a-decentralized-future.jpg"
+        "enTitle": "December crypto hack losses fall 25% to $206M, PeckShield says",
+        "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MBASDKNSVDZDKGWG38X0KPKV/hi-top-hacks-list.jpg"
       },
       {
-        "headline": "2026 թվականին կրեպտո վենչուրային ֆինանսավորումը կրճատվել է",
-        "summary": "Կրեպտոարժույթների ոլորտում վենչուրային ներդրումները 2026 թվականին նվազել են 40%-ով՝ պահպանելով ավելի խոշոր, բայց սակավաթիվ գործարքների միտումը:",
-        "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
-        "source": "The Block",
-        "enTitle": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1456916367-scaled.jpg"
-      },
-      {
-        "headline": "ԱՄՆ-ում նոր Կոնգրեսը կարող է փոխել կրեպտոկարգավորումը",
-        "summary": "Հարյուրից ավելի նոր օրենսդիրների մուտքը Կոնգրես սպառնում է վերաձևավորել թվային ակտիվների և կանխատեսումների շուկաների նկատմամբ պետական մոտեցումները:",
-        "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
-        "source": "The Block",
-        "enTitle": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2304300103-594x594-1.jpg"
-      },
-      {
-        "headline": "Relay-ը դադարեցրել է աշխատանքը հաքերային հարձակման պատճառով",
-        "summary": "2027 թվականի սկզբին Relay պլատֆորմը ստիպված է եղել կասեցնել իր ծառայությունները մոտ 11 միլիոն դոլարի հնարավոր հարձակման հետևանքով:",
-        "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph.com News",
-        "enTitle": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-        "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg"
+        "headline": "Ժողովրդականացող քաղաքական փոփոխությունները Կոնգրեսում",
+        "summary": "ԱՄՆ Կոնգրեսում դեմոկրատների վերահսկողության անցնելը և նոր օրենսդրական նախաձեռնությունները կարող են հանգեցնել կրիպտոարդյունաբերության նկատմամբ խիստ կարգավորումների։",
+        "link": "https://news.bitcoin.com/featured/what-expect-us-crypto-regulation-2027-democrats-congress/",
+        "source": "Bitcoin News",
+        "enTitle": "What to Expect From US Crypto Regulation in 2027 as Democrats Take Over Congress",
+        "image": "https://static.news.bitcoin.com/%20US%20Crypto%20Regulation%20in%202027-%20What%20Democrats%E2%80%99%20Takeover%20Means.webp"
       }
     ]
   }
